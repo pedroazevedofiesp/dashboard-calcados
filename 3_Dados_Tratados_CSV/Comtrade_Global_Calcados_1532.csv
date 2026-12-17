@@ -1,0 +1,1994 @@
+"Ano";"Reporter_Code";"Reporter_ISO";"Reporter";"Fluxo";"Partner_Code";"Partner";"HS_Code";"Valor_US_FOB";"Peso_Kg"
+2015;20;"AND";"Andorra";"Exportacao";0;"World";"640411";410730,75;4996,56
+2015;24;"AGO";"Angola";"Exportacao";0;"World";"640411";10700,18;602,5
+2015;28;"ATG";"Antigua and Barbuda";"Exportacao";0;"World";"640411";324;86
+2015;32;"ARG";"Argentina";"Exportacao";0;"World";"640411";1194622,36;38177,56
+2015;51;"ARM";"Armenia";"Exportacao";0;"World";"640411";14072;1561
+2015;533;"ABW";"Aruba";"Exportacao";0;"World";"640411";5281;131
+2015;36;"AUS";"Australia";"Exportacao";0;"World";"640411";3652556;229431
+2015;40;"AUT";"Austria";"Exportacao";0;"World";"640411";15429019,177;350468,445
+2015;44;"BHS";"Bahamas";"Exportacao";0;"World";"640411";3885;91
+2015;48;"BHR";"Bahrain";"Exportacao";0;"World";"640411";66241182,438;1540108,54
+2015;50;"BGD";"Bangladesh";"Exportacao";0;"World";"640411";8122075;190772
+2015;52;"BRB";"Barbados";"Exportacao";0;"World";"640411";1541082;70213
+2015;112;"BLR";"Belarus";"Exportacao";0;"World";"640411";119600;48590
+2015;56;"BEL";"Belgium";"Exportacao";0;"World";"640411";57724285,271;0
+2015;84;"BLZ";"Belize";"Exportacao";0;"World";"640411";112229;19011
+2015;68;"BOL";"Bolivia (Plurinational State of)";"Exportacao";0;"World";"640411";55;3
+2015;70;"BIH";"Bosnia Herzegovina";"Exportacao";0;"World";"640411";39778738;592534
+2015;72;"BWA";"Botswana";"Exportacao";0;"World";"640411";38224,038;9485,04
+2015;76;"BRA";"Brazil";"Exportacao";24;"Angola";"640411";167;16
+2015;76;"BRA";"Brazil";"Exportacao";32;"Argentina";"640411";3834150;111201
+2015;76;"BRA";"Brazil";"Exportacao";68;"Bolivia (Plurinational State of)";"640411";840054;45241
+2015;76;"BRA";"Brazil";"Exportacao";124;"Canada";"640411";2639;38
+2015;76;"BRA";"Brazil";"Exportacao";152;"Chile";"640411";12693;84
+2015;76;"BRA";"Brazil";"Exportacao";170;"Colombia";"640411";65099;3002
+2015;76;"BRA";"Brazil";"Exportacao";188;"Costa Rica";"640411";2740;61,885
+2015;76;"BRA";"Brazil";"Exportacao";208;"Denmark";"640411";52;1,744
+2015;76;"BRA";"Brazil";"Exportacao";214;"Dominican Rep.";"640411";659;5
+2015;76;"BRA";"Brazil";"Exportacao";218;"Ecuador";"640411";6858;173
+2015;76;"BRA";"Brazil";"Exportacao";246;"Finland";"640411";1370;12
+2015;76;"BRA";"Brazil";"Exportacao";251;"France";"640411";237;5
+2015;76;"BRA";"Brazil";"Exportacao";276;"Germany";"640411";56398;329,394
+2015;76;"BRA";"Brazil";"Exportacao";324;"Guinea";"640411";3195;930
+2015;76;"BRA";"Brazil";"Exportacao";699;"India";"640411";988;19
+2015;76;"BRA";"Brazil";"Exportacao";372;"Ireland";"640411";20;0,671
+2015;76;"BRA";"Brazil";"Exportacao";376;"Israel";"640411";10;1
+2015;76;"BRA";"Brazil";"Exportacao";380;"Italy";"640411";21773;259
+2015;76;"BRA";"Brazil";"Exportacao";392;"Japan";"640411";8275;124
+2015;76;"BRA";"Brazil";"Exportacao";484;"Mexico";"640411";10827;186
+2015;76;"BRA";"Brazil";"Exportacao";490;"Other Asia, nes";"640411";249;4
+2015;76;"BRA";"Brazil";"Exportacao";591;"Panama";"640411";58;2
+2015;76;"BRA";"Brazil";"Exportacao";600;"Paraguay";"640411";131960;7798
+2015;76;"BRA";"Brazil";"Exportacao";604;"Peru";"640411";21884;723
+2015;76;"BRA";"Brazil";"Exportacao";620;"Portugal";"640411";21578;123,684
+2015;76;"BRA";"Brazil";"Exportacao";410;"Rep. of Korea";"640411";900;20
+2015;76;"BRA";"Brazil";"Exportacao";682;"Saudi Arabia";"640411";45134;1443
+2015;76;"BRA";"Brazil";"Exportacao";724;"Spain";"640411";32285;1189
+2015;76;"BRA";"Brazil";"Exportacao";757;"Switzerland";"640411";1862;11
+2015;76;"BRA";"Brazil";"Exportacao";842;"USA";"640411";42607;342
+2015;76;"BRA";"Brazil";"Exportacao";784;"United Arab Emirates";"640411";1258;214
+2015;76;"BRA";"Brazil";"Exportacao";858;"Uruguay";"640411";21143;504,415
+2015;76;"BRA";"Brazil";"Exportacao";0;"World";"640411";5189122;174063,793
+2015;96;"BRN";"Brunei Darussalam";"Exportacao";0;"World";"640411";1713;40
+2015;100;"BGR";"Bulgaria";"Exportacao";0;"World";"640411";2622103;102963
+2015;116;"KHM";"Cambodia";"Exportacao";0;"World";"640411";17990315;650542
+2015;124;"CAN";"Canada";"Exportacao";0;"World";"640411";8415186,284;0
+2015;152;"CHL";"Chile";"Exportacao";0;"World";"640411";2246789,431;53063,751
+2015;156;"CHN";"China";"Exportacao";0;"World";"640411";809233027;39567171,938
+2015;344;"HKG";"China, Hong Kong SAR";"Exportacao";0;"World";"640411";207474764,685;NA
+2015;446;"MAC";"China, Macao SAR";"Exportacao";0;"World";"640411";546412;15269
+2015;170;"COL";"Colombia";"Exportacao";0;"World";"640411";45784;1216
+2015;188;"CRI";"Costa Rica";"Exportacao";0;"World";"640411";8003;1210
+2015;191;"HRV";"Croatia";"Exportacao";0;"World";"640411";1595144;54856
+2015;196;"CYP";"Cyprus";"Exportacao";0;"World";"640411";127587,338;2897
+2015;203;"CZE";"Czechia";"Exportacao";0;"World";"640411";67414443;1417987
+2015;384;"CIV";"Côte d'Ivoire";"Exportacao";0;"World";"640411";5806,699;82
+2015;208;"DNK";"Denmark";"Exportacao";0;"World";"640411";102227061;2422859
+2015;214;"DOM";"Dominican Rep.";"Exportacao";0;"World";"640411";13182543,704;1205429,125
+2015;218;"ECU";"Ecuador";"Exportacao";0;"World";"640411";1730799;393489
+2015;222;"SLV";"El Salvador";"Exportacao";0;"World";"640411";719335,12;46050,63
+2015;233;"EST";"Estonia";"Exportacao";0;"World";"640411";2899250;221298
+2015;231;"ETH";"Ethiopia";"Exportacao";0;"World";"640411";3993,621;600,66
+2015;242;"FJI";"Fiji";"Exportacao";0;"World";"640411";12420,247;293,336
+2015;246;"FIN";"Finland";"Exportacao";0;"World";"640411";4076253;63271
+2015;251;"FRA";"France";"Exportacao";0;"World";"640411";358605639;8614031
+2015;266;"GAB";"Gabon";"Exportacao";0;"World";"640411";360,15;26
+2015;270;"GMB";"Gambia";"Exportacao";0;"World";"640411";51110,615;28530
+2015;268;"GEO";"Georgia";"Exportacao";0;"World";"640411";11351,34;676,82
+2015;276;"DEU";"Germany";"Exportacao";0;"World";"640411";714652490,162;19033617,267
+2015;288;"GHA";"Ghana";"Exportacao";0;"World";"640411";249499,429;93193,082
+2015;300;"GRC";"Greece";"Exportacao";0;"World";"640411";16845127;750361
+2015;320;"GTM";"Guatemala";"Exportacao";0;"World";"640411";347586;77191
+2015;328;"GUY";"Guyana";"Exportacao";0;"World";"640411";634,383;13
+2015;332;"HTI";"Haiti";"Exportacao";0;"World";"640411";161,881;12
+2015;340;"HND";"Honduras";"Exportacao";0;"World";"640411";1519;213
+2015;348;"HUN";"Hungary";"Exportacao";0;"World";"640411";9145626;380897
+2015;699;"IND";"India";"Exportacao";0;"World";"640411";148601706;3490371
+2015;360;"IDN";"Indonesia";"Exportacao";0;"World";"640411";956023638;47281064
+2015;364;"IRN";"Iran";"Exportacao";0;"World";"640411";5197100;468231
+2015;372;"IRL";"Ireland";"Exportacao";0;"World";"640411";1821848,084;101314,234
+2015;376;"ISR";"Israel";"Exportacao";0;"World";"640411";1359000;32096,304
+2015;380;"ITA";"Italy";"Exportacao";0;"World";"640411";146733102,27;3298260
+2015;388;"JAM";"Jamaica";"Exportacao";0;"World";"640411";681;146
+2015;392;"JPN";"Japan";"Exportacao";0;"World";"640411";2813685;66088
+2015;398;"KAZ";"Kazakhstan";"Exportacao";0;"World";"640411";28998;535
+2015;404;"KEN";"Kenya";"Exportacao";0;"World";"640411";12121,98;21164,24
+2015;414;"KWT";"Kuwait";"Exportacao";0;"World";"640411";125167,396;14012
+2015;417;"KGZ";"Kyrgyzstan";"Exportacao";0;"World";"640411";2062592;752168
+2015;428;"LVA";"Latvia";"Exportacao";0;"World";"640411";1686990,069;36264
+2015;422;"LBN";"Lebanon";"Exportacao";0;"World";"640411";87551,935;3590
+2015;426;"LSO";"Lesotho";"Exportacao";0;"World";"640411";926096,304;113,118
+2015;440;"LTU";"Lithuania";"Exportacao";0;"World";"640411";1095705;24725
+2015;442;"LUX";"Luxembourg";"Exportacao";0;"World";"640411";15252199;514587
+2015;450;"MDG";"Madagascar";"Exportacao";0;"World";"640411";26,512;5,76
+2015;458;"MYS";"Malaysia";"Exportacao";0;"World";"640411";1642699;38584
+2015;470;"MLT";"Malta";"Exportacao";0;"World";"640411";34261;632
+2015;480;"MUS";"Mauritius";"Exportacao";0;"World";"640411";1506195;35378
+2015;484;"MEX";"Mexico";"Exportacao";0;"World";"640411";7116168;168066,735
+2015;496;"MNG";"Mongolia";"Exportacao";0;"World";"640411";944;398
+2015;499;"MNE";"Montenegro";"Exportacao";0;"World";"640411";128;5
+2015;504;"MAR";"Morocco";"Exportacao";0;"World";"640411";447228,723;11805,4
+2015;104;"MMR";"Myanmar";"Exportacao";0;"World";"640411";305680;218342,857
+2015;516;"NAM";"Namibia";"Exportacao";0;"World";"640411";72605;519
+2015;528;"NLD";"Netherlands";"Exportacao";0;"World";"640411";142116070,945;5615192,629
+2015;540;"NCL";"New Caledonia";"Exportacao";0;"World";"640411";1473;12
+2015;554;"NZL";"New Zealand";"Exportacao";0;"World";"640411";223030,584;NA
+2015;558;"NIC";"Nicaragua";"Exportacao";0;"World";"640411";29345;2283
+2015;562;"NER";"Niger";"Exportacao";0;"World";"640411";673;4000
+2015;566;"NGA";"Nigeria";"Exportacao";0;"World";"640411";5023,55;118,644
+2015;807;"MKD";"North Macedonia";"Exportacao";0;"World";"640411";272908,16;4399,926
+2015;579;"NOR";"Norway";"Exportacao";0;"World";"640411";2472317,131;48637
+2015;512;"OMN";"Oman";"Exportacao";0;"World";"640411";24634,588;4399
+2015;490;"S19";"Other Asia, nes";"Exportacao";0;"World";"640411";1926694;77033
+2015;586;"PAK";"Pakistan";"Exportacao";0;"World";"640411";2198378;51636
+2015;585;"PLW";"Palau";"Exportacao";0;"World";"640411";100;2
+2015;591;"PAN";"Panama";"Exportacao";0;"World";"640411";128664238;3038739,163
+2015;604;"PER";"Peru";"Exportacao";0;"World";"640411";300200,6;40783,03
+2015;608;"PHL";"Philippines";"Exportacao";0;"World";"640411";5947180;339399
+2015;616;"POL";"Poland";"Exportacao";0;"World";"640411";64269102;1380371
+2015;620;"PRT";"Portugal";"Exportacao";0;"World";"640411";6561485,842;342322,599
+2015;410;"KOR";"Rep. of Korea";"Exportacao";0;"World";"640411";4504623;196472
+2015;498;"MDA";"Rep. of Moldova";"Exportacao";0;"World";"640411";79105;10368
+2015;642;"ROU";"Romania";"Exportacao";0;"World";"640411";26687936;1570626
+2015;643;"RUS";"Russian Federation";"Exportacao";0;"World";"640411";1180673;44466
+2015;646;"RWA";"Rwanda";"Exportacao";0;"World";"640411";6001,662;2550
+2015;662;"LCA";"Saint Lucia";"Exportacao";0;"World";"640411";55876;412
+2015;882;"WSM";"Samoa";"Exportacao";0;"World";"640411";9884;232
+2015;682;"SAU";"Saudi Arabia";"Exportacao";0;"World";"640411";615051,559;13721
+2015;686;"SEN";"Senegal";"Exportacao";0;"World";"640411";11310;188
+2015;688;"SRB";"Serbia";"Exportacao";0;"World";"640411";11406257;297390
+2015;702;"SGP";"Singapore";"Exportacao";0;"World";"640411";47597723,226;1124143,491
+2015;703;"SVK";"Slovakia";"Exportacao";0;"World";"640411";39612331,297;1508474,676
+2015;705;"SVN";"Slovenia";"Exportacao";0;"World";"640411";3415769;91359
+2015;710;"ZAF";"South Africa";"Exportacao";0;"World";"640411";7868987,634;185846,52
+2015;724;"ESP";"Spain";"Exportacao";0;"World";"640411";92225728,693;4688780,898
+2015;144;"LKA";"Sri Lanka";"Exportacao";0;"World";"640411";262608;6168
+2015;275;"PSE";"State of Palestine";"Exportacao";0;"World";"640411";102446;2406
+2015;752;"SWE";"Sweden";"Exportacao";0;"World";"640411";34490851,66;744321,015
+2015;757;"CHE";"Switzerland";"Exportacao";0;"World";"640411";12461684,96;166296,022
+2015;764;"THA";"Thailand";"Exportacao";0;"World";"640411";23174869,16;1594642,682
+2015;780;"TTO";"Trinidad and Tobago";"Exportacao";0;"World";"640411";836,868;25
+2015;788;"TUN";"Tunisia";"Exportacao";0;"World";"640411";394641;7979
+2015;792;"TUR";"Türkiye";"Exportacao";0;"World";"640411";7629678;587742
+2015;842;"USA";"USA";"Exportacao";0;"World";"640411";81917474;1924086
+2015;800;"UGA";"Uganda";"Exportacao";0;"World";"640411";43195;33755
+2015;804;"UKR";"Ukraine";"Exportacao";0;"World";"640411";80775;2634
+2015;784;"ARE";"United Arab Emirates";"Exportacao";0;"World";"640411";71227836,471;15960610,11
+2015;826;"GBR";"United Kingdom";"Exportacao";0;"World";"640411";288471126;6267502
+2015;834;"TZA";"United Rep. of Tanzania";"Exportacao";0;"World";"640411";506525;12624
+2015;858;"URY";"Uruguay";"Exportacao";0;"World";"640411";265279;6958
+2015;704;"VNM";"Viet Nam";"Exportacao";0;"World";"640411";2910309389;68357629
+2015;894;"ZMB";"Zambia";"Exportacao";0;"World";"640411";806,222;19,041
+2015;76;"BRA";"Brazil";"Importacao";32;"Argentina";"640411";534237;12434
+2015;76;"BRA";"Brazil";"Importacao";116;"Cambodia";"640411";10530972;432138
+2015;76;"BRA";"Brazil";"Importacao";156;"China";"640411";13346918;298812
+2015;76;"BRA";"Brazil";"Importacao";251;"France";"640411";9220;283
+2015;76;"BRA";"Brazil";"Importacao";699;"India";"640411";40819;1716
+2015;76;"BRA";"Brazil";"Importacao";360;"Indonesia";"640411";47290325;1520938
+2015;76;"BRA";"Brazil";"Importacao";380;"Italy";"640411";87778;809
+2015;76;"BRA";"Brazil";"Importacao";458;"Malaysia";"640411";30525;5130
+2015;76;"BRA";"Brazil";"Importacao";490;"Other Asia, nes";"640411";95523;3269,272
+2015;76;"BRA";"Brazil";"Importacao";642;"Romania";"640411";10092;63
+2015;76;"BRA";"Brazil";"Importacao";757;"Switzerland";"640411";893;22,891
+2015;76;"BRA";"Brazil";"Importacao";764;"Thailand";"640411";1132349;85205
+2015;76;"BRA";"Brazil";"Importacao";792;"Türkiye";"640411";67;2
+2015;76;"BRA";"Brazil";"Importacao";842;"USA";"640411";12282;275
+2015;76;"BRA";"Brazil";"Importacao";704;"Viet Nam";"640411";116580626;3277552
+2015;76;"BRA";"Brazil";"Importacao";0;"World";"640411";189702626;5638649,163
+2016;20;"AND";"Andorra";"Exportacao";0;"World";"640411";296707,94;4164,267
+2016;24;"AGO";"Angola";"Exportacao";0;"World";"640411";11000,69;1687
+2016;32;"ARG";"Argentina";"Exportacao";0;"World";"640411";14954,57;1212,88
+2016;51;"ARM";"Armenia";"Exportacao";0;"World";"640411";14741;826
+2016;533;"ABW";"Aruba";"Exportacao";0;"World";"640411";6914,51;142,13
+2016;36;"AUS";"Australia";"Exportacao";0;"World";"640411";3377155;254007
+2016;40;"AUT";"Austria";"Exportacao";0;"World";"640411";26526361,992;684549,754
+2016;31;"AZE";"Azerbaijan";"Exportacao";0;"World";"640411";173,57;0,35
+2016;48;"BHR";"Bahrain";"Exportacao";0;"World";"640411";27873471,55;661544,69
+2016;50;"BGD";"Bangladesh";"Exportacao";0;"World";"640411";11095353,254;244886,182
+2016;52;"BRB";"Barbados";"Exportacao";0;"World";"640411";990197;34787
+2016;112;"BLR";"Belarus";"Exportacao";0;"World";"640411";27200;14437
+2016;56;"BEL";"Belgium";"Exportacao";0;"World";"640411";16902680,871;0
+2016;84;"BLZ";"Belize";"Exportacao";0;"World";"640411";172719;23798
+2016;68;"BOL";"Bolivia (Plurinational State of)";"Exportacao";0;"World";"640411";511,44;32,78
+2016;70;"BIH";"Bosnia Herzegovina";"Exportacao";0;"World";"640411";32455389;463412
+2016;72;"BWA";"Botswana";"Exportacao";0;"World";"640411";10463;793
+2016;76;"BRA";"Brazil";"Exportacao";24;"Angola";"640411";2774;164
+2016;76;"BRA";"Brazil";"Exportacao";32;"Argentina";"640411";9219266;354955,057
+2016;76;"BRA";"Brazil";"Exportacao";36;"Australia";"640411";7725;101
+2016;76;"BRA";"Brazil";"Exportacao";40;"Austria";"640411";31;1,17
+2016;76;"BRA";"Brazil";"Exportacao";56;"Belgium";"640411";22096;732
+2016;76;"BRA";"Brazil";"Exportacao";68;"Bolivia (Plurinational State of)";"640411";730890;41215
+2016;76;"BRA";"Brazil";"Exportacao";96;"Brunei Darussalam";"640411";2204;44
+2016;76;"BRA";"Brazil";"Exportacao";124;"Canada";"640411";2652;32,68
+2016;76;"BRA";"Brazil";"Exportacao";152;"Chile";"640411";163804;2345
+2016;76;"BRA";"Brazil";"Exportacao";156;"China";"640411";172;3
+2016;76;"BRA";"Brazil";"Exportacao";344;"China, Hong Kong SAR";"640411";8225;672,019
+2016;76;"BRA";"Brazil";"Exportacao";170;"Colombia";"640411";89689;3817
+2016;76;"BRA";"Brazil";"Exportacao";188;"Costa Rica";"640411";51367;2136
+2016;76;"BRA";"Brazil";"Exportacao";192;"Cuba";"640411";2238;40
+2016;76;"BRA";"Brazil";"Exportacao";203;"Czechia";"640411";475;23
+2016;76;"BRA";"Brazil";"Exportacao";214;"Dominican Rep.";"640411";1218;26
+2016;76;"BRA";"Brazil";"Exportacao";233;"Estonia";"640411";430;1
+2016;76;"BRA";"Brazil";"Exportacao";251;"France";"640411";87;3,284
+2016;76;"BRA";"Brazil";"Exportacao";276;"Germany";"640411";44118;563,85
+2016;76;"BRA";"Brazil";"Exportacao";320;"Guatemala";"640411";716;5
+2016;76;"BRA";"Brazil";"Exportacao";324;"Guinea";"640411";1227;168
+2016;76;"BRA";"Brazil";"Exportacao";340;"Honduras";"640411";121;1
+2016;76;"BRA";"Brazil";"Exportacao";699;"India";"640411";33241;756,397
+2016;76;"BRA";"Brazil";"Exportacao";372;"Ireland";"640411";19;1
+2016;76;"BRA";"Brazil";"Exportacao";376;"Israel";"640411";2859;91
+2016;76;"BRA";"Brazil";"Exportacao";380;"Italy";"640411";19865;167
+2016;76;"BRA";"Brazil";"Exportacao";392;"Japan";"640411";15503;345,793
+2016;76;"BRA";"Brazil";"Exportacao";398;"Kazakhstan";"640411";1258;8
+2016;76;"BRA";"Brazil";"Exportacao";480;"Mauritius";"640411";5689;196
+2016;76;"BRA";"Brazil";"Exportacao";484;"Mexico";"640411";6554;77
+2016;76;"BRA";"Brazil";"Exportacao";508;"Mozambique";"640411";189;2
+2016;76;"BRA";"Brazil";"Exportacao";554;"New Zealand";"640411";222;1,679
+2016;76;"BRA";"Brazil";"Exportacao";579;"Norway";"640411";1987;80
+2016;76;"BRA";"Brazil";"Exportacao";490;"Other Asia, nes";"640411";36042;568
+2016;76;"BRA";"Brazil";"Exportacao";591;"Panama";"640411";99644;3395,566
+2016;76;"BRA";"Brazil";"Exportacao";600;"Paraguay";"640411";980876;33074
+2016;76;"BRA";"Brazil";"Exportacao";604;"Peru";"640411";998516;36004
+2016;76;"BRA";"Brazil";"Exportacao";616;"Poland";"640411";49;1,85
+2016;76;"BRA";"Brazil";"Exportacao";620;"Portugal";"640411";18169;123
+2016;76;"BRA";"Brazil";"Exportacao";410;"Rep. of Korea";"640411";127575;3812
+2016;76;"BRA";"Brazil";"Exportacao";643;"Russian Federation";"640411";4032;84,208
+2016;76;"BRA";"Brazil";"Exportacao";682;"Saudi Arabia";"640411";73283;2251
+2016;76;"BRA";"Brazil";"Exportacao";702;"Singapore";"640411";100;3,775
+2016;76;"BRA";"Brazil";"Exportacao";703;"Slovakia";"640411";45;1,453
+2016;76;"BRA";"Brazil";"Exportacao";724;"Spain";"640411";34;1,283
+2016;76;"BRA";"Brazil";"Exportacao";752;"Sweden";"640411";181;1
+2016;76;"BRA";"Brazil";"Exportacao";757;"Switzerland";"640411";54359;797
+2016;76;"BRA";"Brazil";"Exportacao";764;"Thailand";"640411";74530;2000
+2016;76;"BRA";"Brazil";"Exportacao";842;"USA";"640411";40158;926,324
+2016;76;"BRA";"Brazil";"Exportacao";784;"United Arab Emirates";"640411";34012;980
+2016;76;"BRA";"Brazil";"Exportacao";826;"United Kingdom";"640411";81995;1121
+2016;76;"BRA";"Brazil";"Exportacao";858;"Uruguay";"640411";292512;11972
+2016;76;"BRA";"Brazil";"Exportacao";704;"Viet Nam";"640411";99845;2023
+2016;76;"BRA";"Brazil";"Exportacao";0;"World";"640411";13454868;507915,39
+2016;96;"BRN";"Brunei Darussalam";"Exportacao";0;"World";"640411";4809;131
+2016;100;"BGR";"Bulgaria";"Exportacao";0;"World";"640411";3514246,096;184651
+2016;108;"BDI";"Burundi";"Exportacao";0;"World";"640411";472;220
+2016;116;"KHM";"Cambodia";"Exportacao";0;"World";"640411";25191326;1100142
+2016;124;"CAN";"Canada";"Exportacao";0;"World";"640411";4840135,6;0
+2016;152;"CHL";"Chile";"Exportacao";0;"World";"640411";4961462,083;109504,716
+2016;156;"CHN";"China";"Exportacao";0;"World";"640411";812909186;17941765,549
+2016;344;"HKG";"China, Hong Kong SAR";"Exportacao";0;"World";"640411";210397007,917;NA
+2016;446;"MAC";"China, Macao SAR";"Exportacao";0;"World";"640411";713850;16109
+2016;170;"COL";"Colombia";"Exportacao";0;"World";"640411";310285;24226
+2016;188;"CRI";"Costa Rica";"Exportacao";0;"World";"640411";10654;2160
+2016;191;"HRV";"Croatia";"Exportacao";0;"World";"640411";6488337;108380
+2016;192;"CUB";"Cuba";"Exportacao";0;"World";"640411";2136,88;26,353
+2016;196;"CYP";"Cyprus";"Exportacao";0;"World";"640411";396336,581;7041
+2016;203;"CZE";"Czechia";"Exportacao";0;"World";"640411";120503144;2333823
+2016;384;"CIV";"Côte d'Ivoire";"Exportacao";0;"World";"640411";4013,204;250
+2016;208;"DNK";"Denmark";"Exportacao";0;"World";"640411";103987619,107;2429861
+2016;212;"DMA";"Dominica";"Exportacao";0;"World";"640411";191,852;2
+2016;214;"DOM";"Dominican Rep.";"Exportacao";0;"World";"640411";17272229,694;0
+2016;218;"ECU";"Ecuador";"Exportacao";0;"World";"640411";1334450;386522
+2016;818;"EGY";"Egypt";"Exportacao";0;"World";"640411";37674,017;831,505
+2016;222;"SLV";"El Salvador";"Exportacao";0;"World";"640411";552986,58;70502,53
+2016;233;"EST";"Estonia";"Exportacao";0;"World";"640411";3754479,399;233538,6
+2016;748;"SWZ";"Eswatini";"Exportacao";0;"World";"640411";134,189;13
+2016;231;"ETH";"Ethiopia";"Exportacao";0;"World";"640411";8869,991;1021,3
+2016;242;"FJI";"Fiji";"Exportacao";0;"World";"640411";39133,832;863,725
+2016;246;"FIN";"Finland";"Exportacao";0;"World";"640411";6862180;93792
+2016;251;"FRA";"France";"Exportacao";0;"World";"640411";432896317;10219510
+2016;268;"GEO";"Georgia";"Exportacao";0;"World";"640411";36499,93;2781,81
+2016;276;"DEU";"Germany";"Exportacao";0;"World";"640411";924678562,588;22333730,968
+2016;288;"GHA";"Ghana";"Exportacao";0;"World";"640411";24948,932;NA
+2016;300;"GRC";"Greece";"Exportacao";0;"World";"640411";33449099;1670616
+2016;320;"GTM";"Guatemala";"Exportacao";0;"World";"640411";501375;85672
+2016;328;"GUY";"Guyana";"Exportacao";0;"World";"640411";2827;280
+2016;332;"HTI";"Haiti";"Exportacao";0;"World";"640411";209,921;21
+2016;340;"HND";"Honduras";"Exportacao";0;"World";"640411";1612;218
+2016;348;"HUN";"Hungary";"Exportacao";0;"World";"640411";15767774;655466
+2016;699;"IND";"India";"Exportacao";0;"World";"640411";192314435;5235953
+2016;360;"IDN";"Indonesia";"Exportacao";0;"World";"640411";1129043893;54296796
+2016;364;"IRN";"Iran";"Exportacao";0;"World";"640411";6468942;572879
+2016;372;"IRL";"Ireland";"Exportacao";0;"World";"640411";2387383,887;137279
+2016;376;"ISR";"Israel";"Exportacao";0;"World";"640411";3134000;85326
+2016;380;"ITA";"Italy";"Exportacao";0;"World";"640411";179182650,035;3823079
+2016;388;"JAM";"Jamaica";"Exportacao";0;"World";"640411";1690;156
+2016;392;"JPN";"Japan";"Exportacao";0;"World";"640411";2681662;73011
+2016;400;"JOR";"Jordan";"Exportacao";0;"World";"640411";138434;12326
+2016;398;"KAZ";"Kazakhstan";"Exportacao";0;"World";"640411";68611;2236
+2016;404;"KEN";"Kenya";"Exportacao";0;"World";"640411";11652,89;2012,17
+2016;414;"KWT";"Kuwait";"Exportacao";0;"World";"640411";61595,35;2219
+2016;417;"KGZ";"Kyrgyzstan";"Exportacao";0;"World";"640411";1999;70
+2016;428;"LVA";"Latvia";"Exportacao";0;"World";"640411";3713227,873;80600
+2016;422;"LBN";"Lebanon";"Exportacao";0;"World";"640411";159775;2611
+2016;426;"LSO";"Lesotho";"Exportacao";0;"World";"640411";164149,988;14895
+2016;440;"LTU";"Lithuania";"Exportacao";0;"World";"640411";2842673;52254,5
+2016;442;"LUX";"Luxembourg";"Exportacao";0;"World";"640411";19145774;647361
+2016;450;"MDG";"Madagascar";"Exportacao";0;"World";"640411";2636,415;235
+2016;454;"MWI";"Malawi";"Exportacao";0;"World";"640411";172,058;NA
+2016;458;"MYS";"Malaysia";"Exportacao";0;"World";"640411";12208585;332391
+2016;470;"MLT";"Malta";"Exportacao";0;"World";"640411";64153;1940
+2016;480;"MUS";"Mauritius";"Exportacao";0;"World";"640411";1317810,074;NA
+2016;484;"MEX";"Mexico";"Exportacao";0;"World";"640411";10215556;225468,126
+2016;496;"MNG";"Mongolia";"Exportacao";0;"World";"640411";742;8
+2016;499;"MNE";"Montenegro";"Exportacao";0;"World";"640411";12912,254;230,48
+2016;504;"MAR";"Morocco";"Exportacao";0;"World";"640411";712655;26996
+2016;104;"MMR";"Myanmar";"Exportacao";0;"World";"640411";3784199,77;83521,291
+2016;516;"NAM";"Namibia";"Exportacao";0;"World";"640411";2352;288
+2016;528;"NLD";"Netherlands";"Exportacao";0;"World";"640411";226848921,474;5094606
+2016;554;"NZL";"New Zealand";"Exportacao";0;"World";"640411";242837,603;0
+2016;558;"NIC";"Nicaragua";"Exportacao";0;"World";"640411";836098,73;34301,75
+2016;562;"NER";"Niger";"Exportacao";0;"World";"640411";1133,671;NA
+2016;807;"MKD";"North Macedonia";"Exportacao";0;"World";"640411";249089,59;4081,1
+2016;579;"NOR";"Norway";"Exportacao";0;"World";"640411";1479320;24660
+2016;512;"OMN";"Oman";"Exportacao";0;"World";"640411";15407,021;6538
+2016;490;"S19";"Other Asia, nes";"Exportacao";0;"World";"640411";3952399;142585
+2016;586;"PAK";"Pakistan";"Exportacao";0;"World";"640411";1556573;42379
+2016;585;"PLW";"Palau";"Exportacao";0;"World";"640411";600;16
+2016;591;"PAN";"Panama";"Exportacao";0;"World";"640411";88998256;1964285,643
+2016;600;"PRY";"Paraguay";"Exportacao";0;"World";"640411";25494;588
+2016;604;"PER";"Peru";"Exportacao";0;"World";"640411";30567,4;1290,35
+2016;608;"PHL";"Philippines";"Exportacao";0;"World";"640411";12884989;792245
+2016;616;"POL";"Poland";"Exportacao";0;"World";"640411";99206857;2007074
+2016;620;"PRT";"Portugal";"Exportacao";0;"World";"640411";11128074,643;426430,59
+2016;410;"KOR";"Rep. of Korea";"Exportacao";0;"World";"640411";6273928;260405
+2016;498;"MDA";"Rep. of Moldova";"Exportacao";0;"World";"640411";197598;23331
+2016;642;"ROU";"Romania";"Exportacao";0;"World";"640411";15632495;719295
+2016;643;"RUS";"Russian Federation";"Exportacao";0;"World";"640411";2038039,29;112028,84
+2016;646;"RWA";"Rwanda";"Exportacao";0;"World";"640411";1201,471;3860
+2016;662;"LCA";"Saint Lucia";"Exportacao";0;"World";"640411";233920;253
+2016;882;"WSM";"Samoa";"Exportacao";0;"World";"640411";8;NA
+2016;682;"SAU";"Saudi Arabia";"Exportacao";0;"World";"640411";623808,329;NA
+2016;686;"SEN";"Senegal";"Exportacao";0;"World";"640411";6350;831
+2016;688;"SRB";"Serbia";"Exportacao";0;"World";"640411";20528280;523031
+2016;702;"SGP";"Singapore";"Exportacao";0;"World";"640411";61104385,317;1348638,414
+2016;703;"SVK";"Slovakia";"Exportacao";0;"World";"640411";47632815,523;1699128,923
+2016;705;"SVN";"Slovenia";"Exportacao";0;"World";"640411";4294730,32;113712,24
+2016;710;"ZAF";"South Africa";"Exportacao";0;"World";"640411";8027212,88;0
+2016;724;"ESP";"Spain";"Exportacao";0;"World";"640411";100471497,152;3446573,969
+2016;144;"LKA";"Sri Lanka";"Exportacao";0;"World";"640411";1551219;42233
+2016;275;"PSE";"State of Palestine";"Exportacao";0;"World";"640411";941936;25645
+2016;752;"SWE";"Sweden";"Exportacao";0;"World";"640411";41023417,353;849717,456
+2016;757;"CHE";"Switzerland";"Exportacao";0;"World";"640411";11193148,895;160832,781
+2016;764;"THA";"Thailand";"Exportacao";0;"World";"640411";10823692,77;NA
+2016;788;"TUN";"Tunisia";"Exportacao";0;"World";"640411";327933;4609
+2016;792;"TUR";"Türkiye";"Exportacao";0;"World";"640411";9425293;686393
+2016;842;"USA";"USA";"Exportacao";0;"World";"640411";98445504;2172796,399
+2016;800;"UGA";"Uganda";"Exportacao";0;"World";"640411";191284;94529
+2016;804;"UKR";"Ukraine";"Exportacao";0;"World";"640411";11471,01;1203,54
+2016;784;"ARE";"United Arab Emirates";"Exportacao";0;"World";"640411";87751155,889;17876089,71
+2016;826;"GBR";"United Kingdom";"Exportacao";0;"World";"640411";303766562;13010864
+2016;834;"TZA";"United Rep. of Tanzania";"Exportacao";0;"World";"640411";15464;30136
+2016;858;"URY";"Uruguay";"Exportacao";0;"World";"640411";57248;4240
+2016;704;"VNM";"Viet Nam";"Exportacao";0;"World";"640411";3795981242,94;83781321,041
+2016;894;"ZMB";"Zambia";"Exportacao";0;"World";"640411";2989,15;65,974
+2016;76;"BRA";"Brazil";"Importacao";50;"Bangladesh";"640411";146494;10954
+2016;76;"BRA";"Brazil";"Importacao";116;"Cambodia";"640411";1395854;45770
+2016;76;"BRA";"Brazil";"Importacao";156;"China";"640411";7361025;181167
+2016;76;"BRA";"Brazil";"Importacao";446;"China, Macao SAR";"640411";12393;217
+2016;76;"BRA";"Brazil";"Importacao";699;"India";"640411";130416;7294
+2016;76;"BRA";"Brazil";"Importacao";360;"Indonesia";"640411";25614460;749457
+2016;76;"BRA";"Brazil";"Importacao";380;"Italy";"640411";59878;1082,387
+2016;76;"BRA";"Brazil";"Importacao";104;"Myanmar";"640411";6596;224
+2016;76;"BRA";"Brazil";"Importacao";490;"Other Asia, nes";"640411";1037309;172525
+2016;76;"BRA";"Brazil";"Importacao";591;"Panama";"640411";50;2
+2016;76;"BRA";"Brazil";"Importacao";620;"Portugal";"640411";494;5
+2016;76;"BRA";"Brazil";"Importacao";410;"Rep. of Korea";"640411";1307;158
+2016;76;"BRA";"Brazil";"Importacao";702;"Singapore";"640411";429343;47288
+2016;76;"BRA";"Brazil";"Importacao";724;"Spain";"640411";659;4
+2016;76;"BRA";"Brazil";"Importacao";757;"Switzerland";"640411";226;2
+2016;76;"BRA";"Brazil";"Importacao";764;"Thailand";"640411";171272;9592
+2016;76;"BRA";"Brazil";"Importacao";788;"Tunisia";"640411";4972;120
+2016;76;"BRA";"Brazil";"Importacao";842;"USA";"640411";4620;133,794
+2016;76;"BRA";"Brazil";"Importacao";704;"Viet Nam";"640411";70353238;1577441,149
+2016;76;"BRA";"Brazil";"Importacao";0;"World";"640411";106730606;2803436,33
+2017;20;"AND";"Andorra";"Exportacao";0;"World";"640411";450707,537;6002,04
+2017;24;"AGO";"Angola";"Exportacao";0;"World";"640411";37055,93;2799
+2017;28;"ATG";"Antigua and Barbuda";"Exportacao";0;"World";"640411";6946,678;39,28
+2017;32;"ARG";"Argentina";"Exportacao";0;"World";"640411";24548859,25;432824,6
+2017;51;"ARM";"Armenia";"Exportacao";0;"World";"640411";277765,52;3234,97
+2017;533;"ABW";"Aruba";"Exportacao";0;"World";"640411";31884,915;1720,2
+2017;36;"AUS";"Australia";"Exportacao";0;"World";"640411";6136618,571;136652,351
+2017;40;"AUT";"Austria";"Exportacao";0;"World";"640411";27745053,534;624164,393
+2017;31;"AZE";"Azerbaijan";"Exportacao";0;"World";"640411";955,22;5,9
+2017;44;"BHS";"Bahamas";"Exportacao";0;"World";"640411";1500;33,403
+2017;48;"BHR";"Bahrain";"Exportacao";0;"World";"640411";348227,846;13951,29
+2017;50;"BGD";"Bangladesh";"Exportacao";0;"World";"640411";31872761,878;709753,72
+2017;52;"BRB";"Barbados";"Exportacao";0;"World";"640411";1240177,5;NA
+2017;112;"BLR";"Belarus";"Exportacao";0;"World";"640411";436200;53475
+2017;56;"BEL";"Belgium";"Exportacao";0;"World";"640411";21013180,945;935835,864
+2017;84;"BLZ";"Belize";"Exportacao";0;"World";"640411";386863,24;22594,693
+2017;60;"BMU";"Bermuda";"Exportacao";0;"World";"640411";350;7,211
+2017;68;"BOL";"Bolivia (Plurinational State of)";"Exportacao";0;"World";"640411";60;3
+2017;70;"BIH";"Bosnia Herzegovina";"Exportacao";0;"World";"640411";28351296,56;373605,52
+2017;72;"BWA";"Botswana";"Exportacao";0;"World";"640411";3581,447;166,4
+2017;76;"BRA";"Brazil";"Exportacao";24;"Angola";"640411";124;22
+2017;76;"BRA";"Brazil";"Exportacao";32;"Argentina";"640411";14468248;502669,526
+2017;76;"BRA";"Brazil";"Exportacao";36;"Australia";"640411";9457;99
+2017;76;"BRA";"Brazil";"Exportacao";40;"Austria";"640411";420;2
+2017;76;"BRA";"Brazil";"Exportacao";56;"Belgium";"640411";451;2
+2017;76;"BRA";"Brazil";"Exportacao";68;"Bolivia (Plurinational State of)";"640411";1337440;45843
+2017;76;"BRA";"Brazil";"Exportacao";124;"Canada";"640411";158;44
+2017;76;"BRA";"Brazil";"Exportacao";152;"Chile";"640411";129595;4226,09
+2017;76;"BRA";"Brazil";"Exportacao";156;"China";"640411";3692;23
+2017;76;"BRA";"Brazil";"Exportacao";344;"China, Hong Kong SAR";"640411";1179;5
+2017;76;"BRA";"Brazil";"Exportacao";170;"Colombia";"640411";481756;17466
+2017;76;"BRA";"Brazil";"Exportacao";188;"Costa Rica";"640411";107460;4987,495
+2017;76;"BRA";"Brazil";"Exportacao";203;"Czechia";"640411";10213;351
+2017;76;"BRA";"Brazil";"Exportacao";214;"Dominican Rep.";"640411";376;7
+2017;76;"BRA";"Brazil";"Exportacao";218;"Ecuador";"640411";154735;4948
+2017;76;"BRA";"Brazil";"Exportacao";233;"Estonia";"640411";1055;3
+2017;76;"BRA";"Brazil";"Exportacao";246;"Finland";"640411";3870;60
+2017;76;"BRA";"Brazil";"Exportacao";251;"France";"640411";4567;116
+2017;76;"BRA";"Brazil";"Exportacao";276;"Germany";"640411";4242;28,452
+2017;76;"BRA";"Brazil";"Exportacao";320;"Guatemala";"640411";664;4
+2017;76;"BRA";"Brazil";"Exportacao";348;"Hungary";"640411";167;1
+2017;76;"BRA";"Brazil";"Exportacao";360;"Indonesia";"640411";155;1
+2017;76;"BRA";"Brazil";"Exportacao";372;"Ireland";"640411";228;1
+2017;76;"BRA";"Brazil";"Exportacao";376;"Israel";"640411";3477;84
+2017;76;"BRA";"Brazil";"Exportacao";380;"Italy";"640411";359;4,611
+2017;76;"BRA";"Brazil";"Exportacao";392;"Japan";"640411";209675;4946,133
+2017;76;"BRA";"Brazil";"Exportacao";398;"Kazakhstan";"640411";1563;15,479
+2017;76;"BRA";"Brazil";"Exportacao";414;"Kuwait";"640411";140;1
+2017;76;"BRA";"Brazil";"Exportacao";440;"Lithuania";"640411";178;4
+2017;76;"BRA";"Brazil";"Exportacao";442;"Luxembourg";"640411";246;3
+2017;76;"BRA";"Brazil";"Exportacao";480;"Mauritius";"640411";501;18
+2017;76;"BRA";"Brazil";"Exportacao";484;"Mexico";"640411";2868;31
+2017;76;"BRA";"Brazil";"Exportacao";528;"Netherlands";"640411";767;6
+2017;76;"BRA";"Brazil";"Exportacao";554;"New Zealand";"640411";163;1
+2017;76;"BRA";"Brazil";"Exportacao";512;"Oman";"640411";351;7,706
+2017;76;"BRA";"Brazil";"Exportacao";490;"Other Asia, nes";"640411";150208;3131
+2017;76;"BRA";"Brazil";"Exportacao";591;"Panama";"640411";176419;4931
+2017;76;"BRA";"Brazil";"Exportacao";600;"Paraguay";"640411";2665295;66894
+2017;76;"BRA";"Brazil";"Exportacao";604;"Peru";"640411";2361489;74388
+2017;76;"BRA";"Brazil";"Exportacao";616;"Poland";"640411";136;1
+2017;76;"BRA";"Brazil";"Exportacao";620;"Portugal";"640411";11531;79,893
+2017;76;"BRA";"Brazil";"Exportacao";410;"Rep. of Korea";"640411";533;5
+2017;76;"BRA";"Brazil";"Exportacao";642;"Romania";"640411";562;2
+2017;76;"BRA";"Brazil";"Exportacao";643;"Russian Federation";"640411";3388;22
+2017;76;"BRA";"Brazil";"Exportacao";682;"Saudi Arabia";"640411";90489;2510
+2017;76;"BRA";"Brazil";"Exportacao";703;"Slovakia";"640411";670;4
+2017;76;"BRA";"Brazil";"Exportacao";724;"Spain";"640411";317;2,282
+2017;76;"BRA";"Brazil";"Exportacao";752;"Sweden";"640411";443;2
+2017;76;"BRA";"Brazil";"Exportacao";757;"Switzerland";"640411";746;3
+2017;76;"BRA";"Brazil";"Exportacao";764;"Thailand";"640411";53132;1407
+2017;76;"BRA";"Brazil";"Exportacao";842;"USA";"640411";26391;1202,016
+2017;76;"BRA";"Brazil";"Exportacao";804;"Ukraine";"640411";61;2
+2017;76;"BRA";"Brazil";"Exportacao";784;"United Arab Emirates";"640411";152302;4162
+2017;76;"BRA";"Brazil";"Exportacao";826;"United Kingdom";"640411";4450;62
+2017;76;"BRA";"Brazil";"Exportacao";858;"Uruguay";"640411";618487;19705
+2017;76;"BRA";"Brazil";"Exportacao";0;"World";"640411";23257589;764546,683
+2017;96;"BRN";"Brunei Darussalam";"Exportacao";0;"World";"640411";8974,547;184,911
+2017;100;"BGR";"Bulgaria";"Exportacao";0;"World";"640411";2206345,19;70710
+2017;108;"BDI";"Burundi";"Exportacao";0;"World";"640411";3822,718;60
+2017;116;"KHM";"Cambodia";"Exportacao";0;"World";"640411";27480533,85;611946,062
+2017;124;"CAN";"Canada";"Exportacao";0;"World";"640411";10124373,755;225453,067
+2017;152;"CHL";"Chile";"Exportacao";0;"World";"640411";9419917,967;209766,002
+2017;156;"CHN";"China";"Exportacao";0;"World";"640411";785841860;38111605,007
+2017;344;"HKG";"China, Hong Kong SAR";"Exportacao";0;"World";"640411";203744963,987;4197946,498
+2017;446;"MAC";"China, Macao SAR";"Exportacao";0;"World";"640411";894978,052;38934
+2017;170;"COL";"Colombia";"Exportacao";0;"World";"640411";6173,37;290,58
+2017;188;"CRI";"Costa Rica";"Exportacao";0;"World";"640411";878190,165;28561,126
+2017;191;"HRV";"Croatia";"Exportacao";0;"World";"640411";8365771;160426,57
+2017;531;"CUW";"Curaçao";"Exportacao";0;"World";"640411";3743,039;83,351
+2017;196;"CYP";"Cyprus";"Exportacao";0;"World";"640411";415267,347;7652,021
+2017;203;"CZE";"Czechia";"Exportacao";0;"World";"640411";128452491;2533253,493
+2017;384;"CIV";"Côte d'Ivoire";"Exportacao";0;"World";"640411";1825,874;65
+2017;208;"DNK";"Denmark";"Exportacao";0;"World";"640411";97439785,172;2057429
+2017;214;"DOM";"Dominican Rep.";"Exportacao";0;"World";"640411";28147911,651;2568811,812
+2017;218;"ECU";"Ecuador";"Exportacao";0;"World";"640411";1338385,96;343050,03
+2017;818;"EGY";"Egypt";"Exportacao";0;"World";"640411";8731,176;194,429
+2017;222;"SLV";"El Salvador";"Exportacao";0;"World";"640411";197345,76;24399,26
+2017;233;"EST";"Estonia";"Exportacao";0;"World";"640411";3789548,457;205726,4
+2017;748;"SWZ";"Eswatini";"Exportacao";0;"World";"640411";58,493;5
+2017;231;"ETH";"Ethiopia";"Exportacao";0;"World";"640411";2710,664;460,73
+2017;242;"FJI";"Fiji";"Exportacao";0;"World";"640411";2337,173;52,045
+2017;246;"FIN";"Finland";"Exportacao";0;"World";"640411";8065715,713;107427,926
+2017;251;"FRA";"France";"Exportacao";0;"World";"640411";435279192,22;10272395,451
+2017;266;"GAB";"Gabon";"Exportacao";0;"World";"640411";53,22;1
+2017;270;"GMB";"Gambia";"Exportacao";0;"World";"640411";223,947;1190
+2017;268;"GEO";"Georgia";"Exportacao";0;"World";"640411";65838,56;4836,28
+2017;276;"DEU";"Germany";"Exportacao";0;"World";"640411";1357705816,25;28538025
+2017;288;"GHA";"Ghana";"Exportacao";0;"World";"640411";11101,347;41888,42
+2017;300;"GRC";"Greece";"Exportacao";0;"World";"640411";33488616,522;1050550
+2017;320;"GTM";"Guatemala";"Exportacao";0;"World";"640411";161094;29171
+2017;328;"GUY";"Guyana";"Exportacao";0;"World";"640411";2548,671;545
+2017;332;"HTI";"Haiti";"Exportacao";0;"World";"640411";156,696;10
+2017;340;"HND";"Honduras";"Exportacao";0;"World";"640411";3586,63;119,84
+2017;348;"HUN";"Hungary";"Exportacao";0;"World";"640411";23293031;1083543
+2017;352;"ISL";"Iceland";"Exportacao";0;"World";"640411";919,855;6
+2017;699;"IND";"India";"Exportacao";0;"World";"640411";192246009,852;3961022,879
+2017;360;"IDN";"Indonesia";"Exportacao";0;"World";"640411";956969475,69;44999639,46
+2017;364;"IRN";"Iran";"Exportacao";0;"World";"640411";9220251;704638
+2017;372;"IRL";"Ireland";"Exportacao";0;"World";"640411";2481432,432;115165,097
+2017;376;"ISR";"Israel";"Exportacao";0;"World";"640411";2364000;48707,685
+2017;380;"ITA";"Italy";"Exportacao";0;"World";"640411";216754541,442;4306640
+2017;388;"JAM";"Jamaica";"Exportacao";0;"World";"640411";46635,8;758,75
+2017;392;"JPN";"Japan";"Exportacao";0;"World";"640411";3863527,274;86034,366
+2017;400;"JOR";"Jordan";"Exportacao";0;"World";"640411";49019,729;4742,5
+2017;398;"KAZ";"Kazakhstan";"Exportacao";0;"World";"640411";84248,15;10027,38
+2017;404;"KEN";"Kenya";"Exportacao";0;"World";"640411";7978,251;2361,34
+2017;414;"KWT";"Kuwait";"Exportacao";0;"World";"640411";207236,786;11561,21
+2017;417;"KGZ";"Kyrgyzstan";"Exportacao";0;"World";"640411";31417;6073
+2017;428;"LVA";"Latvia";"Exportacao";0;"World";"640411";4736527,626;108353,306
+2017;422;"LBN";"Lebanon";"Exportacao";0;"World";"640411";57524;1280,964
+2017;426;"LSO";"Lesotho";"Exportacao";0;"World";"640411";96462,442;9274
+2017;440;"LTU";"Lithuania";"Exportacao";0;"World";"640411";4206826;99344,45
+2017;442;"LUX";"Luxembourg";"Exportacao";0;"World";"640411";31210971,346;1033963,6
+2017;450;"MDG";"Madagascar";"Exportacao";0;"World";"640411";1130,575;101
+2017;454;"MWI";"Malawi";"Exportacao";0;"World";"640411";1232,275;561,15
+2017;458;"MYS";"Malaysia";"Exportacao";0;"World";"640411";13838302,432;308156,12
+2017;470;"MLT";"Malta";"Exportacao";0;"World";"640411";149913,966;3393
+2017;480;"MUS";"Mauritius";"Exportacao";0;"World";"640411";644217,321;13273,407
+2017;484;"MEX";"Mexico";"Exportacao";0;"World";"640411";44322311;986984,599
+2017;499;"MNE";"Montenegro";"Exportacao";0;"World";"640411";401,198;6
+2017;500;"MSR";"Montserrat";"Exportacao";0;"World";"640411";1912,917;5
+2017;504;"MAR";"Morocco";"Exportacao";0;"World";"640411";762673,479;32659,47
+2017;104;"MMR";"Myanmar";"Exportacao";0;"World";"640411";50674697,6;1141902,035
+2017;516;"NAM";"Namibia";"Exportacao";0;"World";"640411";4916,293;422,3
+2017;528;"NLD";"Netherlands";"Exportacao";0;"World";"640411";335709646,811;6493445
+2017;554;"NZL";"New Zealand";"Exportacao";0;"World";"640411";553471,9;12324,904
+2017;558;"NIC";"Nicaragua";"Exportacao";0;"World";"640411";4505084,59;191515,18
+2017;807;"MKD";"North Macedonia";"Exportacao";0;"World";"640411";174157,87;2675,385
+2017;579;"NOR";"Norway";"Exportacao";0;"World";"640411";2667978,662;32490
+2017;512;"OMN";"Oman";"Exportacao";0;"World";"640411";5667583,365;131144
+2017;490;"S19";"Other Asia, nes";"Exportacao";0;"World";"640411";7040190,56;242009
+2017;586;"PAK";"Pakistan";"Exportacao";0;"World";"640411";957806,034;19734,566
+2017;591;"PAN";"Panama";"Exportacao";0;"World";"640411";80970653;1803082,594
+2017;600;"PRY";"Paraguay";"Exportacao";0;"World";"640411";1893;6
+2017;604;"PER";"Peru";"Exportacao";0;"World";"640411";116455,75;9251,87
+2017;608;"PHL";"Philippines";"Exportacao";0;"World";"640411";21714;1354,47
+2017;616;"POL";"Poland";"Exportacao";0;"World";"640411";125546666;2680400,873
+2017;620;"PRT";"Portugal";"Exportacao";0;"World";"640411";15873064,925;546044,878
+2017;410;"KOR";"Rep. of Korea";"Exportacao";0;"World";"640411";9973508;370955,1
+2017;498;"MDA";"Rep. of Moldova";"Exportacao";0;"World";"640411";460300;18399
+2017;642;"ROU";"Romania";"Exportacao";0;"World";"640411";10249721,12;287798,474
+2017;643;"RUS";"Russian Federation";"Exportacao";0;"World";"640411";2884347,8;136472,168
+2017;646;"RWA";"Rwanda";"Exportacao";0;"World";"640411";6497,236;1420
+2017;662;"LCA";"Saint Lucia";"Exportacao";0;"World";"640411";185268,174;1662,238
+2017;682;"SAU";"Saudi Arabia";"Exportacao";0;"World";"640411";1005689,039;27387
+2017;686;"SEN";"Senegal";"Exportacao";0;"World";"640411";3654,587;950
+2017;688;"SRB";"Serbia";"Exportacao";0;"World";"640411";23285339;596463,894
+2017;702;"SGP";"Singapore";"Exportacao";0;"World";"640411";93687347,62;2086262,362
+2017;703;"SVK";"Slovakia";"Exportacao";0;"World";"640411";50405341,599;1582969
+2017;705;"SVN";"Slovenia";"Exportacao";0;"World";"640411";4473699,63;97004,86
+2017;710;"ZAF";"South Africa";"Exportacao";0;"World";"640411";8649936,863;192619,795
+2017;724;"ESP";"Spain";"Exportacao";0;"World";"640411";112193275,582;4525308,563
+2017;144;"LKA";"Sri Lanka";"Exportacao";0;"World";"640411";1180292,575;NA
+2017;275;"PSE";"State of Palestine";"Exportacao";0;"World";"640411";760071,383;16925,533
+2017;740;"SUR";"Suriname";"Exportacao";0;"World";"640411";3678,5;183
+2017;752;"SWE";"Sweden";"Exportacao";0;"World";"640411";48402240,624;974975,306
+2017;757;"CHE";"Switzerland";"Exportacao";0;"World";"640411";44214197,841;364683,204
+2017;762;"TJK";"Tajikistan";"Exportacao";0;"World";"640411";115;2,561
+2017;764;"THA";"Thailand";"Exportacao";0;"World";"640411";9490554,62;697299,62
+2017;626;"TLS";"Timor-Leste";"Exportacao";0;"World";"640411";5313,83;4170
+2017;776;"TON";"Tonga";"Exportacao";0;"World";"640411";179,697;4,002
+2017;780;"TTO";"Trinidad and Tobago";"Exportacao";0;"World";"640411";147,503;55
+2017;788;"TUN";"Tunisia";"Exportacao";0;"World";"640411";462751,529;8558
+2017;792;"TUR";"Türkiye";"Exportacao";0;"World";"640411";11073832;811143
+2017;842;"USA";"USA";"Exportacao";0;"World";"640411";107967260;2404252,405
+2017;800;"UGA";"Uganda";"Exportacao";0;"World";"640411";35774,55;13690
+2017;804;"UKR";"Ukraine";"Exportacao";0;"World";"640411";91060,77;18043,93
+2017;784;"ARE";"United Arab Emirates";"Exportacao";0;"World";"640411";192482680,064;24946584
+2017;826;"GBR";"United Kingdom";"Exportacao";0;"World";"640411";253443897,527;9015768,165
+2017;834;"TZA";"United Rep. of Tanzania";"Exportacao";0;"World";"640411";20879,18;23560,13
+2017;858;"URY";"Uruguay";"Exportacao";0;"World";"640411";1834;146,86
+2017;860;"UZB";"Uzbekistan";"Exportacao";0;"World";"640411";6293;140,135
+2017;704;"VNM";"Viet Nam";"Exportacao";0;"World";"640411";4663987439,1;103859290,459
+2017;894;"ZMB";"Zambia";"Exportacao";0;"World";"640411";29685,177;661,04
+2017;716;"ZWE";"Zimbabwe";"Exportacao";0;"World";"640411";2681,3;131,14
+2017;76;"BRA";"Brazil";"Importacao";50;"Bangladesh";"640411";971832;76735
+2017;76;"BRA";"Brazil";"Importacao";116;"Cambodia";"640411";1116152;44520
+2017;76;"BRA";"Brazil";"Importacao";156;"China";"640411";6198648;153253
+2017;76;"BRA";"Brazil";"Importacao";276;"Germany";"640411";100;2,944
+2017;76;"BRA";"Brazil";"Importacao";360;"Indonesia";"640411";15378612;411567
+2017;76;"BRA";"Brazil";"Importacao";380;"Italy";"640411";270660;5437
+2017;76;"BRA";"Brazil";"Importacao";392;"Japan";"640411";7007;81
+2017;76;"BRA";"Brazil";"Importacao";104;"Myanmar";"640411";614593;19714
+2017;76;"BRA";"Brazil";"Importacao";490;"Other Asia, nes";"640411";1743283;294501
+2017;76;"BRA";"Brazil";"Importacao";410;"Rep. of Korea";"640411";3539;91
+2017;76;"BRA";"Brazil";"Importacao";642;"Romania";"640411";106024;2679
+2017;76;"BRA";"Brazil";"Importacao";702;"Singapore";"640411";78152;9252
+2017;76;"BRA";"Brazil";"Importacao";757;"Switzerland";"640411";1738;14,53
+2017;76;"BRA";"Brazil";"Importacao";764;"Thailand";"640411";45663;690
+2017;76;"BRA";"Brazil";"Importacao";842;"USA";"640411";2468;209,266
+2017;76;"BRA";"Brazil";"Importacao";858;"Uruguay";"640411";918;27,046
+2017;76;"BRA";"Brazil";"Importacao";704;"Viet Nam";"640411";60486680;1579328
+2017;76;"BRA";"Brazil";"Importacao";0;"World";"640411";87026069;2598101,785
+2018;20;"AND";"Andorra";"Exportacao";0;"World";"640411";702019,917;9429,903
+2018;24;"AGO";"Angola";"Exportacao";0;"World";"640411";1109,86;64
+2018;32;"ARG";"Argentina";"Exportacao";0;"World";"640411";34374,6;872,97
+2018;51;"ARM";"Armenia";"Exportacao";0;"World";"640411";737870,06;11916,79
+2018;533;"ABW";"Aruba";"Exportacao";0;"World";"640411";259,777;292
+2018;36;"AUS";"Australia";"Exportacao";0;"World";"640411";4315233,503;81746,34
+2018;40;"AUT";"Austria";"Exportacao";0;"World";"640411";48929703,741;1018559,074
+2018;31;"AZE";"Azerbaijan";"Exportacao";0;"World";"640411";5157,76;8,06
+2018;44;"BHS";"Bahamas";"Exportacao";0;"World";"640411";49,99;0,947
+2018;48;"BHR";"Bahrain";"Exportacao";0;"World";"640411";2716378,548;69542,77
+2018;50;"BGD";"Bangladesh";"Exportacao";0;"World";"640411";24530074,97;464689,536
+2018;52;"BRB";"Barbados";"Exportacao";0;"World";"640411";626468,5;20742
+2018;112;"BLR";"Belarus";"Exportacao";0;"World";"640411";653000;85189
+2018;56;"BEL";"Belgium";"Exportacao";0;"World";"640411";20135493,331;861309,03
+2018;84;"BLZ";"Belize";"Exportacao";0;"World";"640411";592365,33;18655,759
+2018;204;"BEN";"Benin";"Exportacao";0;"World";"640411";719,788;725
+2018;60;"BMU";"Bermuda";"Exportacao";0;"World";"640411";160;3,031
+2018;68;"BOL";"Bolivia (Plurinational State of)";"Exportacao";0;"World";"640411";330;14,5
+2018;70;"BIH";"Bosnia Herzegovina";"Exportacao";0;"World";"640411";31059158,02;439109,78
+2018;72;"BWA";"Botswana";"Exportacao";0;"World";"640411";63172,616;9208,67
+2018;76;"BRA";"Brazil";"Exportacao";24;"Angola";"640411";599;27
+2018;76;"BRA";"Brazil";"Exportacao";32;"Argentina";"640411";18140981;579999
+2018;76;"BRA";"Brazil";"Exportacao";36;"Australia";"640411";12228;282
+2018;76;"BRA";"Brazil";"Exportacao";68;"Bolivia (Plurinational State of)";"640411";1026513;45372,296
+2018;76;"BRA";"Brazil";"Exportacao";124;"Canada";"640411";482;17,572
+2018;76;"BRA";"Brazil";"Exportacao";152;"Chile";"640411";27530;235
+2018;76;"BRA";"Brazil";"Exportacao";156;"China";"640411";158;5,068
+2018;76;"BRA";"Brazil";"Exportacao";344;"China, Hong Kong SAR";"640411";774;18
+2018;76;"BRA";"Brazil";"Exportacao";170;"Colombia";"640411";589790;23762,542
+2018;76;"BRA";"Brazil";"Exportacao";188;"Costa Rica";"640411";2028;24
+2018;76;"BRA";"Brazil";"Exportacao";203;"Czechia";"640411";56787;1867
+2018;76;"BRA";"Brazil";"Exportacao";218;"Ecuador";"640411";681845;20495
+2018;76;"BRA";"Brazil";"Exportacao";222;"El Salvador";"640411";49;1
+2018;76;"BRA";"Brazil";"Exportacao";246;"Finland";"640411";68;2,181
+2018;76;"BRA";"Brazil";"Exportacao";276;"Germany";"640411";1167;36,383
+2018;76;"BRA";"Brazil";"Exportacao";320;"Guatemala";"640411";4167;92
+2018;76;"BRA";"Brazil";"Exportacao";624;"Guinea-Bissau";"640411";46;4
+2018;76;"BRA";"Brazil";"Exportacao";328;"Guyana";"640411";6302;375
+2018;76;"BRA";"Brazil";"Exportacao";372;"Ireland";"640411";469;9
+2018;76;"BRA";"Brazil";"Exportacao";380;"Italy";"640411";244;8
+2018;76;"BRA";"Brazil";"Exportacao";392;"Japan";"640411";11180;334
+2018;76;"BRA";"Brazil";"Exportacao";398;"Kazakhstan";"640411";134;1
+2018;76;"BRA";"Brazil";"Exportacao";484;"Mexico";"640411";7511;116
+2018;76;"BRA";"Brazil";"Exportacao";528;"Netherlands";"640411";296;7,849
+2018;76;"BRA";"Brazil";"Exportacao";558;"Nicaragua";"640411";12;1
+2018;76;"BRA";"Brazil";"Exportacao";579;"Norway";"640411";698;14
+2018;76;"BRA";"Brazil";"Exportacao";490;"Other Asia, nes";"640411";47298;854
+2018;76;"BRA";"Brazil";"Exportacao";591;"Panama";"640411";137600;3723
+2018;76;"BRA";"Brazil";"Exportacao";600;"Paraguay";"640411";2361084;67375
+2018;76;"BRA";"Brazil";"Exportacao";604;"Peru";"640411";3673687;112241
+2018;76;"BRA";"Brazil";"Exportacao";616;"Poland";"640411";478;9
+2018;76;"BRA";"Brazil";"Exportacao";620;"Portugal";"640411";1605;36,137
+2018;76;"BRA";"Brazil";"Exportacao";410;"Rep. of Korea";"640411";2740;150
+2018;76;"BRA";"Brazil";"Exportacao";643;"Russian Federation";"640411";4289;113
+2018;76;"BRA";"Brazil";"Exportacao";682;"Saudi Arabia";"640411";39104;989
+2018;76;"BRA";"Brazil";"Exportacao";703;"Slovakia";"640411";386;13,902
+2018;76;"BRA";"Brazil";"Exportacao";710;"South Africa";"640411";113;14
+2018;76;"BRA";"Brazil";"Exportacao";724;"Spain";"640411";608;4
+2018;76;"BRA";"Brazil";"Exportacao";764;"Thailand";"640411";64194;1487
+2018;76;"BRA";"Brazil";"Exportacao";780;"Trinidad and Tobago";"640411";608;6
+2018;76;"BRA";"Brazil";"Exportacao";842;"USA";"640411";44207;1407,119
+2018;76;"BRA";"Brazil";"Exportacao";784;"United Arab Emirates";"640411";117068;3413
+2018;76;"BRA";"Brazil";"Exportacao";826;"United Kingdom";"640411";767;17
+2018;76;"BRA";"Brazil";"Exportacao";858;"Uruguay";"640411";406312;16766
+2018;76;"BRA";"Brazil";"Exportacao";704;"Viet Nam";"640411";54258;1330
+2018;76;"BRA";"Brazil";"Exportacao";0;"World";"640411";27528464;883054,05
+2018;96;"BRN";"Brunei Darussalam";"Exportacao";0;"World";"640411";1210,831;NA
+2018;100;"BGR";"Bulgaria";"Exportacao";0;"World";"640411";2065025,985;75680
+2018;854;"BFA";"Burkina Faso";"Exportacao";0;"World";"640411";1722,273;4730
+2018;108;"BDI";"Burundi";"Exportacao";0;"World";"640411";306,163;300
+2018;116;"KHM";"Cambodia";"Exportacao";0;"World";"640411";25806482,08;488869,365
+2018;120;"CMR";"Cameroon";"Exportacao";0;"World";"640411";94,524;1
+2018;124;"CAN";"Canada";"Exportacao";0;"World";"640411";19926493,551;377480,829
+2018;152;"CHL";"Chile";"Exportacao";0;"World";"640411";21345033,195;404353,17
+2018;156;"CHN";"China";"Exportacao";0;"World";"640411";963743537;47317951,552
+2018;344;"HKG";"China, Hong Kong SAR";"Exportacao";0;"World";"640411";242322931,254;4590484,562
+2018;446;"MAC";"China, Macao SAR";"Exportacao";0;"World";"640411";2913179,233;117356
+2018;170;"COL";"Colombia";"Exportacao";0;"World";"640411";119034,37;6053,46
+2018;188;"CRI";"Costa Rica";"Exportacao";0;"World";"640411";102865,62;NA
+2018;191;"HRV";"Croatia";"Exportacao";0;"World";"640411";9594394;182775,85
+2018;196;"CYP";"Cyprus";"Exportacao";0;"World";"640411";536665,65;9814,886
+2018;203;"CZE";"Czechia";"Exportacao";0;"World";"640411";89373364;1807374,721
+2018;384;"CIV";"Côte d'Ivoire";"Exportacao";0;"World";"640411";565,762;12
+2018;208;"DNK";"Denmark";"Exportacao";0;"World";"640411";45879175,468;943477
+2018;212;"DMA";"Dominica";"Exportacao";0;"World";"640411";12,963;0,246
+2018;214;"DOM";"Dominican Rep.";"Exportacao";0;"World";"640411";23391480,4;2110366,25
+2018;218;"ECU";"Ecuador";"Exportacao";0;"World";"640411";1096850,17;246716,98
+2018;818;"EGY";"Egypt";"Exportacao";0;"World";"640411";9591;181,689
+2018;222;"SLV";"El Salvador";"Exportacao";0;"World";"640411";99233,51;6463,04
+2018;233;"EST";"Estonia";"Exportacao";0;"World";"640411";5228145,353;222096,5
+2018;231;"ETH";"Ethiopia";"Exportacao";0;"World";"640411";3259,962;248,58
+2018;242;"FJI";"Fiji";"Exportacao";0;"World";"640411";5050,342;95,672
+2018;246;"FIN";"Finland";"Exportacao";0;"World";"640411";9761551,233;119651,423
+2018;251;"FRA";"France";"Exportacao";0;"World";"640411";458357427,676;8682969,806
+2018;266;"GAB";"Gabon";"Exportacao";0;"World";"640411";1844,902;54
+2018;268;"GEO";"Georgia";"Exportacao";0;"World";"640411";23408,397;2851,01
+2018;276;"DEU";"Germany";"Exportacao";0;"World";"640411";1632139290,606;32988937
+2018;288;"GHA";"Ghana";"Exportacao";0;"World";"640411";27294,181;32149,766
+2018;300;"GRC";"Greece";"Exportacao";0;"World";"640411";36601583,599;980733
+2018;320;"GTM";"Guatemala";"Exportacao";0;"World";"640411";75932;11243
+2018;328;"GUY";"Guyana";"Exportacao";0;"World";"640411";389,954;230
+2018;340;"HND";"Honduras";"Exportacao";0;"World";"640411";800;69,76
+2018;348;"HUN";"Hungary";"Exportacao";0;"World";"640411";9011212;390126,082
+2018;352;"ISL";"Iceland";"Exportacao";0;"World";"640411";6547,56;130
+2018;699;"IND";"India";"Exportacao";0;"World";"640411";177875856,729;3369620,737
+2018;360;"IDN";"Indonesia";"Exportacao";0;"World";"640411";1186360140;58257354,57
+2018;364;"IRN";"Iran";"Exportacao";0;"World";"640411";7522309;772016
+2018;372;"IRL";"Ireland";"Exportacao";0;"World";"640411";2014146,571;135617
+2018;376;"ISR";"Israel";"Exportacao";0;"World";"640411";1761000;33359,795
+2018;380;"ITA";"Italy";"Exportacao";0;"World";"640411";262380823,944;4262319
+2018;388;"JAM";"Jamaica";"Exportacao";0;"World";"640411";3435,2;329,39
+2018;392;"JPN";"Japan";"Exportacao";0;"World";"640411";2170732,572;41121,632
+2018;400;"JOR";"Jordan";"Exportacao";0;"World";"640411";39998,6;3990
+2018;398;"KAZ";"Kazakhstan";"Exportacao";0;"World";"640411";132130,85;9275,98
+2018;404;"KEN";"Kenya";"Exportacao";0;"World";"640411";4425,962;1043,8
+2018;414;"KWT";"Kuwait";"Exportacao";0;"World";"640411";543983;30623,53
+2018;417;"KGZ";"Kyrgyzstan";"Exportacao";0;"World";"640411";101;6
+2018;418;"LAO";"Lao People's Dem. Rep.";"Exportacao";0;"World";"640411";21600;409,183
+2018;428;"LVA";"Latvia";"Exportacao";0;"World";"640411";6171273,527;143993,945
+2018;422;"LBN";"Lebanon";"Exportacao";0;"World";"640411";102524;1942,18
+2018;426;"LSO";"Lesotho";"Exportacao";0;"World";"640411";10704,51;1296,6
+2018;440;"LTU";"Lithuania";"Exportacao";0;"World";"640411";6739871;156619,7
+2018;442;"LUX";"Luxembourg";"Exportacao";0;"World";"640411";56369500,855;1784792,529
+2018;450;"MDG";"Madagascar";"Exportacao";0;"World";"640411";6935,239;266
+2018;454;"MWI";"Malawi";"Exportacao";0;"World";"640411";234,864;510
+2018;458;"MYS";"Malaysia";"Exportacao";0;"World";"640411";16946170,187;321022,58
+2018;470;"MLT";"Malta";"Exportacao";0;"World";"640411";235644,706;3557
+2018;480;"MUS";"Mauritius";"Exportacao";0;"World";"640411";1816751,194;46227
+2018;484;"MEX";"Mexico";"Exportacao";0;"World";"640411";80662396;1528041,451
+2018;499;"MNE";"Montenegro";"Exportacao";0;"World";"640411";19754,172;333
+2018;504;"MAR";"Morocco";"Exportacao";0;"World";"640411";1585772,885;51471,04
+2018;104;"MMR";"Myanmar";"Exportacao";0;"World";"640411";138266573,67;2661281,524
+2018;516;"NAM";"Namibia";"Exportacao";0;"World";"640411";189268,719;0
+2018;528;"NLD";"Netherlands";"Exportacao";0;"World";"640411";349403258,043;6975583
+2018;554;"NZL";"New Zealand";"Exportacao";0;"World";"640411";595971,339;11289,882
+2018;558;"NIC";"Nicaragua";"Exportacao";0;"World";"640411";4052932,99;214858,09
+2018;562;"NER";"Niger";"Exportacao";0;"World";"640411";14237,407;12369
+2018;807;"MKD";"North Macedonia";"Exportacao";0;"World";"640411";249380,03;4023
+2018;579;"NOR";"Norway";"Exportacao";0;"World";"640411";5466108,322;58151
+2018;512;"OMN";"Oman";"Exportacao";0;"World";"640411";8905302,189;246345
+2018;490;"S19";"Other Asia, nes";"Exportacao";0;"World";"640411";9946906,12;382572,55
+2018;586;"PAK";"Pakistan";"Exportacao";0;"World";"640411";572703,662;NA
+2018;591;"PAN";"Panama";"Exportacao";0;"World";"640411";125051983;2368942,941
+2018;600;"PRY";"Paraguay";"Exportacao";0;"World";"640411";158976;1870
+2018;604;"PER";"Peru";"Exportacao";0;"World";"640411";305748,77;13017,49
+2018;608;"PHL";"Philippines";"Exportacao";0;"World";"640411";3406537;64532,298
+2018;616;"POL";"Poland";"Exportacao";0;"World";"640411";187063630;3664314,86
+2018;620;"PRT";"Portugal";"Exportacao";0;"World";"640411";16731132,887;544196,352
+2018;410;"KOR";"Rep. of Korea";"Exportacao";0;"World";"640411";18139324;437554,53
+2018;498;"MDA";"Rep. of Moldova";"Exportacao";0;"World";"640411";404500;4922
+2018;642;"ROU";"Romania";"Exportacao";0;"World";"640411";15217678,09;492970,244
+2018;643;"RUS";"Russian Federation";"Exportacao";0;"World";"640411";2930308,19;130046,29
+2018;646;"RWA";"Rwanda";"Exportacao";0;"World";"640411";304,037;NA
+2018;662;"LCA";"Saint Lucia";"Exportacao";0;"World";"640411";490114,35;4433,955
+2018;682;"SAU";"Saudi Arabia";"Exportacao";0;"World";"640411";923067,849;17486,289
+2018;686;"SEN";"Senegal";"Exportacao";0;"World";"640411";9211,744;1097
+2018;688;"SRB";"Serbia";"Exportacao";0;"World";"640411";24185800;538881,983
+2018;702;"SGP";"Singapore";"Exportacao";0;"World";"640411";100551950,123;1904822,512
+2018;703;"SVK";"Slovakia";"Exportacao";0;"World";"640411";58930049,543;1692663
+2018;705;"SVN";"Slovenia";"Exportacao";0;"World";"640411";4804436,23;98787,13
+2018;710;"ZAF";"South Africa";"Exportacao";0;"World";"640411";6841558,481;129604,196
+2018;724;"ESP";"Spain";"Exportacao";0;"World";"640411";117835791,652;4014458,235
+2018;275;"PSE";"State of Palestine";"Exportacao";0;"World";"640411";127752,488;2420,1
+2018;752;"SWE";"Sweden";"Exportacao";0;"World";"640411";60467318,072;1176164,132
+2018;757;"CHE";"Switzerland";"Exportacao";0;"World";"640411";72966010,385;596753,103
+2018;764;"THA";"Thailand";"Exportacao";0;"World";"640411";6077328,23;250860,359
+2018;776;"TON";"Tonga";"Exportacao";0;"World";"640411";77,815;1,474
+2018;780;"TTO";"Trinidad and Tobago";"Exportacao";0;"World";"640411";15,065;8
+2018;788;"TUN";"Tunisia";"Exportacao";0;"World";"640411";595909,752;11907
+2018;792;"TUR";"Türkiye";"Exportacao";0;"World";"640411";14567995;1136653
+2018;842;"USA";"USA";"Exportacao";0;"World";"640411";172661267;3270837,293
+2018;800;"UGA";"Uganda";"Exportacao";0;"World";"640411";6951;14210
+2018;804;"UKR";"Ukraine";"Exportacao";0;"World";"640411";82727,96;22971,75
+2018;784;"ARE";"United Arab Emirates";"Exportacao";0;"World";"640411";214265211,124;30982193,831
+2018;826;"GBR";"United Kingdom";"Exportacao";0;"World";"640411";382997048,911;NA
+2018;834;"TZA";"United Rep. of Tanzania";"Exportacao";0;"World";"640411";8357,404;NA
+2018;858;"URY";"Uruguay";"Exportacao";0;"World";"640411";292229;6852,7
+2018;860;"UZB";"Uzbekistan";"Exportacao";0;"World";"640411";1079;20,44
+2018;704;"VNM";"Viet Nam";"Exportacao";0;"World";"640411";4749936285,72;89981204,319
+2018;76;"BRA";"Brazil";"Importacao";32;"Argentina";"640411";169;5,466
+2018;76;"BRA";"Brazil";"Importacao";50;"Bangladesh";"640411";1672512;118656
+2018;76;"BRA";"Brazil";"Importacao";76;"Brazil";"640411";1425;21,138
+2018;76;"BRA";"Brazil";"Importacao";116;"Cambodia";"640411";961182;46610
+2018;76;"BRA";"Brazil";"Importacao";156;"China";"640411";13987209;320067,092
+2018;76;"BRA";"Brazil";"Importacao";276;"Germany";"640411";50;2,397
+2018;76;"BRA";"Brazil";"Importacao";699;"India";"640411";852788;33314
+2018;76;"BRA";"Brazil";"Importacao";360;"Indonesia";"640411";26537902;964614
+2018;76;"BRA";"Brazil";"Importacao";380;"Italy";"640411";250842;7473,224
+2018;76;"BRA";"Brazil";"Importacao";392;"Japan";"640411";1931;21
+2018;76;"BRA";"Brazil";"Importacao";484;"Mexico";"640411";39396;3804
+2018;76;"BRA";"Brazil";"Importacao";104;"Myanmar";"640411";636974;27753
+2018;76;"BRA";"Brazil";"Importacao";528;"Netherlands";"640411";3330;132,932
+2018;76;"BRA";"Brazil";"Importacao";490;"Other Asia, nes";"640411";368404;35395
+2018;76;"BRA";"Brazil";"Importacao";586;"Pakistan";"640411";981;17
+2018;76;"BRA";"Brazil";"Importacao";410;"Rep. of Korea";"640411";1264;18
+2018;76;"BRA";"Brazil";"Importacao";642;"Romania";"640411";181261;5035
+2018;76;"BRA";"Brazil";"Importacao";724;"Spain";"640411";2684;221
+2018;76;"BRA";"Brazil";"Importacao";757;"Switzerland";"640411";9254;35,965
+2018;76;"BRA";"Brazil";"Importacao";764;"Thailand";"640411";746;28
+2018;76;"BRA";"Brazil";"Importacao";792;"Türkiye";"640411";8134;881
+2018;76;"BRA";"Brazil";"Importacao";842;"USA";"640411";724;81
+2018;76;"BRA";"Brazil";"Importacao";704;"Viet Nam";"640411";96714261;3079166
+2018;76;"BRA";"Brazil";"Importacao";0;"World";"640411";142233423;4643352,215
+2019;20;"AND";"Andorra";"Exportacao";0;"World";"640411";774306,699;11605,77
+2019;24;"AGO";"Angola";"Exportacao";0;"World";"640411";4579,31;NA
+2019;51;"ARM";"Armenia";"Exportacao";0;"World";"640411";6257,74;106,5
+2019;533;"ABW";"Aruba";"Exportacao";0;"World";"640411";41,899;20
+2019;36;"AUS";"Australia";"Exportacao";0;"World";"640411";4516150,363;87191,331
+2019;40;"AUT";"Austria";"Exportacao";0;"World";"640411";67101244,634;1440893,714
+2019;31;"AZE";"Azerbaijan";"Exportacao";0;"World";"640411";1264,59;23,68
+2019;48;"BHR";"Bahrain";"Exportacao";0;"World";"640411";817352,21;29820,89
+2019;52;"BRB";"Barbados";"Exportacao";0;"World";"640411";254924;6545
+2019;112;"BLR";"Belarus";"Exportacao";0;"World";"640411";810700;46472
+2019;56;"BEL";"Belgium";"Exportacao";0;"World";"640411";17729089,741;0
+2019;84;"BLZ";"Belize";"Exportacao";0;"World";"640411";15840,835;632,759
+2019;204;"BEN";"Benin";"Exportacao";0;"World";"640411";2560,11;NA
+2019;60;"BMU";"Bermuda";"Exportacao";0;"World";"640411";2218;16
+2019;68;"BOL";"Bolivia (Plurinational State of)";"Exportacao";0;"World";"640411";2376;207
+2019;70;"BIH";"Bosnia Herzegovina";"Exportacao";0;"World";"640411";35077527,91;673656,62
+2019;72;"BWA";"Botswana";"Exportacao";0;"World";"640411";2667,456;301,7
+2019;76;"BRA";"Brazil";"Exportacao";24;"Angola";"640411";819;32,775
+2019;76;"BRA";"Brazil";"Exportacao";32;"Argentina";"640411";14685043;543040,771
+2019;76;"BRA";"Brazil";"Exportacao";36;"Australia";"640411";14482;375
+2019;76;"BRA";"Brazil";"Exportacao";68;"Bolivia (Plurinational State of)";"640411";1416202;55788,727
+2019;76;"BRA";"Brazil";"Exportacao";124;"Canada";"640411";129;8,399
+2019;76;"BRA";"Brazil";"Exportacao";152;"Chile";"640411";47062;2223,697
+2019;76;"BRA";"Brazil";"Exportacao";156;"China";"640411";329;6
+2019;76;"BRA";"Brazil";"Exportacao";344;"China, Hong Kong SAR";"640411";3774;127
+2019;76;"BRA";"Brazil";"Exportacao";170;"Colombia";"640411";677114;27522,561
+2019;76;"BRA";"Brazil";"Exportacao";188;"Costa Rica";"640411";20015;1131,603
+2019;76;"BRA";"Brazil";"Exportacao";196;"Cyprus";"640411";224;8,266
+2019;76;"BRA";"Brazil";"Exportacao";203;"Czechia";"640411";54416;2023
+2019;76;"BRA";"Brazil";"Exportacao";218;"Ecuador";"640411";920168;32452
+2019;76;"BRA";"Brazil";"Exportacao";251;"France";"640411";609237;18418
+2019;76;"BRA";"Brazil";"Exportacao";258;"French Polynesia";"640411";9330;520
+2019;76;"BRA";"Brazil";"Exportacao";268;"Georgia";"640411";80;1
+2019;76;"BRA";"Brazil";"Exportacao";276;"Germany";"640411";1050;30,831
+2019;76;"BRA";"Brazil";"Exportacao";320;"Guatemala";"640411";521;5
+2019;76;"BRA";"Brazil";"Exportacao";624;"Guinea-Bissau";"640411";80;7
+2019;76;"BRA";"Brazil";"Exportacao";328;"Guyana";"640411";22496;1687
+2019;76;"BRA";"Brazil";"Exportacao";372;"Ireland";"640411";534;16
+2019;76;"BRA";"Brazil";"Exportacao";376;"Israel";"640411";762;9
+2019;76;"BRA";"Brazil";"Exportacao";380;"Italy";"640411";1426;62
+2019;76;"BRA";"Brazil";"Exportacao";392;"Japan";"640411";4521;71
+2019;76;"BRA";"Brazil";"Exportacao";584;"Marshall Isds";"640411";251;1
+2019;76;"BRA";"Brazil";"Exportacao";480;"Mauritius";"640411";1872;106
+2019;76;"BRA";"Brazil";"Exportacao";508;"Mozambique";"640411";429;20
+2019;76;"BRA";"Brazil";"Exportacao";554;"New Zealand";"640411";762;39,328
+2019;76;"BRA";"Brazil";"Exportacao";579;"Norway";"640411";105;3,875
+2019;76;"BRA";"Brazil";"Exportacao";490;"Other Asia, nes";"640411";60198;1379
+2019;76;"BRA";"Brazil";"Exportacao";591;"Panama";"640411";86691;3142,366
+2019;76;"BRA";"Brazil";"Exportacao";600;"Paraguay";"640411";1426887;48272
+2019;76;"BRA";"Brazil";"Exportacao";604;"Peru";"640411";1811800;69323,965
+2019;76;"BRA";"Brazil";"Exportacao";608;"Philippines";"640411";1984;112
+2019;76;"BRA";"Brazil";"Exportacao";616;"Poland";"640411";3493;76
+2019;76;"BRA";"Brazil";"Exportacao";620;"Portugal";"640411";11878;556,085
+2019;76;"BRA";"Brazil";"Exportacao";643;"Russian Federation";"640411";771;16,443
+2019;76;"BRA";"Brazil";"Exportacao";682;"Saudi Arabia";"640411";158;2
+2019;76;"BRA";"Brazil";"Exportacao";710;"South Africa";"640411";286;6
+2019;76;"BRA";"Brazil";"Exportacao";724;"Spain";"640411";311;10,853
+2019;76;"BRA";"Brazil";"Exportacao";740;"Suriname";"640411";79860;2791
+2019;76;"BRA";"Brazil";"Exportacao";764;"Thailand";"640411";166288;4633
+2019;76;"BRA";"Brazil";"Exportacao";780;"Trinidad and Tobago";"640411";37;1
+2019;76;"BRA";"Brazil";"Exportacao";842;"USA";"640411";54397;1632,215
+2019;76;"BRA";"Brazil";"Exportacao";784;"United Arab Emirates";"640411";23366;558
+2019;76;"BRA";"Brazil";"Exportacao";826;"United Kingdom";"640411";13023;453
+2019;76;"BRA";"Brazil";"Exportacao";858;"Uruguay";"640411";364673;15444
+2019;76;"BRA";"Brazil";"Exportacao";862;"Venezuela";"640411";4821;117
+2019;76;"BRA";"Brazil";"Exportacao";704;"Viet Nam";"640411";9960;240
+2019;76;"BRA";"Brazil";"Exportacao";0;"World";"640411";22614115;834502,761
+2019;96;"BRN";"Brunei Darussalam";"Exportacao";0;"World";"640411";902,59;17,623
+2019;100;"BGR";"Bulgaria";"Exportacao";0;"World";"640411";3980105,19;99100
+2019;108;"BDI";"Burundi";"Exportacao";0;"World";"640411";101,066;NA
+2019;116;"KHM";"Cambodia";"Exportacao";0;"World";"640411";64115085,27;5155058,07
+2019;120;"CMR";"Cameroon";"Exportacao";0;"World";"640411";204,77;283
+2019;124;"CAN";"Canada";"Exportacao";0;"World";"640411";21196289,149;409227,443
+2019;152;"CHL";"Chile";"Exportacao";0;"World";"640411";25532165,634;492938,306
+2019;156;"CHN";"China";"Exportacao";0;"World";"640411";812718181;42294009,574
+2019;344;"HKG";"China, Hong Kong SAR";"Exportacao";0;"World";"640411";323621836,514;6318684,912
+2019;446;"MAC";"China, Macao SAR";"Exportacao";0;"World";"640411";5155106,705;0
+2019;170;"COL";"Colombia";"Exportacao";0;"World";"640411";202323,96;8402,24
+2019;178;"COG";"Congo";"Exportacao";0;"World";"640411";428,392;NA
+2019;188;"CRI";"Costa Rica";"Exportacao";0;"World";"640411";6488,14;178,55
+2019;191;"HRV";"Croatia";"Exportacao";0;"World";"640411";5367586;94307,703
+2019;196;"CYP";"Cyprus";"Exportacao";0;"World";"640411";685523,414;13959,35
+2019;203;"CZE";"Czechia";"Exportacao";0;"World";"640411";57607415;1332135
+2019;384;"CIV";"Côte d'Ivoire";"Exportacao";0;"World";"640411";5378,253;1005
+2019;208;"DNK";"Denmark";"Exportacao";0;"World";"640411";32993487,483;1414747
+2019;212;"DMA";"Dominica";"Exportacao";0;"World";"640411";45,925;0,887
+2019;214;"DOM";"Dominican Rep.";"Exportacao";0;"World";"640411";23459799,461;2010820,41
+2019;218;"ECU";"Ecuador";"Exportacao";0;"World";"640411";1057905,88;251344,19
+2019;818;"EGY";"Egypt";"Exportacao";0;"World";"640411";22700;438,259
+2019;222;"SLV";"El Salvador";"Exportacao";0;"World";"640411";183616,93;16036,26
+2019;233;"EST";"Estonia";"Exportacao";0;"World";"640411";4724490,341;267300,8
+2019;748;"SWZ";"Eswatini";"Exportacao";0;"World";"640411";1903,88;NA
+2019;242;"FJI";"Fiji";"Exportacao";0;"World";"640411";5068,047;97,847
+2019;246;"FIN";"Finland";"Exportacao";0;"World";"640411";3113498,79;10303,057
+2019;251;"FRA";"France";"Exportacao";0;"World";"640411";461406491,305;11286906,884
+2019;266;"GAB";"Gabon";"Exportacao";0;"World";"640411";598,933;36
+2019;268;"GEO";"Georgia";"Exportacao";0;"World";"640411";73228,47;3070,07
+2019;276;"DEU";"Germany";"Exportacao";0;"World";"640411";1578698156,47;36053831,79
+2019;288;"GHA";"Ghana";"Exportacao";0;"World";"640411";110002,711;NA
+2019;300;"GRC";"Greece";"Exportacao";0;"World";"640411";44917102,914;928079
+2019;320;"GTM";"Guatemala";"Exportacao";0;"World";"640411";215732;54683
+2019;328;"GUY";"Guyana";"Exportacao";0;"World";"640411";3380,353;161,72
+2019;340;"HND";"Honduras";"Exportacao";0;"World";"640411";2237,91;112,4
+2019;348;"HUN";"Hungary";"Exportacao";0;"World";"640411";7676753;477171,817
+2019;352;"ISL";"Iceland";"Exportacao";0;"World";"640411";1627,637;44,622
+2019;699;"IND";"India";"Exportacao";0;"World";"640411";177405977,83;3425099,282
+2019;360;"IDN";"Indonesia";"Exportacao";0;"World";"640411";1171016403,262;58167436,461
+2019;364;"IRN";"Iran";"Exportacao";0;"World";"640411";6997032,253;1532086
+2019;372;"IRL";"Ireland";"Exportacao";0;"World";"640411";2405096,882;99360,035
+2019;376;"ISR";"Israel";"Exportacao";0;"World";"640411";2300000;44907,277
+2019;380;"ITA";"Italy";"Exportacao";0;"World";"640411";288786098,596;4679787
+2019;388;"JAM";"Jamaica";"Exportacao";0;"World";"640411";25465,1;464,71
+2019;392;"JPN";"Japan";"Exportacao";0;"World";"640411";6943293,61;134051,12
+2019;400;"JOR";"Jordan";"Exportacao";0;"World";"640411";101692,979;4324
+2019;404;"KEN";"Kenya";"Exportacao";0;"World";"640411";31169,77;751,505
+2019;414;"KWT";"Kuwait";"Exportacao";0;"World";"640411";834963;25899,5
+2019;417;"KGZ";"Kyrgyzstan";"Exportacao";0;"World";"640411";403;90
+2019;428;"LVA";"Latvia";"Exportacao";0;"World";"640411";5193794,153;105683,08
+2019;422;"LBN";"Lebanon";"Exportacao";0;"World";"640411";377000,25;11576,79
+2019;426;"LSO";"Lesotho";"Exportacao";0;"World";"640411";27,678;0,3
+2019;434;"LBY";"Libya";"Exportacao";0;"World";"640411";1000;19,307
+2019;440;"LTU";"Lithuania";"Exportacao";0;"World";"640411";4683413;86469
+2019;442;"LUX";"Luxembourg";"Exportacao";0;"World";"640411";68485879,306;2288922,992
+2019;458;"MYS";"Malaysia";"Exportacao";0;"World";"640411";17491443,348;337699,613
+2019;470;"MLT";"Malta";"Exportacao";0;"World";"640411";43773,939;2395
+2019;480;"MUS";"Mauritius";"Exportacao";0;"World";"640411";4398554,054;108079
+2019;484;"MEX";"Mexico";"Exportacao";0;"World";"640411";6676364;128897,627
+2019;496;"MNG";"Mongolia";"Exportacao";0;"World";"640411";1169,62;10,72
+2019;499;"MNE";"Montenegro";"Exportacao";0;"World";"640411";5191,937;20
+2019;504;"MAR";"Morocco";"Exportacao";0;"World";"640411";890383,812;36806,38
+2019;508;"MOZ";"Mozambique";"Exportacao";0;"World";"640411";495,5;313
+2019;104;"MMR";"Myanmar";"Exportacao";0;"World";"640411";149741794,22;2896407,651
+2019;516;"NAM";"Namibia";"Exportacao";0;"World";"640411";127279,672;1537,4
+2019;524;"NPL";"Nepal";"Exportacao";0;"World";"640411";3959,69;76,448
+2019;528;"NLD";"Netherlands";"Exportacao";0;"World";"640411";345183944,986;7662849
+2019;554;"NZL";"New Zealand";"Exportacao";0;"World";"640411";438152,386;8459,216
+2019;558;"NIC";"Nicaragua";"Exportacao";0;"World";"640411";13629,16;781,68
+2019;807;"MKD";"North Macedonia";"Exportacao";0;"World";"640411";342767,44;7221
+2019;579;"NOR";"Norway";"Exportacao";0;"World";"640411";6656809,067;71220
+2019;512;"OMN";"Oman";"Exportacao";0;"World";"640411";3328803,342;189369
+2019;490;"S19";"Other Asia, nes";"Exportacao";0;"World";"640411";8087107,61;294180
+2019;586;"PAK";"Pakistan";"Exportacao";0;"World";"640411";537989,073;10386,719
+2019;591;"PAN";"Panama";"Exportacao";0;"World";"640411";143113596;2763031,33
+2019;600;"PRY";"Paraguay";"Exportacao";0;"World";"640411";54317;798
+2019;604;"PER";"Peru";"Exportacao";0;"World";"640411";85345,99;3233,57
+2019;608;"PHL";"Philippines";"Exportacao";0;"World";"640411";43655264;842833,005
+2019;616;"POL";"Poland";"Exportacao";0;"World";"640411";244007969;5143921,439
+2019;620;"PRT";"Portugal";"Exportacao";0;"World";"640411";15604826,864;403672,375
+2019;410;"KOR";"Rep. of Korea";"Exportacao";0;"World";"640411";28770249;945883,79
+2019;498;"MDA";"Rep. of Moldova";"Exportacao";0;"World";"640411";414946;0
+2019;642;"ROU";"Romania";"Exportacao";0;"World";"640411";20600577,4;637099,715
+2019;643;"RUS";"Russian Federation";"Exportacao";0;"World";"640411";7089676,26;312056,12
+2019;646;"RWA";"Rwanda";"Exportacao";0;"World";"640411";7888,16;13878
+2019;662;"LCA";"Saint Lucia";"Exportacao";0;"World";"640411";441957,79;NA
+2019;670;"VCT";"Saint Vincent and the Grenadines";"Exportacao";0;"World";"640411";370,36;3
+2019;678;"STP";"Sao Tome and Principe";"Exportacao";0;"World";"640411";408,138;6
+2019;682;"SAU";"Saudi Arabia";"Exportacao";0;"World";"640411";927718,643;17911,056
+2019;688;"SRB";"Serbia";"Exportacao";0;"World";"640411";21835702;539636,836
+2019;702;"SGP";"Singapore";"Exportacao";0;"World";"640411";121759265,095;2377337,82
+2019;703;"SVK";"Slovakia";"Exportacao";0;"World";"640411";39057035,269;1438676,536
+2019;705;"SVN";"Slovenia";"Exportacao";0;"World";"640411";13399005,37;230240,55
+2019;710;"ZAF";"South Africa";"Exportacao";0;"World";"640411";5079797,517;98073,419
+2019;724;"ESP";"Spain";"Exportacao";0;"World";"640411";103051138,895;3648886,257
+2019;144;"LKA";"Sri Lanka";"Exportacao";0;"World";"640411";174845,943;0
+2019;275;"PSE";"State of Palestine";"Exportacao";0;"World";"640411";44543,07;859,973
+2019;752;"SWE";"Sweden";"Exportacao";0;"World";"640411";82789186,708;1650460,241
+2019;757;"CHE";"Switzerland";"Exportacao";0;"World";"640411";50585418,338;434065,54
+2019;764;"THA";"Thailand";"Exportacao";0;"World";"640411";5194099,083;189342,333
+2019;776;"TON";"Tonga";"Exportacao";0;"World";"640411";28,811;0,556
+2019;780;"TTO";"Trinidad and Tobago";"Exportacao";0;"World";"640411";74,028;27
+2019;788;"TUN";"Tunisia";"Exportacao";0;"World";"640411";476645,49;9683
+2019;792;"TUR";"Türkiye";"Exportacao";0;"World";"640411";5899963;597246
+2019;842;"USA";"USA";"Exportacao";0;"World";"640411";250835387;4842768,629
+2019;800;"UGA";"Uganda";"Exportacao";0;"World";"640411";299;500
+2019;804;"UKR";"Ukraine";"Exportacao";0;"World";"640411";525241,29;39973,01
+2019;784;"ARE";"United Arab Emirates";"Exportacao";0;"World";"640411";197889766,831;19723946,05
+2019;826;"GBR";"United Kingdom";"Exportacao";0;"World";"640411";536900414,689;0
+2019;834;"TZA";"United Rep. of Tanzania";"Exportacao";0;"World";"640411";69767,89;102776,171
+2019;858;"URY";"Uruguay";"Exportacao";0;"World";"640411";7687;600,55
+2019;704;"VNM";"Viet Nam";"Exportacao";0;"World";"640411";5410060133,79;105630898,426
+2019;894;"ZMB";"Zambia";"Exportacao";0;"World";"640411";1629,243;31,455
+2019;76;"BRA";"Brazil";"Importacao";32;"Argentina";"640411";398941;7482
+2019;76;"BRA";"Brazil";"Importacao";50;"Bangladesh";"640411";1041536;58334
+2019;76;"BRA";"Brazil";"Importacao";60;"Bermuda";"640411";60;2
+2019;76;"BRA";"Brazil";"Importacao";76;"Brazil";"640411";1912;54
+2019;76;"BRA";"Brazil";"Importacao";116;"Cambodia";"640411";1299550;54181
+2019;76;"BRA";"Brazil";"Importacao";156;"China";"640411";23373517;541949
+2019;76;"BRA";"Brazil";"Importacao";344;"China, Hong Kong SAR";"640411";43;1
+2019;76;"BRA";"Brazil";"Importacao";446;"China, Macao SAR";"640411";119;2
+2019;76;"BRA";"Brazil";"Importacao";276;"Germany";"640411";5312;106
+2019;76;"BRA";"Brazil";"Importacao";699;"India";"640411";1678178;67136
+2019;76;"BRA";"Brazil";"Importacao";360;"Indonesia";"640411";41859437;1497856
+2019;76;"BRA";"Brazil";"Importacao";380;"Italy";"640411";364820;8099,573
+2019;76;"BRA";"Brazil";"Importacao";104;"Myanmar";"640411";589968;35595
+2019;76;"BRA";"Brazil";"Importacao";528;"Netherlands";"640411";706;13
+2019;76;"BRA";"Brazil";"Importacao";490;"Other Asia, nes";"640411";835972;20036
+2019;76;"BRA";"Brazil";"Importacao";410;"Rep. of Korea";"640411";658;9,362
+2019;76;"BRA";"Brazil";"Importacao";642;"Romania";"640411";253714;6134
+2019;76;"BRA";"Brazil";"Importacao";724;"Spain";"640411";4599;292
+2019;76;"BRA";"Brazil";"Importacao";757;"Switzerland";"640411";3145;12,873
+2019;76;"BRA";"Brazil";"Importacao";764;"Thailand";"640411";58925;2365
+2019;76;"BRA";"Brazil";"Importacao";842;"USA";"640411";1881;66
+2019;76;"BRA";"Brazil";"Importacao";826;"United Kingdom";"640411";84;1
+2019;76;"BRA";"Brazil";"Importacao";704;"Viet Nam";"640411";99847666;3020648
+2019;76;"BRA";"Brazil";"Importacao";0;"World";"640411";171620743;5320374,808
+2020;20;"AND";"Andorra";"Exportacao";0;"World";"640411";950342,703;12368,82
+2020;24;"AGO";"Angola";"Exportacao";0;"World";"640411";7231,92;5411,472
+2020;28;"ATG";"Antigua and Barbuda";"Exportacao";0;"World";"640411";145,926;101,2
+2020;51;"ARM";"Armenia";"Exportacao";0;"World";"640411";6715,6;339,44
+2020;533;"ABW";"Aruba";"Exportacao";0;"World";"640411";111,732;20
+2020;36;"AUS";"Australia";"Exportacao";0;"World";"640411";7365482,164;171432,956
+2020;40;"AUT";"Austria";"Exportacao";0;"World";"640411";66102561,402;1501036,408
+2020;31;"AZE";"Azerbaijan";"Exportacao";0;"World";"640411";272,5;45,2
+2020;48;"BHR";"Bahrain";"Exportacao";0;"World";"640411";1005753,71;15997,02
+2020;52;"BRB";"Barbados";"Exportacao";0;"World";"640411";238397;0
+2020;112;"BLR";"Belarus";"Exportacao";0;"World";"640411";1130300;104408
+2020;56;"BEL";"Belgium";"Exportacao";0;"World";"640411";32852137,558;NA
+2020;204;"BEN";"Benin";"Exportacao";0;"World";"640411";13,93;2
+2020;68;"BOL";"Bolivia (Plurinational State of)";"Exportacao";0;"World";"640411";1963,68;217
+2020;70;"BIH";"Bosnia Herzegovina";"Exportacao";0;"World";"640411";32416972,03;587581,55
+2020;72;"BWA";"Botswana";"Exportacao";0;"World";"640411";8049,188;566,31
+2020;76;"BRA";"Brazil";"Exportacao";32;"Argentina";"640411";10315946;515422,606
+2020;76;"BRA";"Brazil";"Exportacao";36;"Australia";"640411";87620;2796
+2020;76;"BRA";"Brazil";"Exportacao";56;"Belgium";"640411";2170;120
+2020;76;"BRA";"Brazil";"Exportacao";68;"Bolivia (Plurinational State of)";"640411";768780;28252,394
+2020;76;"BRA";"Brazil";"Exportacao";132;"Cabo Verde";"640411";2055;57
+2020;76;"BRA";"Brazil";"Exportacao";124;"Canada";"640411";5222;198,581
+2020;76;"BRA";"Brazil";"Exportacao";152;"Chile";"640411";12360;300
+2020;76;"BRA";"Brazil";"Exportacao";156;"China";"640411";5086;188
+2020;76;"BRA";"Brazil";"Exportacao";344;"China, Hong Kong SAR";"640411";20809;5462
+2020;76;"BRA";"Brazil";"Exportacao";170;"Colombia";"640411";485112;25005
+2020;76;"BRA";"Brazil";"Exportacao";188;"Costa Rica";"640411";4734;247,68
+2020;76;"BRA";"Brazil";"Exportacao";203;"Czechia";"640411";44822;1751
+2020;76;"BRA";"Brazil";"Exportacao";214;"Dominican Rep.";"640411";1530;86
+2020;76;"BRA";"Brazil";"Exportacao";218;"Ecuador";"640411";245606;9561
+2020;76;"BRA";"Brazil";"Exportacao";251;"France";"640411";840279;28389
+2020;76;"BRA";"Brazil";"Exportacao";258;"French Polynesia";"640411";8108;612
+2020;76;"BRA";"Brazil";"Exportacao";276;"Germany";"640411";2300;16,031
+2020;76;"BRA";"Brazil";"Exportacao";320;"Guatemala";"640411";289;13,647
+2020;76;"BRA";"Brazil";"Exportacao";328;"Guyana";"640411";17210;1052
+2020;76;"BRA";"Brazil";"Exportacao";699;"India";"640411";77;1
+2020;76;"BRA";"Brazil";"Exportacao";364;"Iran";"640411";318;2
+2020;76;"BRA";"Brazil";"Exportacao";376;"Israel";"640411";3774;136
+2020;76;"BRA";"Brazil";"Exportacao";380;"Italy";"640411";860;34
+2020;76;"BRA";"Brazil";"Exportacao";392;"Japan";"640411";8924;289
+2020;76;"BRA";"Brazil";"Exportacao";422;"Lebanon";"640411";407;16
+2020;76;"BRA";"Brazil";"Exportacao";458;"Malaysia";"640411";2082;19
+2020;76;"BRA";"Brazil";"Exportacao";584;"Marshall Isds";"640411";86;2
+2020;76;"BRA";"Brazil";"Exportacao";480;"Mauritius";"640411";28749;782
+2020;76;"BRA";"Brazil";"Exportacao";484;"Mexico";"640411";719;14
+2020;76;"BRA";"Brazil";"Exportacao";508;"Mozambique";"640411";197;10
+2020;76;"BRA";"Brazil";"Exportacao";540;"New Caledonia";"640411";10546;648
+2020;76;"BRA";"Brazil";"Exportacao";554;"New Zealand";"640411";1054;31
+2020;76;"BRA";"Brazil";"Exportacao";490;"Other Asia, nes";"640411";54665;1261
+2020;76;"BRA";"Brazil";"Exportacao";591;"Panama";"640411";61277;2302
+2020;76;"BRA";"Brazil";"Exportacao";600;"Paraguay";"640411";803334;34957,133
+2020;76;"BRA";"Brazil";"Exportacao";604;"Peru";"640411";782273;33386
+2020;76;"BRA";"Brazil";"Exportacao";608;"Philippines";"640411";1510;38,747
+2020;76;"BRA";"Brazil";"Exportacao";616;"Poland";"640411";1283;5
+2020;76;"BRA";"Brazil";"Exportacao";620;"Portugal";"640411";5893;321,914
+2020;76;"BRA";"Brazil";"Exportacao";410;"Rep. of Korea";"640411";10436;379
+2020;76;"BRA";"Brazil";"Exportacao";643;"Russian Federation";"640411";1431;26
+2020;76;"BRA";"Brazil";"Exportacao";682;"Saudi Arabia";"640411";6;6
+2020;76;"BRA";"Brazil";"Exportacao";724;"Spain";"640411";28346;1355
+2020;76;"BRA";"Brazil";"Exportacao";757;"Switzerland";"640411";13585;549
+2020;76;"BRA";"Brazil";"Exportacao";842;"USA";"640411";198836;8680,264
+2020;76;"BRA";"Brazil";"Exportacao";826;"United Kingdom";"640411";10159;259
+2020;76;"BRA";"Brazil";"Exportacao";858;"Uruguay";"640411";327577;14776,078
+2020;76;"BRA";"Brazil";"Exportacao";862;"Venezuela";"640411";3083;59
+2020;76;"BRA";"Brazil";"Exportacao";704;"Viet Nam";"640411";29554;782
+2020;76;"BRA";"Brazil";"Exportacao";0;"World";"640411";15261079;720657,074
+2020;96;"BRN";"Brunei Darussalam";"Exportacao";0;"World";"640411";18633,02;433,687
+2020;100;"BGR";"Bulgaria";"Exportacao";0;"World";"640411";10205620,027;184113
+2020;116;"KHM";"Cambodia";"Exportacao";0;"World";"640411";91879056,22;7763504,15
+2020;124;"CAN";"Canada";"Exportacao";0;"World";"640411";6823440,104;158816,827
+2020;152;"CHL";"Chile";"Exportacao";0;"World";"640411";16921260,346;393845,455
+2020;156;"CHN";"China";"Exportacao";0;"World";"640411";577903084;30419194,581
+2020;344;"HKG";"China, Hong Kong SAR";"Exportacao";0;"World";"640411";210125095,818;4144631,884
+2020;446;"MAC";"China, Macao SAR";"Exportacao";0;"World";"640411";8522130,272;242188
+2020;170;"COL";"Colombia";"Exportacao";0;"World";"640411";187481,54;9643,85
+2020;178;"COG";"Congo";"Exportacao";0;"World";"640411";2138,01;120
+2020;188;"CRI";"Costa Rica";"Exportacao";0;"World";"640411";52435,47;3482,026
+2020;191;"HRV";"Croatia";"Exportacao";0;"World";"640411";5560037;99485,17
+2020;531;"CUW";"Curaçao";"Exportacao";0;"World";"640411";55,866;1,3
+2020;196;"CYP";"Cyprus";"Exportacao";0;"World";"640411";508046,496;6895,03
+2020;203;"CZE";"Czechia";"Exportacao";0;"World";"640411";56268350;1218903,885
+2020;384;"CIV";"Côte d'Ivoire";"Exportacao";0;"World";"640411";1011,85;1403
+2020;208;"DNK";"Denmark";"Exportacao";0;"World";"640411";42825810,089;1324250
+2020;214;"DOM";"Dominican Rep.";"Exportacao";0;"World";"640411";15408755,64;1330751,644
+2020;218;"ECU";"Ecuador";"Exportacao";0;"World";"640411";1633694,17;428022,748
+2020;818;"EGY";"Egypt";"Exportacao";0;"World";"640411";17154,987;399,285
+2020;222;"SLV";"El Salvador";"Exportacao";0;"World";"640411";31691,72;1900,14
+2020;233;"EST";"Estonia";"Exportacao";0;"World";"640411";4737847,55;182229,607
+2020;748;"SWZ";"Eswatini";"Exportacao";0;"World";"640411";90,15;12
+2020;231;"ETH";"Ethiopia";"Exportacao";0;"World";"640411";56923,63;3227,03
+2020;246;"FIN";"Finland";"Exportacao";0;"World";"640411";2416194,565;34275,317
+2020;251;"FRA";"France";"Exportacao";0;"World";"640411";485691873,794;10201524,64
+2020;270;"GMB";"Gambia";"Exportacao";0;"World";"640411";620,569;750
+2020;268;"GEO";"Georgia";"Exportacao";0;"World";"640411";14059,615;1571,12
+2020;276;"DEU";"Germany";"Exportacao";0;"World";"640411";1479116910,078;29692144,723
+2020;300;"GRC";"Greece";"Exportacao";0;"World";"640411";28181767,411;676058
+2020;320;"GTM";"Guatemala";"Exportacao";0;"World";"640411";110235;22653
+2020;328;"GUY";"Guyana";"Exportacao";0;"World";"640411";2226,214;164
+2020;340;"HND";"Honduras";"Exportacao";0;"World";"640411";233578,06;6921,68
+2020;348;"HUN";"Hungary";"Exportacao";0;"World";"640411";6735551;679601,301
+2020;352;"ISL";"Iceland";"Exportacao";0;"World";"640411";345,528;4
+2020;699;"IND";"India";"Exportacao";0;"World";"640411";88579447,703;1674750,187
+2020;360;"IDN";"Indonesia";"Exportacao";0;"World";"640411";1593682624,098;0
+2020;364;"IRN";"Iran";"Exportacao";0;"World";"640411";8179050;2260050
+2020;372;"IRL";"Ireland";"Exportacao";0;"World";"640411";2179977,01;169999
+2020;376;"ISR";"Israel";"Exportacao";0;"World";"640411";4936000;93323,758
+2020;380;"ITA";"Italy";"Exportacao";0;"World";"640411";334346397,794;4915704
+2020;388;"JAM";"Jamaica";"Exportacao";0;"World";"640411";18800,82;833,19
+2020;392;"JPN";"Japan";"Exportacao";0;"World";"640411";6998424,801;132317,525
+2020;400;"JOR";"Jordan";"Exportacao";0;"World";"640411";65312,69;0
+2020;398;"KAZ";"Kazakhstan";"Exportacao";0;"World";"640411";68,15;9,691
+2020;404;"KEN";"Kenya";"Exportacao";0;"World";"640411";79089,213;2149
+2020;414;"KWT";"Kuwait";"Exportacao";0;"World";"640411";251700;13646,43
+2020;417;"KGZ";"Kyrgyzstan";"Exportacao";0;"World";"640411";21904;5436
+2020;428;"LVA";"Latvia";"Exportacao";0;"World";"640411";6068012,726;129530,884
+2020;422;"LBN";"Lebanon";"Exportacao";0;"World";"640411";87442;4919
+2020;426;"LSO";"Lesotho";"Exportacao";0;"World";"640411";4562,581;470,602
+2020;440;"LTU";"Lithuania";"Exportacao";0;"World";"640411";5912249;101573,673
+2020;442;"LUX";"Luxembourg";"Exportacao";0;"World";"640411";132373197,973;4337238,184
+2020;450;"MDG";"Madagascar";"Exportacao";0;"World";"640411";26,4;6
+2020;454;"MWI";"Malawi";"Exportacao";0;"World";"640411";5408,725;10460,804
+2020;458;"MYS";"Malaysia";"Exportacao";0;"World";"640411";15011448,016;349394,221
+2020;466;"MLI";"Mali";"Exportacao";0;"World";"640411";2169,676;2738
+2020;470;"MLT";"Malta";"Exportacao";0;"World";"640411";90710,922;3167
+2020;480;"MUS";"Mauritius";"Exportacao";0;"World";"640411";1982814,459;55557,331
+2020;484;"MEX";"Mexico";"Exportacao";0;"World";"640411";7310392;170150,722
+2020;499;"MNE";"Montenegro";"Exportacao";0;"World";"640411";2230,407;24,03
+2020;504;"MAR";"Morocco";"Exportacao";0;"World";"640411";972898,26;46741,86
+2020;104;"MMR";"Myanmar";"Exportacao";0;"World";"640411";113076709,92;2631881,274
+2020;516;"NAM";"Namibia";"Exportacao";0;"World";"640411";3570,905;791,2
+2020;528;"NLD";"Netherlands";"Exportacao";0;"World";"640411";294081256,661;6641683
+2020;554;"NZL";"New Zealand";"Exportacao";0;"World";"640411";445684,827;10373,397
+2020;558;"NIC";"Nicaragua";"Exportacao";0;"World";"640411";13340,1;857,57
+2020;807;"MKD";"North Macedonia";"Exportacao";0;"World";"640411";62214,24;1300
+2020;579;"NOR";"Norway";"Exportacao";0;"World";"640411";9659340,623;134226
+2020;512;"OMN";"Oman";"Exportacao";0;"World";"640411";2199656,499;151669
+2020;490;"S19";"Other Asia, nes";"Exportacao";0;"World";"640411";6178438,804;178026
+2020;586;"PAK";"Pakistan";"Exportacao";0;"World";"640411";283111,412;5352,719
+2020;591;"PAN";"Panama";"Exportacao";0;"World";"640411";111278957;2590038,244
+2020;598;"PNG";"Papua New Guinea";"Exportacao";0;"World";"640411";143,854;3,348
+2020;600;"PRY";"Paraguay";"Exportacao";0;"World";"640411";77119;16050
+2020;604;"PER";"Peru";"Exportacao";0;"World";"640411";9413,97;1971,04
+2020;608;"PHL";"Philippines";"Exportacao";0;"World";"640411";4561306;106165,238
+2020;616;"POL";"Poland";"Exportacao";0;"World";"640411";247206629;5765489,385
+2020;620;"PRT";"Portugal";"Exportacao";0;"World";"640411";11081799,183;292744,584
+2020;410;"KOR";"Rep. of Korea";"Exportacao";0;"World";"640411";24892237;863562,451
+2020;498;"MDA";"Rep. of Moldova";"Exportacao";0;"World";"640411";237981;6352,029
+2020;642;"ROU";"Romania";"Exportacao";0;"World";"640411";21963513,07;568072,183
+2020;643;"RUS";"Russian Federation";"Exportacao";0;"World";"640411";11876044,244;469130,881
+2020;646;"RWA";"Rwanda";"Exportacao";0;"World";"640411";24400,94;27977,77
+2020;662;"LCA";"Saint Lucia";"Exportacao";0;"World";"640411";13,51;0,01
+2020;682;"SAU";"Saudi Arabia";"Exportacao";0;"World";"640411";319904,525;17818
+2020;688;"SRB";"Serbia";"Exportacao";0;"World";"640411";18777123;448137
+2020;702;"SGP";"Singapore";"Exportacao";0;"World";"640411";98835929,271;2300424,479
+2020;703;"SVK";"Slovakia";"Exportacao";0;"World";"640411";41646014,458;1603422
+2020;705;"SVN";"Slovenia";"Exportacao";0;"World";"640411";17388555,01;404624,4
+2020;710;"ZAF";"South Africa";"Exportacao";0;"World";"640411";4129392,188;96112,365
+2020;724;"ESP";"Spain";"Exportacao";0;"World";"640411";131114539,127;4435511,01
+2020;144;"LKA";"Sri Lanka";"Exportacao";0;"World";"640411";44132,537;0
+2020;275;"PSE";"State of Palestine";"Exportacao";0;"World";"640411";35792,1;833,068
+2020;752;"SWE";"Sweden";"Exportacao";0;"World";"640411";101902561,996;1802440,083
+2020;757;"CHE";"Switzerland";"Exportacao";0;"World";"640411";40150322,309;337908,209
+2020;764;"THA";"Thailand";"Exportacao";0;"World";"640411";11516661,307;419710,139
+2020;780;"TTO";"Trinidad and Tobago";"Exportacao";0;"World";"640411";2221,877;750
+2020;788;"TUN";"Tunisia";"Exportacao";0;"World";"640411";319209,53;7990
+2020;792;"TUR";"Türkiye";"Exportacao";0;"World";"640411";4798521;629399
+2020;842;"USA";"USA";"Exportacao";0;"World";"640411";159436400;3710911,609
+2020;804;"UKR";"Ukraine";"Exportacao";0;"World";"640411";689824,51;53201,79
+2020;784;"ARE";"United Arab Emirates";"Exportacao";0;"World";"640411";192589532,867;11372117,44
+2020;826;"GBR";"United Kingdom";"Exportacao";0;"World";"640411";454571217,719;0
+2020;834;"TZA";"United Rep. of Tanzania";"Exportacao";0;"World";"640411";85132,19;92899,627
+2020;858;"URY";"Uruguay";"Exportacao";0;"World";"640411";4950;412
+2020;860;"UZB";"Uzbekistan";"Exportacao";0;"World";"640411";131905;2601,772
+2020;704;"VNM";"Viet Nam";"Exportacao";0;"World";"640411";4555182827,258;86123739,667
+2020;894;"ZMB";"Zambia";"Exportacao";0;"World";"640411";4939,673;114,972
+2020;76;"BRA";"Brazil";"Importacao";50;"Bangladesh";"640411";771905;42308
+2020;76;"BRA";"Brazil";"Importacao";76;"Brazil";"640411";300;9,414
+2020;76;"BRA";"Brazil";"Importacao";116;"Cambodia";"640411";786776;33542
+2020;76;"BRA";"Brazil";"Importacao";156;"China";"640411";14318743;307838
+2020;76;"BRA";"Brazil";"Importacao";344;"China, Hong Kong SAR";"640411";161;3
+2020;76;"BRA";"Brazil";"Importacao";446;"China, Macao SAR";"640411";64;2
+2020;76;"BRA";"Brazil";"Importacao";276;"Germany";"640411";12233;105
+2020;76;"BRA";"Brazil";"Importacao";699;"India";"640411";1436623;70618
+2020;76;"BRA";"Brazil";"Importacao";360;"Indonesia";"640411";23077597;834511
+2020;76;"BRA";"Brazil";"Importacao";380;"Italy";"640411";244741;5143
+2020;76;"BRA";"Brazil";"Importacao";442;"Luxembourg";"640411";41991;927
+2020;76;"BRA";"Brazil";"Importacao";104;"Myanmar";"640411";636978;38749
+2020;76;"BRA";"Brazil";"Importacao";490;"Other Asia, nes";"640411";442596;9804
+2020;76;"BRA";"Brazil";"Importacao";410;"Rep. of Korea";"640411";1062;15
+2020;76;"BRA";"Brazil";"Importacao";642;"Romania";"640411";37804;630
+2020;76;"BRA";"Brazil";"Importacao";724;"Spain";"640411";21405;2266
+2020;76;"BRA";"Brazil";"Importacao";757;"Switzerland";"640411";84;1
+2020;76;"BRA";"Brazil";"Importacao";792;"Türkiye";"640411";68;2
+2020;76;"BRA";"Brazil";"Importacao";842;"USA";"640411";5563;40
+2020;76;"BRA";"Brazil";"Importacao";704;"Viet Nam";"640411";90632071;2654572
+2020;76;"BRA";"Brazil";"Importacao";0;"World";"640411";132468765;4001085,414
+2021;20;"AND";"Andorra";"Exportacao";0;"World";"640411";1040584,224;13012,338
+2021;24;"AGO";"Angola";"Exportacao";0;"World";"640411";48231,1;39801,694
+2021;28;"ATG";"Antigua and Barbuda";"Exportacao";0;"World";"640411";40,252;29,69
+2021;51;"ARM";"Armenia";"Exportacao";0;"World";"640411";2451,07;244,51
+2021;36;"AUS";"Australia";"Exportacao";0;"World";"640411";6507624,765;170906,883
+2021;40;"AUT";"Austria";"Exportacao";0;"World";"640411";73698417,446;1472674,506
+2021;31;"AZE";"Azerbaijan";"Exportacao";0;"World";"640411";318,24;34,3
+2021;44;"BHS";"Bahamas";"Exportacao";0;"World";"640411";2169;56,963
+2021;48;"BHR";"Bahrain";"Exportacao";0;"World";"640411";454643,695;41022,46
+2021;52;"BRB";"Barbados";"Exportacao";0;"World";"640411";416304;10268,184
+2021;112;"BLR";"Belarus";"Exportacao";0;"World";"640411";1329700;117945
+2021;56;"BEL";"Belgium";"Exportacao";0;"World";"640411";189006766,563;3092240,74
+2021;68;"BOL";"Bolivia (Plurinational State of)";"Exportacao";0;"World";"640411";12170;1217
+2021;70;"BIH";"Bosnia Herzegovina";"Exportacao";0;"World";"640411";43081408,52;758378,52
+2021;72;"BWA";"Botswana";"Exportacao";0;"World";"640411";5711,862;2515,5
+2021;76;"BRA";"Brazil";"Exportacao";24;"Angola";"640411";26539;2409,042
+2021;76;"BRA";"Brazil";"Exportacao";32;"Argentina";"640411";20364878;950702,127
+2021;76;"BRA";"Brazil";"Exportacao";36;"Australia";"640411";113950;3890
+2021;76;"BRA";"Brazil";"Exportacao";44;"Bahamas";"640411";33;2
+2021;76;"BRA";"Brazil";"Exportacao";68;"Bolivia (Plurinational State of)";"640411";2120587;88251
+2021;76;"BRA";"Brazil";"Exportacao";132;"Cabo Verde";"640411";179;7
+2021;76;"BRA";"Brazil";"Exportacao";124;"Canada";"640411";10;1
+2021;76;"BRA";"Brazil";"Exportacao";152;"Chile";"640411";40294;1609
+2021;76;"BRA";"Brazil";"Exportacao";156;"China";"640411";28757;1178
+2021;76;"BRA";"Brazil";"Exportacao";344;"China, Hong Kong SAR";"640411";2757;138
+2021;76;"BRA";"Brazil";"Exportacao";170;"Colombia";"640411";632964;32834
+2021;76;"BRA";"Brazil";"Exportacao";188;"Costa Rica";"640411";841;16
+2021;76;"BRA";"Brazil";"Exportacao";203;"Czechia";"640411";217082;9908
+2021;76;"BRA";"Brazil";"Exportacao";208;"Denmark";"640411";114020;3567
+2021;76;"BRA";"Brazil";"Exportacao";214;"Dominican Rep.";"640411";972;122
+2021;76;"BRA";"Brazil";"Exportacao";218;"Ecuador";"640411";934690;40789
+2021;76;"BRA";"Brazil";"Exportacao";251;"France";"640411";818926;32964
+2021;76;"BRA";"Brazil";"Exportacao";258;"French Polynesia";"640411";9303;507
+2021;76;"BRA";"Brazil";"Exportacao";276;"Germany";"640411";34151;2362,584
+2021;76;"BRA";"Brazil";"Exportacao";624;"Guinea-Bissau";"640411";293;12
+2021;76;"BRA";"Brazil";"Exportacao";328;"Guyana";"640411";6892;852
+2021;76;"BRA";"Brazil";"Exportacao";699;"India";"640411";38584;1295
+2021;76;"BRA";"Brazil";"Exportacao";372;"Ireland";"640411";709;6
+2021;76;"BRA";"Brazil";"Exportacao";376;"Israel";"640411";12797;548
+2021;76;"BRA";"Brazil";"Exportacao";380;"Italy";"640411";9015;360
+2021;76;"BRA";"Brazil";"Exportacao";392;"Japan";"640411";36469;1086
+2021;76;"BRA";"Brazil";"Exportacao";458;"Malaysia";"640411";1061;44
+2021;76;"BRA";"Brazil";"Exportacao";470;"Malta";"640411";313;9,297
+2021;76;"BRA";"Brazil";"Exportacao";584;"Marshall Isds";"640411";81;1
+2021;76;"BRA";"Brazil";"Exportacao";484;"Mexico";"640411";43115;2300,67
+2021;76;"BRA";"Brazil";"Exportacao";528;"Netherlands";"640411";4455;48
+2021;76;"BRA";"Brazil";"Exportacao";554;"New Zealand";"640411";27577;1077
+2021;76;"BRA";"Brazil";"Exportacao";490;"Other Asia, nes";"640411";19795;500
+2021;76;"BRA";"Brazil";"Exportacao";591;"Panama";"640411";51195;1547,079
+2021;76;"BRA";"Brazil";"Exportacao";600;"Paraguay";"640411";5190407;124977,882
+2021;76;"BRA";"Brazil";"Exportacao";604;"Peru";"640411";2693574;121872
+2021;76;"BRA";"Brazil";"Exportacao";620;"Portugal";"640411";410;11,298
+2021;76;"BRA";"Brazil";"Exportacao";634;"Qatar";"640411";3389;129
+2021;76;"BRA";"Brazil";"Exportacao";410;"Rep. of Korea";"640411";40613;546,089
+2021;76;"BRA";"Brazil";"Exportacao";686;"Senegal";"640411";1662;47
+2021;76;"BRA";"Brazil";"Exportacao";702;"Singapore";"640411";165;6,88
+2021;76;"BRA";"Brazil";"Exportacao";724;"Spain";"640411";29356;1742
+2021;76;"BRA";"Brazil";"Exportacao";757;"Switzerland";"640411";1550;34
+2021;76;"BRA";"Brazil";"Exportacao";764;"Thailand";"640411";207;2
+2021;76;"BRA";"Brazil";"Exportacao";842;"USA";"640411";1103288;24871,802
+2021;76;"BRA";"Brazil";"Exportacao";784;"United Arab Emirates";"640411";8526;336
+2021;76;"BRA";"Brazil";"Exportacao";826;"United Kingdom";"640411";8844;350,751
+2021;76;"BRA";"Brazil";"Exportacao";858;"Uruguay";"640411";985935;36184
+2021;76;"BRA";"Brazil";"Exportacao";0;"World";"640411";35781210;1492053,502
+2021;96;"BRN";"Brunei Darussalam";"Exportacao";0;"World";"640411";4372,36;114,829
+2021;100;"BGR";"Bulgaria";"Exportacao";0;"World";"640411";13994568,605;303541,616
+2021;108;"BDI";"Burundi";"Exportacao";0;"World";"640411";100,564;25
+2021;116;"KHM";"Cambodia";"Exportacao";0;"World";"640411";118771310,33;9048665,66
+2021;124;"CAN";"Canada";"Exportacao";0;"World";"640411";4104190,741;107786,554
+2021;152;"CHL";"Chile";"Exportacao";0;"World";"640411";26410577,244;455155,739
+2021;156;"CHN";"China";"Exportacao";0;"World";"640411";735643423;33722945,134
+2021;344;"HKG";"China, Hong Kong SAR";"Exportacao";0;"World";"640411";369972478,102;6376047,568
+2021;446;"MAC";"China, Macao SAR";"Exportacao";0;"World";"640411";8457379,696;179091
+2021;170;"COL";"Colombia";"Exportacao";0;"World";"640411";199280,1;14552,582
+2021;188;"CRI";"Costa Rica";"Exportacao";0;"World";"640411";33878,25;1752,492
+2021;191;"HRV";"Croatia";"Exportacao";0;"World";"640411";7829688;204264,62
+2021;196;"CYP";"Cyprus";"Exportacao";0;"World";"640411";1006269,542;27703,065
+2021;203;"CZE";"Czechia";"Exportacao";0;"World";"640411";64099583;1362718,506
+2021;384;"CIV";"Côte d'Ivoire";"Exportacao";0;"World";"640411";684,54;41
+2021;208;"DNK";"Denmark";"Exportacao";0;"World";"640411";72757414,067;1593846
+2021;214;"DOM";"Dominican Rep.";"Exportacao";0;"World";"640411";2858781,734;268367,49
+2021;218;"ECU";"Ecuador";"Exportacao";0;"World";"640411";1405440,84;585013,26
+2021;818;"EGY";"Egypt";"Exportacao";0;"World";"640411";15034,985;394,857
+2021;222;"SLV";"El Salvador";"Exportacao";0;"World";"640411";67765,53;4987,25
+2021;233;"EST";"Estonia";"Exportacao";0;"World";"640411";7639171,57;216465,393
+2021;748;"SWZ";"Eswatini";"Exportacao";0;"World";"640411";40374,2;8018
+2021;231;"ETH";"Ethiopia";"Exportacao";0;"World";"640411";17172,57;1463,75
+2021;242;"FJI";"Fiji";"Exportacao";0;"World";"640411";4669,103;80,467
+2021;246;"FIN";"Finland";"Exportacao";0;"World";"640411";4750342,805;65429,122
+2021;251;"FRA";"France";"Exportacao";0;"World";"640411";601124898,745;10950059,715
+2021;270;"GMB";"Gambia";"Exportacao";0;"World";"640411";3490,02;4000
+2021;268;"GEO";"Georgia";"Exportacao";0;"World";"640411";4902,72;797,47
+2021;276;"DEU";"Germany";"Exportacao";0;"World";"640411";1517575633,045;28971526,226
+2021;288;"GHA";"Ghana";"Exportacao";0;"World";"640411";38327,221;183440,58
+2021;300;"GRC";"Greece";"Exportacao";0;"World";"640411";32581284,401;798923
+2021;308;"GRD";"Grenada";"Exportacao";0;"World";"640411";37,037;10
+2021;320;"GTM";"Guatemala";"Exportacao";0;"World";"640411";520400;73423
+2021;328;"GUY";"Guyana";"Exportacao";0;"World";"640411";97,554;5,526
+2021;340;"HND";"Honduras";"Exportacao";0;"World";"640411";254;69,33
+2021;348;"HUN";"Hungary";"Exportacao";0;"World";"640411";16514684;1194739,422
+2021;352;"ISL";"Iceland";"Exportacao";0;"World";"640411";2252,361;38,817
+2021;699;"IND";"India";"Exportacao";0;"World";"640411";131485940,968;2266008,051
+2021;360;"IDN";"Indonesia";"Exportacao";0;"World";"640411";2214984007,797;109460980,767
+2021;364;"IRN";"Iran";"Exportacao";0;"World";"640411";10183997;2175526
+2021;372;"IRL";"Ireland";"Exportacao";0;"World";"640411";2022071,971;114187,801
+2021;376;"ISR";"Israel";"Exportacao";0;"World";"640411";1702000;26401
+2021;380;"ITA";"Italy";"Exportacao";0;"World";"640411";421690907,81;5352701
+2021;388;"JAM";"Jamaica";"Exportacao";0;"World";"640411";27797,46;628,5
+2021;392;"JPN";"Japan";"Exportacao";0;"World";"640411";9457641,502;162991,508
+2021;400;"JOR";"Jordan";"Exportacao";0;"World";"640411";3551,69;93,276
+2021;398;"KAZ";"Kazakhstan";"Exportacao";0;"World";"640411";2196,56;46,33
+2021;404;"KEN";"Kenya";"Exportacao";0;"World";"640411";61520,843;1060,241
+2021;414;"KWT";"Kuwait";"Exportacao";0;"World";"640411";7728910;112070,67
+2021;418;"LAO";"Lao People's Dem. Rep.";"Exportacao";0;"World";"640411";75;45
+2021;428;"LVA";"Latvia";"Exportacao";0;"World";"640411";5991881,867;130455,141
+2021;422;"LBN";"Lebanon";"Exportacao";0;"World";"640411";58508;5883
+2021;440;"LTU";"Lithuania";"Exportacao";0;"World";"640411";6012663;119841,05
+2021;442;"LUX";"Luxembourg";"Exportacao";0;"World";"640411";184301066,491;5831662,277
+2021;454;"MWI";"Malawi";"Exportacao";0;"World";"640411";1019,159;2800
+2021;458;"MYS";"Malaysia";"Exportacao";0;"World";"640411";18852440,121;324899,991
+2021;462;"MDV";"Maldives";"Exportacao";0;"World";"640411";7,996;0,138
+2021;470;"MLT";"Malta";"Exportacao";0;"World";"640411";35536,615;391
+2021;480;"MUS";"Mauritius";"Exportacao";0;"World";"640411";2785809,718;77299,67
+2021;484;"MEX";"Mexico";"Exportacao";0;"World";"640411";5901472;154987,76
+2021;499;"MNE";"Montenegro";"Exportacao";0;"World";"640411";5683,254;22,3
+2021;504;"MAR";"Morocco";"Exportacao";0;"World";"640411";877080,861;36839,88
+2021;104;"MMR";"Myanmar";"Exportacao";0;"World";"640411";71688766,611;1882786,589
+2021;516;"NAM";"Namibia";"Exportacao";0;"World";"640411";2746,603;207,2
+2021;528;"NLD";"Netherlands";"Exportacao";0;"World";"640411";314235530,161;6489609
+2021;554;"NZL";"New Zealand";"Exportacao";0;"World";"640411";705805,627;18536,262
+2021;558;"NIC";"Nicaragua";"Exportacao";0;"World";"640411";33657,38;4484,34
+2021;566;"NGA";"Nigeria";"Exportacao";0;"World";"640411";7746,767;16000
+2021;807;"MKD";"North Macedonia";"Exportacao";0;"World";"640411";15706,44;1277
+2021;579;"NOR";"Norway";"Exportacao";0;"World";"640411";10352792,187;118333
+2021;512;"OMN";"Oman";"Exportacao";0;"World";"640411";5369396,611;1399296,233
+2021;490;"S19";"Other Asia, nes";"Exportacao";0;"World";"640411";7534406,032;211749,228
+2021;586;"PAK";"Pakistan";"Exportacao";0;"World";"640411";770397,557;13276,91
+2021;600;"PRY";"Paraguay";"Exportacao";0;"World";"640411";156232;6687
+2021;604;"PER";"Peru";"Exportacao";0;"World";"640411";71958,25;6821,04
+2021;608;"PHL";"Philippines";"Exportacao";0;"World";"640411";1168456;30686,645
+2021;616;"POL";"Poland";"Exportacao";0;"World";"640411";288506363;5399915,34
+2021;620;"PRT";"Portugal";"Exportacao";0;"World";"640411";13466624,398;401020,26
+2021;410;"KOR";"Rep. of Korea";"Exportacao";0;"World";"640411";21726169;750330,456
+2021;498;"MDA";"Rep. of Moldova";"Exportacao";0;"World";"640411";301139;3631,856
+2021;642;"ROU";"Romania";"Exportacao";0;"World";"640411";32259525,54;798246,712
+2021;643;"RUS";"Russian Federation";"Exportacao";0;"World";"640411";5768702,544;287035,777
+2021;646;"RWA";"Rwanda";"Exportacao";0;"World";"640411";22763,82;28021
+2021;678;"STP";"Sao Tome and Principe";"Exportacao";0;"World";"640411";506,581;10
+2021;682;"SAU";"Saudi Arabia";"Exportacao";0;"World";"640411";563482,119;34329
+2021;686;"SEN";"Senegal";"Exportacao";0;"World";"640411";3078,267;696
+2021;688;"SRB";"Serbia";"Exportacao";0;"World";"640411";18178311;431649,665
+2021;702;"SGP";"Singapore";"Exportacao";0;"World";"640411";109827766,005;2884358,242
+2021;703;"SVK";"Slovakia";"Exportacao";0;"World";"640411";54121055,241;2051795
+2021;705;"SVN";"Slovenia";"Exportacao";0;"World";"640411";16266319,578;333921,59
+2021;710;"ZAF";"South Africa";"Exportacao";0;"World";"640411";5835943,836;153266,822
+2021;724;"ESP";"Spain";"Exportacao";0;"World";"640411";118673831,453;3209512,835
+2021;144;"LKA";"Sri Lanka";"Exportacao";0;"World";"640411";11432,209;197,021
+2021;275;"PSE";"State of Palestine";"Exportacao";0;"World";"640411";3007,51;78,985
+2021;752;"SWE";"Sweden";"Exportacao";0;"World";"640411";93226579,808;1354312,071
+2021;757;"CHE";"Switzerland";"Exportacao";0;"World";"640411";19101924,072;208507,755
+2021;762;"TJK";"Tajikistan";"Exportacao";0;"World";"640411";151;3,966
+2021;764;"THA";"Thailand";"Exportacao";0;"World";"640411";15821018,649;388978,583
+2021;776;"TON";"Tonga";"Exportacao";0;"World";"640411";22,147;0,582
+2021;780;"TTO";"Trinidad and Tobago";"Exportacao";0;"World";"640411";2892,641;120
+2021;788;"TUN";"Tunisia";"Exportacao";0;"World";"640411";417127,905;7403
+2021;792;"TUR";"Türkiye";"Exportacao";0;"World";"640411";15273171;1166861
+2021;842;"USA";"USA";"Exportacao";0;"World";"640411";125148749;2156793,88
+2021;800;"UGA";"Uganda";"Exportacao";0;"World";"640411";3035,06;2545
+2021;804;"UKR";"Ukraine";"Exportacao";0;"World";"640411";235169,16;34227,78
+2021;784;"ARE";"United Arab Emirates";"Exportacao";0;"World";"640411";268558064,212;14100438,537
+2021;826;"GBR";"United Kingdom";"Exportacao";0;"World";"640411";319455368,453;15002792,89
+2021;834;"TZA";"United Rep. of Tanzania";"Exportacao";0;"World";"640411";1757207,79;754075,981
+2021;858;"URY";"Uruguay";"Exportacao";0;"World";"640411";45;11,788
+2021;860;"UZB";"Uzbekistan";"Exportacao";0;"World";"640411";1139255,97;19633,758
+2021;704;"VNM";"Viet Nam";"Exportacao";0;"World";"640411";4616872815,568;121250897,127
+2021;894;"ZMB";"Zambia";"Exportacao";0;"World";"640411";4790,46;12530
+2021;76;"BRA";"Brazil";"Importacao";50;"Bangladesh";"640411";664302;45972
+2021;76;"BRA";"Brazil";"Importacao";60;"Bermuda";"640411";58;1
+2021;76;"BRA";"Brazil";"Importacao";76;"Brazil";"640411";1403;29,809
+2021;76;"BRA";"Brazil";"Importacao";116;"Cambodia";"640411";1280124;52288
+2021;76;"BRA";"Brazil";"Importacao";156;"China";"640411";8532454;182470,637
+2021;76;"BRA";"Brazil";"Importacao";344;"China, Hong Kong SAR";"640411";67967;2503
+2021;76;"BRA";"Brazil";"Importacao";446;"China, Macao SAR";"640411";52;1
+2021;76;"BRA";"Brazil";"Importacao";699;"India";"640411";2871278;110266
+2021;76;"BRA";"Brazil";"Importacao";360;"Indonesia";"640411";27011327;836142
+2021;76;"BRA";"Brazil";"Importacao";380;"Italy";"640411";436590;7670
+2021;76;"BRA";"Brazil";"Importacao";104;"Myanmar";"640411";39247;2885
+2021;76;"BRA";"Brazil";"Importacao";490;"Other Asia, nes";"640411";86960;2179
+2021;76;"BRA";"Brazil";"Importacao";600;"Paraguay";"640411";30780;4916
+2021;76;"BRA";"Brazil";"Importacao";410;"Rep. of Korea";"640411";237;3
+2021;76;"BRA";"Brazil";"Importacao";642;"Romania";"640411";101335;1369
+2021;76;"BRA";"Brazil";"Importacao";688;"Serbia";"640411";322;1
+2021;76;"BRA";"Brazil";"Importacao";724;"Spain";"640411";892;77
+2021;76;"BRA";"Brazil";"Importacao";757;"Switzerland";"640411";76674;1709
+2021;76;"BRA";"Brazil";"Importacao";788;"Tunisia";"640411";4093;19
+2021;76;"BRA";"Brazil";"Importacao";842;"USA";"640411";7215;90
+2021;76;"BRA";"Brazil";"Importacao";704;"Viet Nam";"640411";79106237;2119144
+2021;76;"BRA";"Brazil";"Importacao";0;"World";"640411";120319547;3369735,446
+2022;20;"AND";"Andorra";"Exportacao";0;"World";"640411";721680,615;9594,652
+2022;24;"AGO";"Angola";"Exportacao";0;"World";"640411";31834,54;NA
+2022;32;"ARG";"Argentina";"Exportacao";0;"World";"640411";165043,09;6896,13
+2022;51;"ARM";"Armenia";"Exportacao";0;"World";"640411";1021859,68;18386,15
+2022;36;"AUS";"Australia";"Exportacao";0;"World";"640411";11811645,128;236600,399
+2022;40;"AUT";"Austria";"Exportacao";0;"World";"640411";94316303,705;1801707,945
+2022;31;"AZE";"Azerbaijan";"Exportacao";0;"World";"640411";1653,81;622,5
+2022;44;"BHS";"Bahamas";"Exportacao";0;"World";"640411";6925;159,586
+2022;48;"BHR";"Bahrain";"Exportacao";0;"World";"640411";558476,913;56519,54
+2022;52;"BRB";"Barbados";"Exportacao";0;"World";"640411";482767;10885
+2022;56;"BEL";"Belgium";"Exportacao";0;"World";"640411";300642702,455;4820376,846
+2022;84;"BLZ";"Belize";"Exportacao";0;"World";"640411";20,175;0,621
+2022;68;"BOL";"Bolivia (Plurinational State of)";"Exportacao";0;"World";"640411";21160;5487,55
+2022;70;"BIH";"Bosnia Herzegovina";"Exportacao";0;"World";"640411";35934748,46;713416,81
+2022;72;"BWA";"Botswana";"Exportacao";0;"World";"640411";62383,828;4604,5
+2022;76;"BRA";"Brazil";"Exportacao";24;"Angola";"640411";4284;490
+2022;76;"BRA";"Brazil";"Exportacao";32;"Argentina";"640411";35851688;1341317,683
+2022;76;"BRA";"Brazil";"Exportacao";68;"Bolivia (Plurinational State of)";"640411";1512802;59633
+2022;76;"BRA";"Brazil";"Exportacao";132;"Cabo Verde";"640411";1075;10
+2022;76;"BRA";"Brazil";"Exportacao";124;"Canada";"640411";587;10,698
+2022;76;"BRA";"Brazil";"Exportacao";152;"Chile";"640411";1162501;34849
+2022;76;"BRA";"Brazil";"Exportacao";344;"China, Hong Kong SAR";"640411";71;1
+2022;76;"BRA";"Brazil";"Exportacao";170;"Colombia";"640411";2263264;77532
+2022;76;"BRA";"Brazil";"Exportacao";188;"Costa Rica";"640411";93810;3302,518
+2022;76;"BRA";"Brazil";"Exportacao";191;"Croatia";"640411";18;0,647
+2022;76;"BRA";"Brazil";"Exportacao";203;"Czechia";"640411";210840;10536
+2022;76;"BRA";"Brazil";"Exportacao";214;"Dominican Rep.";"640411";130486;6935
+2022;76;"BRA";"Brazil";"Exportacao";218;"Ecuador";"640411";2527976;84847
+2022;76;"BRA";"Brazil";"Exportacao";251;"France";"640411";4142;214
+2022;76;"BRA";"Brazil";"Exportacao";258;"French Polynesia";"640411";7054;405
+2022;76;"BRA";"Brazil";"Exportacao";276;"Germany";"640411";48;1,727
+2022;76;"BRA";"Brazil";"Exportacao";288;"Ghana";"640411";53;7
+2022;76;"BRA";"Brazil";"Exportacao";320;"Guatemala";"640411";1749;13
+2022;76;"BRA";"Brazil";"Exportacao";624;"Guinea-Bissau";"640411";230;22,216
+2022;76;"BRA";"Brazil";"Exportacao";328;"Guyana";"640411";15312;1118
+2022;76;"BRA";"Brazil";"Exportacao";699;"India";"640411";151795;4656
+2022;76;"BRA";"Brazil";"Exportacao";376;"Israel";"640411";67329;3033,979
+2022;76;"BRA";"Brazil";"Exportacao";380;"Italy";"640411";2641;62
+2022;76;"BRA";"Brazil";"Exportacao";388;"Jamaica";"640411";20400;995
+2022;76;"BRA";"Brazil";"Exportacao";392;"Japan";"640411";6724;315
+2022;76;"BRA";"Brazil";"Exportacao";440;"Lithuania";"640411";241;4
+2022;76;"BRA";"Brazil";"Exportacao";584;"Marshall Isds";"640411";332;3
+2022;76;"BRA";"Brazil";"Exportacao";484;"Mexico";"640411";192171;6273
+2022;76;"BRA";"Brazil";"Exportacao";508;"Mozambique";"640411";20;4
+2022;76;"BRA";"Brazil";"Exportacao";490;"Other Asia, nes";"640411";75549;1107
+2022;76;"BRA";"Brazil";"Exportacao";591;"Panama";"640411";1115310;40520
+2022;76;"BRA";"Brazil";"Exportacao";600;"Paraguay";"640411";4205417;118845,662
+2022;76;"BRA";"Brazil";"Exportacao";604;"Peru";"640411";2654772;103387
+2022;76;"BRA";"Brazil";"Exportacao";616;"Poland";"640411";393;21
+2022;76;"BRA";"Brazil";"Exportacao";620;"Portugal";"640411";6198;126,82
+2022;76;"BRA";"Brazil";"Exportacao";410;"Rep. of Korea";"640411";130207;1698
+2022;76;"BRA";"Brazil";"Exportacao";643;"Russian Federation";"640411";2374;65
+2022;76;"BRA";"Brazil";"Exportacao";686;"Senegal";"640411";1006;188
+2022;76;"BRA";"Brazil";"Exportacao";724;"Spain";"640411";100;3,597
+2022;76;"BRA";"Brazil";"Exportacao";740;"Suriname";"640411";30526;1294
+2022;76;"BRA";"Brazil";"Exportacao";757;"Switzerland";"640411";94;3,381
+2022;76;"BRA";"Brazil";"Exportacao";780;"Trinidad and Tobago";"640411";47654;2256
+2022;76;"BRA";"Brazil";"Exportacao";842;"USA";"640411";83058;2484,727
+2022;76;"BRA";"Brazil";"Exportacao";784;"United Arab Emirates";"640411";166039;3934,266
+2022;76;"BRA";"Brazil";"Exportacao";826;"United Kingdom";"640411";145;13,216
+2022;76;"BRA";"Brazil";"Exportacao";858;"Uruguay";"640411";1962721;55046
+2022;76;"BRA";"Brazil";"Exportacao";862;"Venezuela";"640411";38794;1855
+2022;76;"BRA";"Brazil";"Exportacao";0;"World";"640411";54750000;1969440,138
+2022;96;"BRN";"Brunei Darussalam";"Exportacao";0;"World";"640411";5274,598;105,656
+2022;100;"BGR";"Bulgaria";"Exportacao";0;"World";"640411";19435655,066;343983,112
+2022;116;"KHM";"Cambodia";"Exportacao";0;"World";"640411";213286411,39;11781362,33
+2022;124;"CAN";"Canada";"Exportacao";0;"World";"640411";5686217,064;131038,067
+2022;152;"CHL";"Chile";"Exportacao";0;"World";"640411";42640884,049;982653,135
+2022;156;"CHN";"China";"Exportacao";0;"World";"640411";1064530450;46068956,902
+2022;344;"HKG";"China, Hong Kong SAR";"Exportacao";0;"World";"640411";511269817,663;11782140,551
+2022;446;"MAC";"China, Macao SAR";"Exportacao";0;"World";"640411";3771285,96;89999
+2022;170;"COL";"Colombia";"Exportacao";0;"World";"640411";459456,01;35862,92
+2022;178;"COG";"Congo";"Exportacao";0;"World";"640411";399,53;400
+2022;188;"CRI";"Costa Rica";"Exportacao";0;"World";"640411";64627,78;3273,2
+2022;191;"HRV";"Croatia";"Exportacao";0;"World";"640411";11651122;219730,228
+2022;196;"CYP";"Cyprus";"Exportacao";0;"World";"640411";606091,616;9906,103
+2022;203;"CZE";"Czechia";"Exportacao";0;"World";"640411";73630027;1799459,552
+2022;384;"CIV";"Côte d'Ivoire";"Exportacao";0;"World";"640411";72,447;22
+2022;208;"DNK";"Denmark";"Exportacao";0;"World";"640411";79518319,656;1752425
+2022;262;"DJI";"Djibouti";"Exportacao";0;"World";"640411";78676,151;31640
+2022;214;"DOM";"Dominican Rep.";"Exportacao";0;"World";"640411";32916,031;281,764
+2022;218;"ECU";"Ecuador";"Exportacao";0;"World";"640411";4740415,3;808886,4
+2022;818;"EGY";"Egypt";"Exportacao";0;"World";"640411";70511;1624,916
+2022;222;"SLV";"El Salvador";"Exportacao";0;"World";"640411";59909,1;3698,1
+2022;233;"EST";"Estonia";"Exportacao";0;"World";"640411";11195383,74;239750,929
+2022;748;"SWZ";"Eswatini";"Exportacao";0;"World";"640411";73,4;5
+2022;231;"ETH";"Ethiopia";"Exportacao";0;"World";"640411";137655,851;7275,18
+2022;246;"FIN";"Finland";"Exportacao";0;"World";"640411";20170797,949;477091,979
+2022;251;"FRA";"France";"Exportacao";0;"World";"640411";593467501,151;10554310,821
+2022;266;"GAB";"Gabon";"Exportacao";0;"World";"640411";798,069;3
+2022;270;"GMB";"Gambia";"Exportacao";0;"World";"640411";7036,438;15740
+2022;268;"GEO";"Georgia";"Exportacao";0;"World";"640411";18381,102;4373,31
+2022;276;"DEU";"Germany";"Exportacao";0;"World";"640411";1562100442,863;34980470,897
+2022;288;"GHA";"Ghana";"Exportacao";0;"World";"640411";47276,697;NA
+2022;300;"GRC";"Greece";"Exportacao";0;"World";"640411";31395592,908;724248
+2022;320;"GTM";"Guatemala";"Exportacao";0;"World";"640411";650916;88915
+2022;328;"GUY";"Guyana";"Exportacao";0;"World";"640411";100;8
+2022;340;"HND";"Honduras";"Exportacao";0;"World";"640411";110;89,2
+2022;348;"HUN";"Hungary";"Exportacao";0;"World";"640411";11622422;551344,964
+2022;352;"ISL";"Iceland";"Exportacao";0;"World";"640411";5410,152;92
+2022;699;"IND";"India";"Exportacao";0;"World";"640411";51086650,957;1023322,48
+2022;360;"IDN";"Indonesia";"Exportacao";0;"World";"640411";3004800524,583;139564260,96
+2022;364;"IRN";"Iran";"Exportacao";0;"World";"640411";11202028;2289978
+2022;372;"IRL";"Ireland";"Exportacao";0;"World";"640411";2840476,526;145659
+2022;376;"ISR";"Israel";"Exportacao";0;"World";"640411";524000;12075,506
+2022;380;"ITA";"Italy";"Exportacao";0;"World";"640411";358583805,679;5293373
+2022;388;"JAM";"Jamaica";"Exportacao";0;"World";"640411";8011,51;347,17
+2022;392;"JPN";"Japan";"Exportacao";0;"World";"640411";9093185,292;182146,623
+2022;400;"JOR";"Jordan";"Exportacao";0;"World";"640411";273371,337;6299,804
+2022;398;"KAZ";"Kazakhstan";"Exportacao";0;"World";"640411";2771,39;1298,032
+2022;404;"KEN";"Kenya";"Exportacao";0;"World";"640411";2149,396;247
+2022;414;"KWT";"Kuwait";"Exportacao";0;"World";"640411";9083333,961;209324,145
+2022;417;"KGZ";"Kyrgyzstan";"Exportacao";0;"World";"640411";57969;NA
+2022;428;"LVA";"Latvia";"Exportacao";0;"World";"640411";8744429,474;173835,327
+2022;422;"LBN";"Lebanon";"Exportacao";0;"World";"640411";58525;6078
+2022;426;"LSO";"Lesotho";"Exportacao";0;"World";"640411";884,706;327
+2022;440;"LTU";"Lithuania";"Exportacao";0;"World";"640411";6567587;116726,614
+2022;442;"LUX";"Luxembourg";"Exportacao";0;"World";"640411";231975811,29;8244195,483
+2022;450;"MDG";"Madagascar";"Exportacao";0;"World";"640411";67,748;2,8
+2022;454;"MWI";"Malawi";"Exportacao";0;"World";"640411";6113,152;3375
+2022;458;"MYS";"Malaysia";"Exportacao";0;"World";"640411";42679026,112;983532,113
+2022;470;"MLT";"Malta";"Exportacao";0;"World";"640411";13519,038;214
+2022;480;"MUS";"Mauritius";"Exportacao";0;"World";"640411";3814200,104;109493,049
+2022;484;"MEX";"Mexico";"Exportacao";0;"World";"640411";14226010;327836,386
+2022;499;"MNE";"Montenegro";"Exportacao";0;"World";"640411";1548,508;13
+2022;504;"MAR";"Morocco";"Exportacao";0;"World";"640411";1802501,742;94272,67
+2022;104;"MMR";"Myanmar";"Exportacao";0;"World";"640411";46262167,594;1066105,101
+2022;516;"NAM";"Namibia";"Exportacao";0;"World";"640411";5808,285;973,32
+2022;524;"NPL";"Nepal";"Exportacao";0;"World";"640411";336723,327;7759,741
+2022;528;"NLD";"Netherlands";"Exportacao";0;"World";"640411";371559091,8;7671339
+2022;554;"NZL";"New Zealand";"Exportacao";0;"World";"640411";1957973,364;39220,386
+2022;558;"NIC";"Nicaragua";"Exportacao";0;"World";"640411";167481,61;64461,83
+2022;807;"MKD";"North Macedonia";"Exportacao";0;"World";"640411";1597,56;37
+2022;579;"NOR";"Norway";"Exportacao";0;"World";"640411";7433904,673;101191
+2022;512;"OMN";"Oman";"Exportacao";0;"World";"640411";7930488,934;2949543
+2022;490;"S19";"Other Asia, nes";"Exportacao";0;"World";"640411";2776933,81;102487,206
+2022;586;"PAK";"Pakistan";"Exportacao";0;"World";"640411";449450,346;10357,52
+2022;598;"PNG";"Papua New Guinea";"Exportacao";0;"World";"640411";52,461;1,209
+2022;600;"PRY";"Paraguay";"Exportacao";0;"World";"640411";13678,79;174,365
+2022;604;"PER";"Peru";"Exportacao";0;"World";"640411";538928,102;16379,135
+2022;608;"PHL";"Philippines";"Exportacao";0;"World";"640411";40504;933,409
+2022;616;"POL";"Poland";"Exportacao";0;"World";"640411";260106689;5016247,686
+2022;620;"PRT";"Portugal";"Exportacao";0;"World";"640411";16552004,517;538635,86
+2022;410;"KOR";"Rep. of Korea";"Exportacao";0;"World";"640411";26513277;599173,708
+2022;498;"MDA";"Rep. of Moldova";"Exportacao";0;"World";"640411";828782;12634
+2022;642;"ROU";"Romania";"Exportacao";0;"World";"640411";37690445,47;886929,903
+2022;646;"RWA";"Rwanda";"Exportacao";0;"World";"640411";7257,03;9741,477
+2022;882;"WSM";"Samoa";"Exportacao";0;"World";"640411";3045,192;70,176
+2022;682;"SAU";"Saudi Arabia";"Exportacao";0;"World";"640411";1826016,488;39007
+2022;686;"SEN";"Senegal";"Exportacao";0;"World";"640411";2134,616;3239
+2022;688;"SRB";"Serbia";"Exportacao";0;"World";"640411";17342492;395297
+2022;690;"SYC";"Seychelles";"Exportacao";0;"World";"640411";143,963;1,6
+2022;702;"SGP";"Singapore";"Exportacao";0;"World";"640411";157904003,828;3638875,409
+2022;703;"SVK";"Slovakia";"Exportacao";0;"World";"640411";59906902,467;2204220,345
+2022;705;"SVN";"Slovenia";"Exportacao";0;"World";"640411";15405116,228;290292,68
+2022;710;"ZAF";"South Africa";"Exportacao";0;"World";"640411";8061462,629;185775,265
+2022;724;"ESP";"Spain";"Exportacao";0;"World";"640411";153896183,005;NA
+2022;144;"LKA";"Sri Lanka";"Exportacao";0;"World";"640411";867,627;17,38
+2022;275;"PSE";"State of Palestine";"Exportacao";0;"World";"640411";63196,7;1456,359
+2022;752;"SWE";"Sweden";"Exportacao";0;"World";"640411";60129214,123;1046141,382
+2022;757;"CHE";"Switzerland";"Exportacao";0;"World";"640411";18223940,94;186885,703
+2022;764;"THA";"Thailand";"Exportacao";0;"World";"640411";6920143,106;800007,085
+2022;626;"TLS";"Timor-Leste";"Exportacao";0;"World";"640411";3100;58
+2022;768;"TGO";"Togo";"Exportacao";0;"World";"640411";261752,802;526206
+2022;780;"TTO";"Trinidad and Tobago";"Exportacao";0;"World";"640411";7565,389;2772
+2022;788;"TUN";"Tunisia";"Exportacao";0;"World";"640411";585720,81;8426
+2022;792;"TUR";"Türkiye";"Exportacao";0;"World";"640411";16009601;1288946
+2022;842;"USA";"USA";"Exportacao";0;"World";"640411";103229428;2067800,342
+2022;800;"UGA";"Uganda";"Exportacao";0;"World";"640411";6816,35;1230
+2022;804;"UKR";"Ukraine";"Exportacao";0;"World";"640411";149438,18;49236,05
+2022;784;"ARE";"United Arab Emirates";"Exportacao";0;"World";"640411";370695987,421;20909278,96
+2022;826;"GBR";"United Kingdom";"Exportacao";0;"World";"640411";215424548,234;6619899,55
+2022;834;"TZA";"United Rep. of Tanzania";"Exportacao";0;"World";"640411";166019,39;NA
+2022;858;"URY";"Uruguay";"Exportacao";0;"World";"640411";1277;16,8
+2022;860;"UZB";"Uzbekistan";"Exportacao";0;"World";"640411";2652634;53135,212
+2022;704;"VNM";"Viet Nam";"Exportacao";0;"World";"640411";6640042594,111;153018841,341
+2022;894;"ZMB";"Zambia";"Exportacao";0;"World";"640411";24,343;2
+2022;76;"BRA";"Brazil";"Importacao";50;"Bangladesh";"640411";991217;60988
+2022;76;"BRA";"Brazil";"Importacao";70;"Bosnia Herzegovina";"640411";69591;900
+2022;76;"BRA";"Brazil";"Importacao";76;"Brazil";"640411";1696;207,23
+2022;76;"BRA";"Brazil";"Importacao";100;"Bulgaria";"640411";1026;15
+2022;76;"BRA";"Brazil";"Importacao";116;"Cambodia";"640411";2317905;74335
+2022;76;"BRA";"Brazil";"Importacao";156;"China";"640411";9453937;203134,963
+2022;76;"BRA";"Brazil";"Importacao";699;"India";"640411";1992526;73836
+2022;76;"BRA";"Brazil";"Importacao";360;"Indonesia";"640411";31842321;946142
+2022;76;"BRA";"Brazil";"Importacao";380;"Italy";"640411";636776;12154
+2022;76;"BRA";"Brazil";"Importacao";418;"Lao People's Dem. Rep.";"640411";19210;574
+2022;76;"BRA";"Brazil";"Importacao";484;"Mexico";"640411";36438;6150
+2022;76;"BRA";"Brazil";"Importacao";104;"Myanmar";"640411";203404;11345
+2022;76;"BRA";"Brazil";"Importacao";490;"Other Asia, nes";"640411";16590;369
+2022;76;"BRA";"Brazil";"Importacao";410;"Rep. of Korea";"640411";3150;388
+2022;76;"BRA";"Brazil";"Importacao";642;"Romania";"640411";12042;175
+2022;76;"BRA";"Brazil";"Importacao";882;"Samoa";"640411";1284;19
+2022;76;"BRA";"Brazil";"Importacao";705;"Slovenia";"640411";21211;122
+2022;76;"BRA";"Brazil";"Importacao";764;"Thailand";"640411";4179;98
+2022;76;"BRA";"Brazil";"Importacao";788;"Tunisia";"640411";1303;7
+2022;76;"BRA";"Brazil";"Importacao";842;"USA";"640411";2944;21,428
+2022;76;"BRA";"Brazil";"Importacao";704;"Viet Nam";"640411";90210903;2279915,926
+2022;76;"BRA";"Brazil";"Importacao";0;"World";"640411";137839653;3670896,547
+2023;20;"AND";"Andorra";"Exportacao";0;"World";"640411";834233,028;12501,369
+2023;24;"AGO";"Angola";"Exportacao";0;"World";"640411";15889,13;NA
+2023;28;"ATG";"Antigua and Barbuda";"Exportacao";0;"World";"640411";111,111;100
+2023;51;"ARM";"Armenia";"Exportacao";0;"World";"640411";2405053,9;34490,51
+2023;533;"ABW";"Aruba";"Exportacao";0;"World";"640411";650920,661;2991,5
+2023;36;"AUS";"Australia";"Exportacao";0;"World";"640411";11771478,983;206065,263
+2023;40;"AUT";"Austria";"Exportacao";0;"World";"640411";100377489,814;1448973,089
+2023;31;"AZE";"Azerbaijan";"Exportacao";0;"World";"640411";412,89;47
+2023;44;"BHS";"Bahamas";"Exportacao";0;"World";"640411";1150;20,291
+2023;48;"BHR";"Bahrain";"Exportacao";0;"World";"640411";747147,397;13079,166
+2023;52;"BRB";"Barbados";"Exportacao";0;"World";"640411";746908,5;15835
+2023;56;"BEL";"Belgium";"Exportacao";0;"World";"640411";331657412,291;6342577,611
+2023;204;"BEN";"Benin";"Exportacao";0;"World";"640411";95613,352;1400
+2023;68;"BOL";"Bolivia (Plurinational State of)";"Exportacao";0;"World";"640411";25296;3495,54
+2023;70;"BIH";"Bosnia Herzegovina";"Exportacao";0;"World";"640411";39701505,268;658352,11
+2023;72;"BWA";"Botswana";"Exportacao";0;"World";"640411";21147,649;1574,07
+2023;76;"BRA";"Brazil";"Exportacao";24;"Angola";"640411";25253;2556,236
+2023;76;"BRA";"Brazil";"Exportacao";32;"Argentina";"640411";63419988;1601251
+2023;76;"BRA";"Brazil";"Exportacao";36;"Australia";"640411";3949;57
+2023;76;"BRA";"Brazil";"Exportacao";68;"Bolivia (Plurinational State of)";"640411";2166017;73504
+2023;76;"BRA";"Brazil";"Exportacao";124;"Canada";"640411";11;2
+2023;76;"BRA";"Brazil";"Exportacao";152;"Chile";"640411";259731;7043
+2023;76;"BRA";"Brazil";"Exportacao";156;"China";"640411";7421;3193
+2023;76;"BRA";"Brazil";"Exportacao";344;"China, Hong Kong SAR";"640411";40868;5142
+2023;76;"BRA";"Brazil";"Exportacao";170;"Colombia";"640411";1067508;32769
+2023;76;"BRA";"Brazil";"Exportacao";188;"Costa Rica";"640411";138992;4999
+2023;76;"BRA";"Brazil";"Exportacao";203;"Czechia";"640411";72271;3202
+2023;76;"BRA";"Brazil";"Exportacao";218;"Ecuador";"640411";1797383;56296
+2023;76;"BRA";"Brazil";"Exportacao";251;"France";"640411";170308;3399
+2023;76;"BRA";"Brazil";"Exportacao";276;"Germany";"640411";140;3,676
+2023;76;"BRA";"Brazil";"Exportacao";624;"Guinea-Bissau";"640411";115;6,158
+2023;76;"BRA";"Brazil";"Exportacao";328;"Guyana";"640411";17413;1010
+2023;76;"BRA";"Brazil";"Exportacao";340;"Honduras";"640411";316;6
+2023;76;"BRA";"Brazil";"Exportacao";699;"India";"640411";200250;4967
+2023;76;"BRA";"Brazil";"Exportacao";380;"Italy";"640411";1383;25
+2023;76;"BRA";"Brazil";"Exportacao";422;"Lebanon";"640411";22;3
+2023;76;"BRA";"Brazil";"Exportacao";470;"Malta";"640411";76;1
+2023;76;"BRA";"Brazil";"Exportacao";584;"Marshall Isds";"640411";22;1
+2023;76;"BRA";"Brazil";"Exportacao";504;"Morocco";"640411";72472;1920
+2023;76;"BRA";"Brazil";"Exportacao";508;"Mozambique";"640411";23;0,604
+2023;76;"BRA";"Brazil";"Exportacao";528;"Netherlands";"640411";19402;503
+2023;76;"BRA";"Brazil";"Exportacao";490;"Other Asia, nes";"640411";92377;1542
+2023;76;"BRA";"Brazil";"Exportacao";591;"Panama";"640411";318368;9286
+2023;76;"BRA";"Brazil";"Exportacao";600;"Paraguay";"640411";1854097;61149
+2023;76;"BRA";"Brazil";"Exportacao";604;"Peru";"640411";1149956;36197
+2023;76;"BRA";"Brazil";"Exportacao";608;"Philippines";"640411";23904;338
+2023;76;"BRA";"Brazil";"Exportacao";616;"Poland";"640411";4500;27
+2023;76;"BRA";"Brazil";"Exportacao";620;"Portugal";"640411";756;10,42
+2023;76;"BRA";"Brazil";"Exportacao";410;"Rep. of Korea";"640411";325806;4502
+2023;76;"BRA";"Brazil";"Exportacao";686;"Senegal";"640411";49;8
+2023;76;"BRA";"Brazil";"Exportacao";702;"Singapore";"640411";151;3
+2023;76;"BRA";"Brazil";"Exportacao";724;"Spain";"640411";77848;2970
+2023;76;"BRA";"Brazil";"Exportacao";740;"Suriname";"640411";107376;3879
+2023;76;"BRA";"Brazil";"Exportacao";842;"USA";"640411";480035;9774,309
+2023;76;"BRA";"Brazil";"Exportacao";784;"United Arab Emirates";"640411";121929;3339,551
+2023;76;"BRA";"Brazil";"Exportacao";826;"United Kingdom";"640411";60611;1042
+2023;76;"BRA";"Brazil";"Exportacao";858;"Uruguay";"640411";876366;32902
+2023;76;"BRA";"Brazil";"Exportacao";862;"Venezuela";"640411";125;5
+2023;76;"BRA";"Brazil";"Exportacao";0;"World";"640411";74975588;1968833,955
+2023;96;"BRN";"Brunei Darussalam";"Exportacao";0;"World";"640411";5050,132;88,405
+2023;100;"BGR";"Bulgaria";"Exportacao";0;"World";"640411";17404991,131;298114,294
+2023;108;"BDI";"Burundi";"Exportacao";0;"World";"640411";181,583;56,247
+2023;116;"KHM";"Cambodia";"Exportacao";0;"World";"640411";134496322,28;7048850,287
+2023;124;"CAN";"Canada";"Exportacao";0;"World";"640411";8899931,147;168834,38
+2023;136;"CYM";"Cayman Isds";"Exportacao";0;"World";"640411";1054,48;20,004
+2023;152;"CHL";"Chile";"Exportacao";0;"World";"640411";46103170,031;874591,048
+2023;156;"CHN";"China";"Exportacao";0;"World";"640411";1044700842;49857805,766
+2023;344;"HKG";"China, Hong Kong SAR";"Exportacao";0;"World";"640411";317916344,65;5565274,78
+2023;446;"MAC";"China, Macao SAR";"Exportacao";0;"World";"640411";2773005,101;68090
+2023;170;"COL";"Colombia";"Exportacao";0;"World";"640411";114119,29;8524,88
+2023;188;"CRI";"Costa Rica";"Exportacao";0;"World";"640411";143119,15;1847,101
+2023;191;"HRV";"Croatia";"Exportacao";0;"World";"640411";10484554;146846,33
+2023;196;"CYP";"Cyprus";"Exportacao";0;"World";"640411";5036352,441;180220,039
+2023;203;"CZE";"Czechia";"Exportacao";0;"World";"640411";94509659;2426356,296
+2023;384;"CIV";"Côte d'Ivoire";"Exportacao";0;"World";"640411";75,721;5
+2023;208;"DNK";"Denmark";"Exportacao";0;"World";"640411";90911723,265;1984428
+2023;262;"DJI";"Djibouti";"Exportacao";0;"World";"640411";42076,067;18195
+2023;214;"DOM";"Dominican Rep.";"Exportacao";0;"World";"640411";403790,176;6977,877
+2023;218;"ECU";"Ecuador";"Exportacao";0;"World";"640411";2771869,7;390,21
+2023;818;"EGY";"Egypt";"Exportacao";0;"World";"640411";240855;4569,092
+2023;222;"SLV";"El Salvador";"Exportacao";0;"World";"640411";103087;5211,73
+2023;233;"EST";"Estonia";"Exportacao";0;"World";"640411";9810360,62;230285,595
+2023;748;"SWZ";"Eswatini";"Exportacao";0;"World";"640411";82,11;2
+2023;231;"ETH";"Ethiopia";"Exportacao";0;"World";"640411";148228,783;9790,76
+2023;242;"FJI";"Fiji";"Exportacao";0;"World";"640411";2557,636;44,773
+2023;246;"FIN";"Finland";"Exportacao";0;"World";"640411";8394688,436;131339,241
+2023;251;"FRA";"France";"Exportacao";0;"World";"640411";677541955,108;10249979,11
+2023;266;"GAB";"Gabon";"Exportacao";0;"World";"640411";447,042;83
+2023;270;"GMB";"Gambia";"Exportacao";0;"World";"640411";63727,48;2325
+2023;268;"GEO";"Georgia";"Exportacao";0;"World";"640411";199883,428;4357,2
+2023;276;"DEU";"Germany";"Exportacao";0;"World";"640411";1430058779,142;26503196
+2023;288;"GHA";"Ghana";"Exportacao";0;"World";"640411";30384,991;NA
+2023;300;"GRC";"Greece";"Exportacao";0;"World";"640411";36313129,624;930848
+2023;320;"GTM";"Guatemala";"Exportacao";0;"World";"640411";575639;58707
+2023;328;"GUY";"Guyana";"Exportacao";0;"World";"640411";170,23;8,3
+2023;340;"HND";"Honduras";"Exportacao";0;"World";"640411";264,28;50,81
+2023;348;"HUN";"Hungary";"Exportacao";0;"World";"640411";16479777,957;635614,053
+2023;352;"ISL";"Iceland";"Exportacao";0;"World";"640411";25225,923;2568,386
+2023;699;"IND";"India";"Exportacao";0;"World";"640411";38432209,722;672773,864
+2023;360;"IDN";"Indonesia";"Exportacao";0;"World";"640411";2015698942,984;94642405,397
+2023;364;"IRN";"Iran";"Exportacao";0;"World";"640411";9133157;1948895
+2023;372;"IRL";"Ireland";"Exportacao";0;"World";"640411";6350731,763;218632,744
+2023;376;"ISR";"Israel";"Exportacao";0;"World";"640411";4211000;79883,941
+2023;380;"ITA";"Italy";"Exportacao";0;"World";"640411";362803754,029;5013936,512
+2023;388;"JAM";"Jamaica";"Exportacao";0;"World";"640411";18305,2;1036,81
+2023;392;"JPN";"Japan";"Exportacao";0;"World";"640411";5918494,93;112275,635
+2023;400;"JOR";"Jordan";"Exportacao";0;"World";"640411";73562,253;1287,742
+2023;398;"KAZ";"Kazakhstan";"Exportacao";0;"World";"640411";323562,61;2585,49
+2023;404;"KEN";"Kenya";"Exportacao";0;"World";"640411";17910,213;14723
+2023;414;"KWT";"Kuwait";"Exportacao";0;"World";"640411";7693674,812;152447,43
+2023;417;"KGZ";"Kyrgyzstan";"Exportacao";0;"World";"640411";285030;527470
+2023;418;"LAO";"Lao People's Dem. Rep.";"Exportacao";0;"World";"640411";2146,2;91,98
+2023;428;"LVA";"Latvia";"Exportacao";0;"World";"640411";12588519,612;199805,501
+2023;422;"LBN";"Lebanon";"Exportacao";0;"World";"640411";4544;79,545
+2023;426;"LSO";"Lesotho";"Exportacao";0;"World";"640411";110,205;8,5
+2023;440;"LTU";"Lithuania";"Exportacao";0;"World";"640411";12177870;211342,546
+2023;442;"LUX";"Luxembourg";"Exportacao";0;"World";"640411";316246038,057;10945747,81
+2023;450;"MDG";"Madagascar";"Exportacao";0;"World";"640411";193,665;25,52
+2023;454;"MWI";"Malawi";"Exportacao";0;"World";"640411";20;10
+2023;458;"MYS";"Malaysia";"Exportacao";0;"World";"640411";48333437,621;846099,504
+2023;470;"MLT";"Malta";"Exportacao";0;"World";"640411";368654,211;13235
+2023;480;"MUS";"Mauritius";"Exportacao";0;"World";"640411";3703540,657;30154,576
+2023;484;"MEX";"Mexico";"Exportacao";0;"World";"640411";29019534;550509,317
+2023;499;"MNE";"Montenegro";"Exportacao";0;"World";"640411";5211,312;52,05
+2023;504;"MAR";"Morocco";"Exportacao";0;"World";"640411";2528539,608;138368,42
+2023;104;"MMR";"Myanmar";"Exportacao";0;"World";"640411";14715480,16;257601,385
+2023;516;"NAM";"Namibia";"Exportacao";0;"World";"640411";12701,065;259,36
+2023;528;"NLD";"Netherlands";"Exportacao";0;"World";"640411";397639080,311;9154049,498
+2023;554;"NZL";"New Zealand";"Exportacao";0;"World";"640411";1460523,999;27706,581
+2023;558;"NIC";"Nicaragua";"Exportacao";0;"World";"640411";799919,92;334573,53
+2023;807;"MKD";"North Macedonia";"Exportacao";0;"World";"640411";3217,466;82,76
+2023;579;"NOR";"Norway";"Exportacao";0;"World";"640411";9969676,523;140947
+2023;512;"OMN";"Oman";"Exportacao";0;"World";"640411";6961302,98;2132780,984
+2023;490;"S19";"Other Asia, nes";"Exportacao";0;"World";"640411";3117096,939;99912,578
+2023;586;"PAK";"Pakistan";"Exportacao";0;"World";"640411";570877,73;9993,483
+2023;598;"PNG";"Papua New Guinea";"Exportacao";0;"World";"640411";138,625;2,63
+2023;600;"PRY";"Paraguay";"Exportacao";0;"World";"640411";35920,51;220
+2023;604;"PER";"Peru";"Exportacao";0;"World";"640411";371287,92;13254,258
+2023;608;"PHL";"Philippines";"Exportacao";0;"World";"640411";461467;8754,168
+2023;616;"POL";"Poland";"Exportacao";0;"World";"640411";275681882;5078859,056
+2023;620;"PRT";"Portugal";"Exportacao";0;"World";"640411";15423105,306;460619,508
+2023;410;"KOR";"Rep. of Korea";"Exportacao";0;"World";"640411";33107357;811045,89
+2023;498;"MDA";"Rep. of Moldova";"Exportacao";0;"World";"640411";54475;1463,349
+2023;642;"ROU";"Romania";"Exportacao";0;"World";"640411";55829216,81;1170875,813
+2023;646;"RWA";"Rwanda";"Exportacao";0;"World";"640411";59392,103;51813,3
+2023;670;"VCT";"Saint Vincent and the Grenadines";"Exportacao";0;"World";"640411";83,93;13,4
+2023;882;"WSM";"Samoa";"Exportacao";0;"World";"640411";1520,224;110,248
+2023;682;"SAU";"Saudi Arabia";"Exportacao";0;"World";"640411";1391857,565;26403,958
+2023;686;"SEN";"Senegal";"Exportacao";0;"World";"640411";9406,661;2041
+2023;688;"SRB";"Serbia";"Exportacao";0;"World";"640411";26129499;556557,157
+2023;702;"SGP";"Singapore";"Exportacao";0;"World";"640411";147471518,262;2581558,121
+2023;703;"SVK";"Slovakia";"Exportacao";0;"World";"640411";53213411,137;1453740,727
+2023;705;"SVN";"Slovenia";"Exportacao";0;"World";"640411";21900577,187;361902,291
+2023;710;"ZAF";"South Africa";"Exportacao";0;"World";"640411";8818712,178;154375,694
+2023;724;"ESP";"Spain";"Exportacao";0;"World";"640411";179366173,578;NA
+2023;144;"LKA";"Sri Lanka";"Exportacao";0;"World";"640411";55148,657;965,403
+2023;275;"PSE";"State of Palestine";"Exportacao";0;"World";"640411";410397,867;7241,247
+2023;740;"SUR";"Suriname";"Exportacao";0;"World";"640411";9150;9150
+2023;752;"SWE";"Sweden";"Exportacao";0;"World";"640411";60960333,587;950774,233
+2023;757;"CHE";"Switzerland";"Exportacao";0;"World";"640411";19461082,929;195963,458
+2023;764;"THA";"Thailand";"Exportacao";0;"World";"640411";7410759,258;694146,085
+2023;626;"TLS";"Timor-Leste";"Exportacao";0;"World";"640411";1558,43;78,1
+2023;768;"TGO";"Togo";"Exportacao";0;"World";"640411";1319210,765;2249132
+2023;780;"TTO";"Trinidad and Tobago";"Exportacao";0;"World";"640411";392,577;62,353
+2023;788;"TUN";"Tunisia";"Exportacao";0;"World";"640411";478913,726;6631
+2023;792;"TUR";"Türkiye";"Exportacao";0;"World";"640411";28108791;1364753
+2023;842;"USA";"USA";"Exportacao";0;"World";"640411";128019982;2241049,852
+2023;800;"UGA";"Uganda";"Exportacao";0;"World";"640411";173395,24;86214
+2023;804;"UKR";"Ukraine";"Exportacao";0;"World";"640411";109748,12;36546,18
+2023;784;"ARE";"United Arab Emirates";"Exportacao";0;"World";"640411";415297383,289;24582118,04
+2023;826;"GBR";"United Kingdom";"Exportacao";0;"World";"640411";214990308,509;4401793,958
+2023;834;"TZA";"United Rep. of Tanzania";"Exportacao";0;"World";"640411";297455,81;NA
+2023;858;"URY";"Uruguay";"Exportacao";0;"World";"640411";123703;1652
+2023;860;"UZB";"Uzbekistan";"Exportacao";0;"World";"640411";2521529,98;44140,565
+2023;704;"VNM";"Viet Nam";"Exportacao";0;"World";"640411";4916105689,328;93260008,493
+2023;894;"ZMB";"Zambia";"Exportacao";0;"World";"640411";7271,71;279,14
+2023;716;"ZWE";"Zimbabwe";"Exportacao";0;"World";"640411";53,9;6,29
+2023;76;"BRA";"Brazil";"Importacao";50;"Bangladesh";"640411";679772;35517
+2023;76;"BRA";"Brazil";"Importacao";70;"Bosnia Herzegovina";"640411";482851;5415
+2023;76;"BRA";"Brazil";"Importacao";76;"Brazil";"640411";171910;6283,75
+2023;76;"BRA";"Brazil";"Importacao";100;"Bulgaria";"640411";854;8
+2023;76;"BRA";"Brazil";"Importacao";116;"Cambodia";"640411";2644204;92573,939
+2023;76;"BRA";"Brazil";"Importacao";156;"China";"640411";11896205;207581,697
+2023;76;"BRA";"Brazil";"Importacao";344;"China, Hong Kong SAR";"640411";20728;412
+2023;76;"BRA";"Brazil";"Importacao";251;"France";"640411";229;1
+2023;76;"BRA";"Brazil";"Importacao";276;"Germany";"640411";6711;36,481
+2023;76;"BRA";"Brazil";"Importacao";699;"India";"640411";4159266;146195
+2023;76;"BRA";"Brazil";"Importacao";360;"Indonesia";"640411";48900701;1635500
+2023;76;"BRA";"Brazil";"Importacao";380;"Italy";"640411";289513;5499,896
+2023;76;"BRA";"Brazil";"Importacao";400;"Jordan";"640411";8403;279
+2023;76;"BRA";"Brazil";"Importacao";418;"Lao People's Dem. Rep.";"640411";245;6,504
+2023;76;"BRA";"Brazil";"Importacao";458;"Malaysia";"640411";12592;337
+2023;76;"BRA";"Brazil";"Importacao";484;"Mexico";"640411";54662;8437
+2023;76;"BRA";"Brazil";"Importacao";104;"Myanmar";"640411";306803;17866
+2023;76;"BRA";"Brazil";"Importacao";490;"Other Asia, nes";"640411";24;2,512
+2023;76;"BRA";"Brazil";"Importacao";586;"Pakistan";"640411";1617;15
+2023;76;"BRA";"Brazil";"Importacao";608;"Philippines";"640411";3900;123
+2023;76;"BRA";"Brazil";"Importacao";620;"Portugal";"640411";96;2,538
+2023;76;"BRA";"Brazil";"Importacao";410;"Rep. of Korea";"640411";4507;548
+2023;76;"BRA";"Brazil";"Importacao";642;"Romania";"640411";5338;65
+2023;76;"BRA";"Brazil";"Importacao";724;"Spain";"640411";105;1
+2023;76;"BRA";"Brazil";"Importacao";788;"Tunisia";"640411";639;3
+2023;76;"BRA";"Brazil";"Importacao";842;"USA";"640411";15214;378,495
+2023;76;"BRA";"Brazil";"Importacao";704;"Viet Nam";"640411";105388714;2578075,295
+2023;76;"BRA";"Brazil";"Importacao";0;"World";"640411";175055803;4741163,106
+2024;20;"AND";"Andorra";"Exportacao";0;"World";"640411";585597,741;8999,83
+2024;24;"AGO";"Angola";"Exportacao";0;"World";"640411";44005,44;NA
+2024;28;"ATG";"Antigua and Barbuda";"Exportacao";0;"World";"640411";5187,885;181,493
+2024;51;"ARM";"Armenia";"Exportacao";0;"World";"640411";3458930,43;53947,05
+2024;36;"AUS";"Australia";"Exportacao";0;"World";"640411";10484113,048;162182,817
+2024;40;"AUT";"Austria";"Exportacao";0;"World";"640411";71604544,876;935075,68
+2024;31;"AZE";"Azerbaijan";"Exportacao";0;"World";"640411";130;10,4
+2024;44;"BHS";"Bahamas";"Exportacao";0;"World";"640411";1140;18,69
+2024;48;"BHR";"Bahrain";"Exportacao";0;"World";"640411";539402,046;68713,39
+2024;52;"BRB";"Barbados";"Exportacao";0;"World";"640411";547530;10568
+2024;56;"BEL";"Belgium";"Exportacao";0;"World";"640411";167003854,461;2997838,66
+2024;204;"BEN";"Benin";"Exportacao";0;"World";"640411";1991,5;2145
+2024;68;"BOL";"Bolivia (Plurinational State of)";"Exportacao";0;"World";"640411";19783,03;3143,31
+2024;70;"BIH";"Bosnia Herzegovina";"Exportacao";0;"World";"640411";41076069,768;601453,09
+2024;72;"BWA";"Botswana";"Exportacao";0;"World";"640411";5392,423;1156
+2024;76;"BRA";"Brazil";"Exportacao";24;"Angola";"640411";605;51
+2024;76;"BRA";"Brazil";"Exportacao";32;"Argentina";"640411";49386037;1155904
+2024;76;"BRA";"Brazil";"Exportacao";36;"Australia";"640411";7262;111
+2024;76;"BRA";"Brazil";"Exportacao";68;"Bolivia (Plurinational State of)";"640411";697403;25481
+2024;76;"BRA";"Brazil";"Exportacao";124;"Canada";"640411";24738;461
+2024;76;"BRA";"Brazil";"Exportacao";136;"Cayman Isds";"640411";49;2
+2024;76;"BRA";"Brazil";"Exportacao";152;"Chile";"640411";195706;5484
+2024;76;"BRA";"Brazil";"Exportacao";156;"China";"640411";855;17
+2024;76;"BRA";"Brazil";"Exportacao";344;"China, Hong Kong SAR";"640411";2173;31
+2024;76;"BRA";"Brazil";"Exportacao";170;"Colombia";"640411";727302;29098
+2024;76;"BRA";"Brazil";"Exportacao";188;"Costa Rica";"640411";156912;5457
+2024;76;"BRA";"Brazil";"Exportacao";203;"Czechia";"640411";12336;474
+2024;76;"BRA";"Brazil";"Exportacao";214;"Dominican Rep.";"640411";1194;52
+2024;76;"BRA";"Brazil";"Exportacao";218;"Ecuador";"640411";916799;26763
+2024;76;"BRA";"Brazil";"Exportacao";251;"France";"640411";258680;6100
+2024;76;"BRA";"Brazil";"Exportacao";276;"Germany";"640411";546;8
+2024;76;"BRA";"Brazil";"Exportacao";624;"Guinea-Bissau";"640411";392;20,148
+2024;76;"BRA";"Brazil";"Exportacao";328;"Guyana";"640411";924;48
+2024;76;"BRA";"Brazil";"Exportacao";360;"Indonesia";"640411";15;1
+2024;76;"BRA";"Brazil";"Exportacao";376;"Israel";"640411";7189;137
+2024;76;"BRA";"Brazil";"Exportacao";380;"Italy";"640411";9867;176,586
+2024;76;"BRA";"Brazil";"Exportacao";392;"Japan";"640411";43272;862
+2024;76;"BRA";"Brazil";"Exportacao";404;"Kenya";"640411";278;5
+2024;76;"BRA";"Brazil";"Exportacao";480;"Mauritius";"640411";287;7
+2024;76;"BRA";"Brazil";"Exportacao";484;"Mexico";"640411";144;2
+2024;76;"BRA";"Brazil";"Exportacao";528;"Netherlands";"640411";13817;12
+2024;76;"BRA";"Brazil";"Exportacao";554;"New Zealand";"640411";254;5
+2024;76;"BRA";"Brazil";"Exportacao";490;"Other Asia, nes";"640411";60642;1031
+2024;76;"BRA";"Brazil";"Exportacao";591;"Panama";"640411";159013;3451,518
+2024;76;"BRA";"Brazil";"Exportacao";600;"Paraguay";"640411";2175584;65583,247
+2024;76;"BRA";"Brazil";"Exportacao";604;"Peru";"640411";1145089;42942
+2024;76;"BRA";"Brazil";"Exportacao";608;"Philippines";"640411";2004;30
+2024;76;"BRA";"Brazil";"Exportacao";616;"Poland";"640411";734;18,097
+2024;76;"BRA";"Brazil";"Exportacao";620;"Portugal";"640411";1095;15,419
+2024;76;"BRA";"Brazil";"Exportacao";410;"Rep. of Korea";"640411";29776;512
+2024;76;"BRA";"Brazil";"Exportacao";678;"Sao Tome and Principe";"640411";56;3
+2024;76;"BRA";"Brazil";"Exportacao";534;"Sint Maarten";"640411";731;16
+2024;76;"BRA";"Brazil";"Exportacao";724;"Spain";"640411";19873;660
+2024;76;"BRA";"Brazil";"Exportacao";740;"Suriname";"640411";554;12
+2024;76;"BRA";"Brazil";"Exportacao";792;"Türkiye";"640411";8049;143
+2024;76;"BRA";"Brazil";"Exportacao";842;"USA";"640411";223347;4479,183
+2024;76;"BRA";"Brazil";"Exportacao";826;"United Kingdom";"640411";537380;19243
+2024;76;"BRA";"Brazil";"Exportacao";858;"Uruguay";"640411";752766;24763
+2024;76;"BRA";"Brazil";"Exportacao";862;"Venezuela";"640411";32;3
+2024;76;"BRA";"Brazil";"Exportacao";704;"Viet Nam";"640411";1189;16
+2024;76;"BRA";"Brazil";"Exportacao";0;"World";"640411";57582950;1419691,197
+2024;96;"BRN";"Brunei Darussalam";"Exportacao";0;"World";"640411";1834,077;30,069
+2024;100;"BGR";"Bulgaria";"Exportacao";0;"World";"640411";5851530,627;132217
+2024;854;"BFA";"Burkina Faso";"Exportacao";0;"World";"640411";16085,528;13182
+2024;116;"KHM";"Cambodia";"Exportacao";0;"World";"640411";104031221,4;6236870,6
+2024;124;"CAN";"Canada";"Exportacao";0;"World";"640411";10731497,459;181297,474
+2024;152;"CHL";"Chile";"Exportacao";0;"World";"640411";40341028,045;681519,658
+2024;156;"CHN";"China";"Exportacao";0;"World";"640411";979469207;58991472,514
+2024;344;"HKG";"China, Hong Kong SAR";"Exportacao";0;"World";"640411";339657391,559;5254292,126
+2024;446;"MAC";"China, Macao SAR";"Exportacao";0;"World";"640411";4336244,395;76407
+2024;170;"COL";"Colombia";"Exportacao";0;"World";"640411";214128,1;14840,07
+2024;188;"CRI";"Costa Rica";"Exportacao";0;"World";"640411";297761,48;8845,844
+2024;191;"HRV";"Croatia";"Exportacao";0;"World";"640411";23002767;532087,091
+2024;196;"CYP";"Cyprus";"Exportacao";0;"World";"640411";4373590,96;62772,28
+2024;203;"CZE";"Czechia";"Exportacao";0;"World";"640411";117082679;2183044,178
+2024;384;"CIV";"Côte d'Ivoire";"Exportacao";0;"World";"640411";8,248;1
+2024;208;"DNK";"Denmark";"Exportacao";0;"World";"640411";73968996,892;1582344
+2024;214;"DOM";"Dominican Rep.";"Exportacao";0;"World";"640411";16483,482;414,47
+2024;218;"ECU";"Ecuador";"Exportacao";0;"World";"640411";2448581,56;338589,89
+2024;818;"EGY";"Egypt";"Exportacao";0;"World";"640411";1072249,239;16587,04
+2024;222;"SLV";"El Salvador";"Exportacao";0;"World";"640411";129106,96;6734,36
+2024;233;"EST";"Estonia";"Exportacao";0;"World";"640411";7346164,39;164422,07
+2024;242;"FJI";"Fiji";"Exportacao";0;"World";"640411";4550,104;76,869
+2024;246;"FIN";"Finland";"Exportacao";0;"World";"640411";11544939,759;152418,247
+2024;251;"FRA";"France";"Exportacao";0;"World";"640411";653808970,623;9897834,53
+2024;270;"GMB";"Gambia";"Exportacao";0;"World";"640411";5284,683;38950
+2024;268;"GEO";"Georgia";"Exportacao";0;"World";"640411";19998,668;324,52
+2024;276;"DEU";"Germany";"Exportacao";0;"World";"640411";1142883457,856;18430408,122
+2024;288;"GHA";"Ghana";"Exportacao";0;"World";"640411";90675,618;NA
+2024;300;"GRC";"Greece";"Exportacao";0;"World";"640411";37752689,014;804382
+2024;308;"GRD";"Grenada";"Exportacao";0;"World";"640411";1697,5;11,18
+2024;320;"GTM";"Guatemala";"Exportacao";0;"World";"640411";416542;54461
+2024;328;"GUY";"Guyana";"Exportacao";0;"World";"640411";26161,638;157,88
+2024;340;"HND";"Honduras";"Exportacao";0;"World";"640411";23808,32;1521,677
+2024;348;"HUN";"Hungary";"Exportacao";0;"World";"640411";16208445,748;502472,671
+2024;352;"ISL";"Iceland";"Exportacao";0;"World";"640411";268557,258;9270,528
+2024;699;"IND";"India";"Exportacao";0;"World";"640411";44752084,494;692287,379
+2024;360;"IDN";"Indonesia";"Exportacao";0;"World";"640411";2155280536,681;106287634,067
+2024;372;"IRL";"Ireland";"Exportacao";0;"World";"640411";8538977,38;271576,034
+2024;376;"ISR";"Israel";"Exportacao";0;"World";"640411";1752000;28723,243
+2024;380;"ITA";"Italy";"Exportacao";0;"World";"640411";396668247,83;4946857
+2024;388;"JAM";"Jamaica";"Exportacao";0;"World";"640411";7940;143,89
+2024;392;"JPN";"Japan";"Exportacao";0;"World";"640411";4005818,786;61967,567
+2024;398;"KAZ";"Kazakhstan";"Exportacao";0;"World";"640411";1044993,54;19665,67
+2024;404;"KEN";"Kenya";"Exportacao";0;"World";"640411";19891,142;20450,6
+2024;414;"KWT";"Kuwait";"Exportacao";0;"World";"640411";6625963;111938,745
+2024;417;"KGZ";"Kyrgyzstan";"Exportacao";0;"World";"640411";12319112;4629267
+2024;428;"LVA";"Latvia";"Exportacao";0;"World";"640411";10603405,21;180176
+2024;422;"LBN";"Lebanon";"Exportacao";0;"World";"640411";23138;379,337
+2024;426;"LSO";"Lesotho";"Exportacao";0;"World";"640411";124,219;11
+2024;440;"LTU";"Lithuania";"Exportacao";0;"World";"640411";6673040;107158,009
+2024;442;"LUX";"Luxembourg";"Exportacao";0;"World";"640411";279054883,107;9648580,92
+2024;450;"MDG";"Madagascar";"Exportacao";0;"World";"640411";519,252;3,07
+2024;454;"MWI";"Malawi";"Exportacao";0;"World";"640411";70,783;NA
+2024;458;"MYS";"Malaysia";"Exportacao";0;"World";"640411";56934055,547;880735,021
+2024;466;"MLI";"Mali";"Exportacao";0;"World";"640411";16,444;5
+2024;470;"MLT";"Malta";"Exportacao";0;"World";"640411";85874,983;3597
+2024;480;"MUS";"Mauritius";"Exportacao";0;"World";"640411";3173404,343;73026,339
+2024;484;"MEX";"Mexico";"Exportacao";0;"World";"640411";46262622;781558,821
+2024;499;"MNE";"Montenegro";"Exportacao";0;"World";"640411";21953,715;66,04
+2024;504;"MAR";"Morocco";"Exportacao";0;"World";"640411";3094846,747;131195,41
+2024;508;"MOZ";"Mozambique";"Exportacao";0;"World";"640411";145,4;2,384
+2024;104;"MMR";"Myanmar";"Exportacao";0;"World";"640411";7485059,35;115789,291
+2024;516;"NAM";"Namibia";"Exportacao";0;"World";"640411";27883,416;7336,54
+2024;528;"NLD";"Netherlands";"Exportacao";0;"World";"640411";687958616,409;41813084
+2024;554;"NZL";"New Zealand";"Exportacao";0;"World";"640411";1631840,081;NA
+2024;558;"NIC";"Nicaragua";"Exportacao";0;"World";"640411";318408,2;627730,5
+2024;807;"MKD";"North Macedonia";"Exportacao";0;"World";"640411";11087,03;593
+2024;579;"NOR";"Norway";"Exportacao";0;"World";"640411";9984107,482;122620
+2024;512;"OMN";"Oman";"Exportacao";0;"World";"640411";12363716,496;2047525
+2024;490;"S19";"Other Asia, nes";"Exportacao";0;"World";"640411";5620490,027;160572
+2024;586;"PAK";"Pakistan";"Exportacao";0;"World";"640411";596264,86;9223,853
+2024;591;"PAN";"Panama";"Exportacao";0;"World";"640411";112701;2982,347
+2024;598;"PNG";"Papua New Guinea";"Exportacao";0;"World";"640411";15,054;0,254
+2024;600;"PRY";"Paraguay";"Exportacao";0;"World";"640411";18959,17;557,53
+2024;604;"PER";"Peru";"Exportacao";0;"World";"640411";8132,715;322,4
+2024;608;"PHL";"Philippines";"Exportacao";0;"World";"640411";1346802;22752,817
+2024;616;"POL";"Poland";"Exportacao";0;"World";"640411";279000618;4660589,884
+2024;620;"PRT";"Portugal";"Exportacao";0;"World";"640411";17376075,969;537332,944
+2024;410;"KOR";"Rep. of Korea";"Exportacao";0;"World";"640411";34246754;632995,514
+2024;498;"MDA";"Rep. of Moldova";"Exportacao";0;"World";"640411";3458;56
+2024;642;"ROU";"Romania";"Exportacao";0;"World";"640411";57508515,68;1148173,865
+2024;646;"RWA";"Rwanda";"Exportacao";0;"World";"640411";175553,241;180025,97
+2024;882;"WSM";"Samoa";"Exportacao";0;"World";"640411";132,432;2,171
+2024;682;"SAU";"Saudi Arabia";"Exportacao";0;"World";"640411";2129139,413;89706
+2024;686;"SEN";"Senegal";"Exportacao";0;"World";"640411";90210,181;5059
+2024;688;"SRB";"Serbia";"Exportacao";0;"World";"640411";19044769;356071,935
+2024;702;"SGP";"Singapore";"Exportacao";0;"World";"640411";130116638,016;2133203,111
+2024;703;"SVK";"Slovakia";"Exportacao";0;"World";"640411";51898913,473;1246985
+2024;705;"SVN";"Slovenia";"Exportacao";0;"World";"640411";21467051,166;360751,936
+2024;710;"ZAF";"South Africa";"Exportacao";0;"World";"640411";6381519,853;104622,116
+2024;724;"ESP";"Spain";"Exportacao";0;"World";"640411";200064379,072;5194703,43
+2024;144;"LKA";"Sri Lanka";"Exportacao";0;"World";"640411";13252,592;205,009
+2024;752;"SWE";"Sweden";"Exportacao";0;"World";"640411";56458787,625;919573,65
+2024;757;"CHE";"Switzerland";"Exportacao";0;"World";"640411";47089905,778;421212,454
+2024;764;"THA";"Thailand";"Exportacao";0;"World";"640411";10434089,675;674068,33
+2024;768;"TGO";"Togo";"Exportacao";0;"World";"640411";654539,37;NA
+2024;780;"TTO";"Trinidad and Tobago";"Exportacao";0;"World";"640411";4086,296;132
+2024;788;"TUN";"Tunisia";"Exportacao";0;"World";"640411";550162,979;9019,672
+2024;792;"TUR";"Türkiye";"Exportacao";0;"World";"640411";75297875;2024651
+2024;842;"USA";"USA";"Exportacao";0;"World";"640411";111328709;1722187,044
+2024;800;"UGA";"Uganda";"Exportacao";0;"World";"640411";7501,74;2678,6
+2024;804;"UKR";"Ukraine";"Exportacao";0;"World";"640411";154426,59;58911,649
+2024;826;"GBR";"United Kingdom";"Exportacao";0;"World";"640411";161503290,183;3019791,108
+2024;834;"TZA";"United Rep. of Tanzania";"Exportacao";0;"World";"640411";299354,727;526221,481
+2024;858;"URY";"Uruguay";"Exportacao";0;"World";"640411";838230;20276
+2024;860;"UZB";"Uzbekistan";"Exportacao";0;"World";"640411";383241,96;6283,078
+2024;894;"ZMB";"Zambia";"Exportacao";0;"World";"640411";482,165;125
+2024;76;"BRA";"Brazil";"Importacao";50;"Bangladesh";"640411";602622;31047
+2024;76;"BRA";"Brazil";"Importacao";70;"Bosnia Herzegovina";"640411";185226;2580
+2024;76;"BRA";"Brazil";"Importacao";92;"Br. Virgin Isds";"640411";35293;1920
+2024;76;"BRA";"Brazil";"Importacao";116;"Cambodia";"640411";3209800;123859
+2024;76;"BRA";"Brazil";"Importacao";156;"China";"640411";11961516;194245,384
+2024;76;"BRA";"Brazil";"Importacao";344;"China, Hong Kong SAR";"640411";38521;930
+2024;76;"BRA";"Brazil";"Importacao";251;"France";"640411";3386;19,014
+2024;76;"BRA";"Brazil";"Importacao";276;"Germany";"640411";711;11,696
+2024;76;"BRA";"Brazil";"Importacao";699;"India";"640411";4272608;187668
+2024;76;"BRA";"Brazil";"Importacao";360;"Indonesia";"640411";54872320;2069793
+2024;76;"BRA";"Brazil";"Importacao";380;"Italy";"640411";587970;8560
+2024;76;"BRA";"Brazil";"Importacao";392;"Japan";"640411";1092;15,391
+2024;76;"BRA";"Brazil";"Importacao";484;"Mexico";"640411";30793;4814
+2024;76;"BRA";"Brazil";"Importacao";104;"Myanmar";"640411";154469;9016
+2024;76;"BRA";"Brazil";"Importacao";528;"Netherlands";"640411";61;1
+2024;76;"BRA";"Brazil";"Importacao";490;"Other Asia, nes";"640411";2158;33
+2024;76;"BRA";"Brazil";"Importacao";586;"Pakistan";"640411";930;19
+2024;76;"BRA";"Brazil";"Importacao";410;"Rep. of Korea";"640411";9008;1086,919
+2024;76;"BRA";"Brazil";"Importacao";642;"Romania";"640411";8845;120
+2024;76;"BRA";"Brazil";"Importacao";724;"Spain";"640411";62797;2798
+2024;76;"BRA";"Brazil";"Importacao";764;"Thailand";"640411";3858;150
+2024;76;"BRA";"Brazil";"Importacao";788;"Tunisia";"640411";7778;85
+2024;76;"BRA";"Brazil";"Importacao";842;"USA";"640411";16206;65,076
+2024;76;"BRA";"Brazil";"Importacao";704;"Viet Nam";"640411";98699225;2526363
+2024;76;"BRA";"Brazil";"Importacao";0;"World";"640411";174767193;5165199,479

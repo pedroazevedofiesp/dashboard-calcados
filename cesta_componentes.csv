@@ -1,0 +1,90 @@
+tipo;codigo;componente;descricao_componente;cnae
+NCM;64011000;1082;Calçados de couro natural ou reconstituído e de outros materiais;1533
+NCM;64032000;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64034000;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64035110;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64035190;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64035910;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64035990;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64039110;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64039190;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64039910;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64039990;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64051010;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64051020;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64051090;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+NCM;64059000;1082;Calçados de couro natural ou reconstituído e de outros materiais;1539
+NCM;64019200;1083;Calçados impermeáveis de borracha ou plástico;1533
+NCM;64019910;1083;Calçados impermeáveis de borracha ou plástico;1533
+NCM;64019990;1083;Calçados impermeáveis de borracha ou plástico;1533
+NCM;64021200;1084;Calçados esportivos;1533
+NCM;64021900;1084;Calçados esportivos;1533
+NCM;64022000;1085;Sandálias e chinelos masculino ou feminino de material sintético, montado;1533
+NCM;64029110;1086;Calçados de material sintético;1533
+NCM;64029190;1086;Calçados de material sintético;1533
+NCM;64029910;1086;Calçados de material sintético;1533
+NCM;64029990;1086;Calçados de material sintético;1533
+NCM;64031200;1087;Calçados esportivos com a parte superior de couro, masculino ou feminino - exceto tênis para uso casual;1531
+NCM;64031900;1087;Calçados esportivos com a parte superior de couro, masculino ou feminino - exceto tênis para uso casual;1531
+NCM;64041100;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1532
+NCM;64041900;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1539
+NCM;64042000;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1539
+NCM;64052000;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1539
+NCM;64061000;1089;Partes e materias de calçados;1540
+NCM;64069010;1089;Partes e materias de calçados;1540
+NCM;64069020;1089;Partes e materias de calçados;1540
+NCM;64069090;1089;Partes e materias de calçados;1540
+NCM;64069100;1089;Partes e materias de calçados;1540
+NCM;64069910;1089;Partes e materias de calçados;1540
+NCM;64069920;1089;Partes e materias de calçados;1540
+NCM;64069990;1089;Partes e materias de calçados;1540
+NCM;64062000;1090;Solas , solados e saltos;1540
+PRODLIST;1531.2010;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+PRODLIST;1531.2020;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+PRODLIST;1531.2030;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+PRODLIST;1531.2040;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+PRODLIST;1531.2045;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+PRODLIST;1531.2050;1082;Calçados de couro natural ou reconstituído e de outros materiais;1531
+PRODLIST;1531.2060;1087;Calçados esportivos com a parte superior de couro, masculino ou feminino - exceto tênis para uso casual;1531
+PRODLIST;1532.2010;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1532
+PRODLIST;1532.2020;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1532
+PRODLIST;1532.2030;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1532
+PRODLIST;1532.2040;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1532
+PRODLIST;1532.2050;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1532
+PRODLIST;1532.2055;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1532
+PRODLIST;1532.2060;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1532
+PRODLIST;1533.2010;1086;Calçados de material sintético;1533
+PRODLIST;1533.2020;1086;Calçados de material sintético;1533
+PRODLIST;1533.2030;1086;Calçados de material sintético;1533
+PRODLIST;1533.2040;1086;Calçados de material sintético;1533
+PRODLIST;1533.2050;1084;Calçados esportivos;1533
+PRODLIST;1533.2060;1083;Calçados impermeáveis de borracha ou plástico;1533
+PRODLIST;1533.2070;1083;Calçados impermeáveis de borracha ou plástico;1533
+PRODLIST;1533.2080;1083;Calçados impermeáveis de borracha ou plástico;1533
+PRODLIST;1533.2090;1083;Calçados impermeáveis de borracha ou plástico;1533
+PRODLIST;1533.2100;1084;Calçados esportivos;1533
+PRODLIST;1533.2110;1086;Calçados de material sintético;1533
+PRODLIST;1533.2120;1086;Calçados de material sintético;1533
+PRODLIST;1533.2130;1086;Calçados de material sintético;1533
+PRODLIST;1533.2140;1085;Sandálias e chinelos masculino ou feminino de material sintético, montado;1533
+PRODLIST;1539.2010;1083;Calçados impermeáveis de borracha ou plástico;1539
+PRODLIST;1539.2020;1083;Calçados impermeáveis de borracha ou plástico;1539
+PRODLIST;1539.2030;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1539
+PRODLIST;1539.2040;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1539
+PRODLIST;1539.2050;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1539
+PRODLIST;1539.2060;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1539
+PRODLIST;1539.2070;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1539
+PRODLIST;1539.2080;1088;Calçados esportivos de material têxtil (sapatilhas e semelhantes) - exceto tênis para uso casual;1539
+PRODLIST;1539.2090;1082;Calçados de couro natural ou reconstituído e de outros materiais;1539
+PRODLIST;1540.2010;1089;Partes e materias de calçados;1540
+PRODLIST;1540.2020;1089;Partes e materias de calçados;1540
+PRODLIST;1540.2030;1089;Partes e materias de calçados;1540
+PRODLIST;1540.2040;1089;Partes e materias de calçados;1540
+PRODLIST;1540.2050;1089;Partes e materias de calçados;1540
+PRODLIST;1540.2060;1089;Partes e materias de calçados;1540
+PRODLIST;1540.2070;1089;Partes e materias de calçados;1540
+PRODLIST;1540.2080;1089;Partes e materias de calçados;1540
+PRODLIST;1540.2085;1090;Solas , solados e saltos;1540
+PRODLIST;1540.2090;1090;Solas , solados e saltos;1540
+PRODLIST;1540.2100;1089;Partes e materias de calçados;1540
+PRODLIST;1540.2110;1090;Solas , solados e saltos;1540

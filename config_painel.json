@@ -1,0 +1,154 @@
+{
+  "_comentario": "Tudo o que muda de um setor para outro fica aqui. build_data.py lê este arquivo, monta os nomes dos CSVs a partir de slug/rotulo_arquivo e repassa o bloco inteiro para data.json (meta.config), de onde index.html/js/main.js tiram rótulos e textos.",
+  "setor": {
+    "nome": "Setor de Calçados",
+    "titulo": "Painel do Setor de Calçados",
+    "nome_curto": "calçados",
+    "slug": "calcados",
+    "rotulo_arquivo": "Calcados",
+    "seletor": "lista",
+    "periodo_slider_padrao": {
+      "inicio": 2016,
+      "fim": 2026
+    },
+    "ano_base_precos": 2024,
+    "descricao_meta": "Painel do setor de calçados (CNAE 15.3 e 15.4): produção, emprego, comércio exterior, mercado doméstico, crédito e cadeia produtiva."
+  },
+  "diagnostico": {
+    "chapeu": "Diagnóstico setorial · FIESP · 2026",
+    "titulo": "Planejamento estratégico setorial da cadeia produtiva de calçados",
+    "linha_fina": "Avaliação da competitividade do setor de calçados (CNAE 15.3 e 15.4) feita pela FIESP, com governança do Comitê Estratégico (FIESP) e do Comitê Técnico (SENAI-SP), como base para um plano de quatro anos.",
+    "pdf": "assets/docs/diagnostico-setorial-calcados.pdf",
+    "pdf_info": "103 páginas, 4,9 MB",
+    "nota": "O diagnóstico agrupa o comércio exterior pelos grupos de produto da FIESP (calçados de couro, tênis, sintéticos montados etc.). Este painel divide os mesmos capítulos NCM pelas cinco classes CNAE, pelo material do calçado, então os valores por produto podem diferir. Valores em reais constantes também variam um pouco com o deflator usado."
+  },
+  "_divisoes": "Dados do IBGE que só existem por divisão CNAE (PIA do grupo, PIM-PF, IPP). Calçados não são divisão própria: os dados por divisão são da divisão 15, que também inclui curtumes (15.1) e artigos de viagem e de couro (15.2).",
+  "divisoes": {
+    "15": {
+      "codigo": "15",
+      "cnae": "15",
+      "rotulo": "Couro e calçados",
+      "descricao": "Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados",
+      "financeiro_arquivo": "Dados_Financeiros_Calcados_15.csv",
+      "producao_arquivo": "Producao_Fisica_Mensal_Couro_Calcados_15.csv",
+      "producao_titulo": "Produção da divisão de couro e calçados",
+      "producao_descricao": "Índice de produção física da divisão 15 do IBGE (PIM-PF, \"3.15 Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados\"). O IBGE não abre a PIM-PF por classe nem por grupo CNAE: o índice inclui curtumes e artigos de couro e é o mesmo para todas as classes de calçados.",
+      "ipp_coluna": "ipp_setor_indice_15",
+      "ipp_rotulo": "IPP da divisão de couro e calçados",
+      "divisao_energia": 15
+    }
+  },
+  "cnaes": [
+    {
+      "codigo": "1531",
+      "cnae": "15.31-9",
+      "rotulo": "Calçados de couro",
+      "rotulo_exec": "Calçados de couro",
+      "descricao": "Fabricação de calçados de couro",
+      "divisao": "15",
+      "comex_residual": false,
+      "nota_comex": "",
+      "cesta_ncm": "15 NCMs do algoritmo por produto da FIESP (setor Couro e calçados): calçados com parte superior de couro natural (posição 6403: sapatos, botas, sandálias, calçados esportivos e de segurança) e de couro reconstituído (6405.10).",
+      "sem_comex": false
+    },
+    {
+      "codigo": "1532",
+      "cnae": "15.32-7",
+      "rotulo": "Tênis",
+      "rotulo_exec": "Tênis",
+      "descricao": "Fabricação de tênis de qualquer material",
+      "divisao": "15",
+      "comex_residual": true,
+      "nota_comex": "Cesta parcial: a NCM separa os calçados pelo material, não pelo modelo. Aqui fica só o tênis têxtil (6404.11); tênis de couro e de material sintético estão em 15.31 e 15.33.",
+      "cesta_ncm": "1 NCM do algoritmo por produto da FIESP (setor Couro e calçados): calçados para esporte com parte superior têxtil e sola de borracha ou plástico (6404.11: tênis, calçados de basquete, ginástica e treino).",
+      "sem_comex": false
+    },
+    {
+      "codigo": "1533",
+      "cnae": "15.33-5",
+      "rotulo": "Calçados sintéticos",
+      "rotulo_exec": "Calçados sintéticos",
+      "descricao": "Fabricação de calçados de material sintético",
+      "divisao": "15",
+      "comex_residual": false,
+      "nota_comex": "",
+      "cesta_ncm": "11 NCMs do algoritmo por produto da FIESP (setor Couro e calçados): calçados de borracha ou plástico (posições 6401 e 6402): impermeáveis, sandálias e chinelos, calçados esportivos e de segurança de material sintético.",
+      "sem_comex": false
+    },
+    {
+      "codigo": "1539",
+      "cnae": "15.39-4",
+      "rotulo": "Calçados de outros materiais",
+      "rotulo_exec": "Calçados de outros materiais",
+      "descricao": "Fabricação de calçados de materiais não especificados anteriormente",
+      "divisao": "15",
+      "comex_residual": false,
+      "nota_comex": "",
+      "cesta_ncm": "4 NCMs do algoritmo por produto da FIESP (setor Couro e calçados): calçados de matéria têxtil, exceto para esporte (6404.19, 6404.20 e 6405.20), e de outros materiais (6405.90).",
+      "sem_comex": false
+    },
+    {
+      "codigo": "1540",
+      "cnae": "15.40-8",
+      "rotulo": "Partes para calçados",
+      "rotulo_exec": "Partes para calçados",
+      "descricao": "Fabricação de partes para calçados, de qualquer material",
+      "divisao": "15",
+      "comex_residual": false,
+      "nota_comex": "",
+      "cesta_ncm": "9 NCMs do algoritmo por produto da FIESP (setor Couro e calçados): partes de calçados (posição 6406): cabedais e seus componentes, solas e saltos de borracha, plástico ou couro, palmilhas e outras partes.",
+      "sem_comex": false
+    }
+  ],
+  "_agregados": "Recortes extras = soma dos CNAEs listados em componentes. build_data.py soma os dados de origem (RAIS, CAGED, Comex, Comtrade, BNDES, PIA 2024); as cestas de NCM dos componentes não podem se sobrepor, para não haver dupla contagem.",
+  "agregados": [
+    {
+      "codigo": "total",
+      "componentes": [
+        "1531",
+        "1532",
+        "1533",
+        "1539",
+        "1540"
+      ],
+      "cnae": "15.3 + 15.4",
+      "rotulo": "Calçados e partes - Total",
+      "rotulo_exec": "Calçados e partes - Total",
+      "rotulo_curto_codigo": "15.3+15.4",
+      "divisao": "15",
+      "divisao_inteira": false,
+      "descricao": "Soma das 5 classes dos grupos 15.3 (fabricação de calçados) e 15.4 (partes para calçados).",
+      "cesta_ncm": "soma das cestas das classes (40 NCMs do algoritmo por produto da FIESP, todo o capítulo 64 da NCM, sem dupla contagem: cada NCM está em uma só classe). Couro curtido e máquinas para calçados ficam fora e aparecem como produtos relacionados.",
+      "comex_residual": false,
+      "nota_comex": "",
+      "sem_comex": false
+    },
+    {
+      "codigo": "153",
+      "componentes": [
+        "1531",
+        "1532",
+        "1533",
+        "1539"
+      ],
+      "cnae": "15.3",
+      "rotulo": "Calçados - Total",
+      "rotulo_exec": "Calçados - Total",
+      "rotulo_curto_codigo": "15.3",
+      "divisao": "15",
+      "divisao_inteira": false,
+      "descricao": "Grupo 15.3 da CNAE: fabricação de calçados (soma das classes 15.31 a 15.39), sem as partes para calçados.",
+      "cesta_ncm": "soma das cestas das classes (31 NCMs do algoritmo por produto da FIESP, posições 6401 a 6405, sem dupla contagem).",
+      "comex_residual": false,
+      "nota_comex": "",
+      "sem_comex": false
+    }
+  ],
+  "blocos_opcionais": {
+    "decom": null
+  },
+  "cestas_externas": {
+    "couro": "Couros curtidos",
+    "maquinas": "Máquinas para couro e calçados"
+  }
+}
